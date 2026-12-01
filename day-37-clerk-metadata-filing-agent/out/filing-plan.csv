@@ -1,0 +1,13 @@
+File,DocType,Status,Destination,Missing,Reason
+INV-77120_Fabrikam.pdf,Invoice,Ready,Finance-Invoices,,all required columns filled
+scan_0042.pdf,Invoice,Needs info,Finance-Invoices,Department,ask the owner
+PO-3381.docx,Purchase order,Ready,Finance-PurchaseOrders,,all required columns filled
+MSA_Adatum_signed.pdf,Contract,Needs info,Legal-Contracts,Owner,ask the owner
+NDA_Tailspin.pdf,NDA,Ready,Legal-Contracts,,all required columns filled
+Remote-work-policy-v3.docx,Policy,Ready,HR-Policies,,all required columns filled
+timesheet_week6.xlsx,Timesheet,Ready,HR-Timesheets,,all required columns filled
+timesheet_unnamed.xlsx,Timesheet,Needs info,HR-Timesheets,Employee;Department,ask the owner
+Fabrikam_credit_note.pdf,Credit note,Needs review,,,no rule for 'Credit note'
+INV-77120_Fabrikam (1).pdf,Invoice,Duplicate,,,same type and key fields as an earlier file
+Travel-expenses-policy.pdf,Policy,Needs info,HR-Policies,Owner,ask the owner
+PO-3390.pdf,Purchase order,Ready,Finance-PurchaseOrders,,all required columns filled

@@ -1,0 +1,7 @@
+DocType,DestinationLibrary,RequiredColumns
+Invoice,Finance-Invoices,Vendor;InvoiceNumber;InvoiceDate;Amount;Department
+Purchase order,Finance-PurchaseOrders,Vendor;PONumber;Amount;Department
+Contract,Legal-Contracts,Counterparty;ContractStart;ContractEnd;Owner
+NDA,Legal-Contracts,Counterparty;ContractStart;Owner
+Policy,HR-Policies,PolicyName;EffectiveDate;Owner
+Timesheet,HR-Timesheets,Employee;PeriodEnding;Department

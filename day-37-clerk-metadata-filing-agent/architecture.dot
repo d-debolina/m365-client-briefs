@@ -1,0 +1,32 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 37 · CLERK — Classify, Label, Extract, Route, Keep</b><br/><font point-size="13" color="#6B7280">AI fills SharePoint metadata, a human fills the gaps, rules decide where the file goes<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  up [label=<<b>Staff</b><br/><font point-size="10">upload / email / scan</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  own [label=<<b>Document owner</b><br/><font point-size="10">fills the gaps in Teams</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_sp { label=<<b>SharePoint Online (Records site)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  intake [label=<<b>Intake library</b><br/><font point-size="10">content type · IntakeStatus</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  rules [label=<<b>CLERK Routing list</b><br/><font point-size="10">doc type → library + required columns</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  dest [label=<<b>Destination libraries</b><br/><font point-size="10">Finance · Legal · HR</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  log [label=<<b>CLERK Log list</b><br/><font point-size="10">who · what · where · when</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_ai { label=<<b>AI extraction (pick one)</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  auto [label=<<b>Autofill columns</b><br/><font point-size="10">Copilot in SharePoint</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  prompt [label=<<b>Run a prompt</b><br/><font point-size="10">JSON output · null if unsure</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_pp { label=<<b>Copilot Studio + Power Automate</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  check [label=<<b>Check &amp; route flow</b><br/><font point-size="10">required columns · duplicates</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  move [label=<<b>File flow</b><br/><font point-size="10">Move file · keep versions</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  agent [label=<<b>CLERK agent</b><br/><font point-size="10">Teams · end-user auth</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  repo [label=<<b>Repo</b><br/><font point-size="10">routing-rules.csv · route.py<br/>extraction prompt · tests</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  up -> intake [label="new file"];
+  intake -> auto [label="on upload"]; intake -> prompt [style=dashed];
+  auto -> intake [label="metadata"]; prompt -> intake [style=dashed];
+  intake -> check; rules -> check [style=dotted];
+  check -> agent [label="Needs info"]; agent -> own [label="asks only missing fields", dir=both];
+  agent -> intake [label="update properties"];
+  check -> move [label="Ready"]; move -> dest; move -> log;
+  repo -> check [style=dotted];
+}
