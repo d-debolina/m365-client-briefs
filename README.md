@@ -46,6 +46,8 @@ seen on a freelance marketplace and rebuilds it with Microsoft 365, Power Platfo
 | 34 | **SWITCH** – Scope, Wave-pilot, Import, Test, Cut over, Hand over | Google Workspace to Microsoft 365 Business Premium for six people: EAC Gmail batch, Migration Manager, one-user pilot, rollback, security baseline, proven backup restore | `day-34-switch-google-to-m365` |
 | 35 | **TETHER** – Tunnelled, Entra-Trusted Host Execution Relay | A Windows app's local MCP server in Microsoft 365 Copilot and Copilot Studio through API Management and Azure Relay: no inbound ports, role-filtered tools, two-step confirmation for changes | `day-35-tether-copilot-local-mcp-bridge` |
 | 36 | **ATRIUM** – Approvals, Templates, Records, Institutional knowledge, Unified hubs, Modules | Bilingual institution-wide platform on SharePoint hubs and Power Platform: one information model, one approval engine, gap-free correspondence numbers, AI last | `day-36-atrium-institutional-platform` |
+| 37 | **CLERK** – Classify, Label, Extract, Route, Keep | Copilot Studio + SharePoint filing: AI fills metadata, a person fills only the gaps in Teams, editable routing rules move each file to the right library with a log | `day-37-clerk-metadata-filing-agent` |
+| 38 | **ATTIC** – Audit, Target, Transfer, Inherit, Close | Leaving Exchange Online public folders before EWS switches off: inventory, decision matrix, intake addresses kept, EWS calendar feed moved to Graph with RBAC for Applications, lock and retention check | `day-38-attic-public-folders-ews-exit` |
 
 ## Licence
 Content: CC BY 4.0. Code: MIT.

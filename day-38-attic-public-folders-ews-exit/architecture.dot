@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 38 · ATTIC — Audit, Target, Transfer, Inherit, Close</b><br/><font point-size="13" color="#6B7280">Leaving Exchange Online public folders before EWS switches off, without losing an address, a permission or a record<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  ext [label=<<b>External senders</b><br/><font point-size="10">info@ · due-diligence@ · fund-x@</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  db [label=<<b>Internal finance database</b><br/><font point-size="10">writes calendar events</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_old { label=<<b>Today: Exchange Online public folders</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  pf [label=<<b>Public folder tree</b><br/><font point-size="10">20+ years · custom roles</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  ews [label=<<b>EWS</b><br/><font point-size="10">fully off 1 Apr 2027</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  inv [label=<<b>Inventory + decision matrix</b><br/><font point-size="10">Get-PublicFolderInventory.ps1<br/>classify.py</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_new { label=<<b>Target: supported Microsoft 365 places</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  shmb [label=<<b>Shared mailboxes</b><br/><font point-size="10">same SMTP addresses · inbox rules</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cal [label=<<b>Shared mailbox calendar</b><br/><font point-size="10">Finance calendar</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  grp [label=<<b>Microsoft 365 Groups</b><br/><font point-size="10">batch migration · owners / members</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  spo [label=<<b>SharePoint libraries</b><br/><font point-size="10">client trees · partial access</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_gov { label=<<b>Governance</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  gapi [label=<<b>Microsoft Graph</b><br/><font point-size="10">RBAC for Applications · one mailbox</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  pv [label=<<b>Purview retention</b><br/><font point-size="10">+ third-party archive</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  lock [label=<<b>Old folders locked</b><br/><font point-size="10">Reviewer · searchable</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  pf -> inv [label="export"];
+  inv -> shmb [label="mail-enabled"]; inv -> grp [label="simple teams"]; inv -> spo [label="partial access"]; inv -> cal [label="calendars"];
+  ext -> shmb [label="same address"];
+  db -> ews [style=dashed, label="before"]; ews -> pf [style=dashed];
+  db -> gapi [label="after"]; gapi -> cal;
+  shmb -> pv [style=dotted]; grp -> pv [style=dotted]; spo -> pv [style=dotted];
+  pf -> lock [label="after cutover"];
+}

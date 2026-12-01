@@ -1,0 +1,33 @@
+FolderPath,FolderClass,ItemCount,SizeMB,MailEnabled,PrimarySmtp,HasSubfolders,LastModified,UniqueUsers,CustomRoles,Purpose
+\Intake\Info,IPF.Note,48210,9100,True,info@contoso-capital.example,False,2026-11-30,12,True,intake
+\Intake\Due Diligence,IPF.Note,22114,6400,True,due-diligence@contoso-capital.example,True,2026-11-29,9,True,intake
+\Funds\Fund Alpha\Inbox,IPF.Note,13477,2524,True,fund-alpha@contoso-capital.example,True,2026-11-28,7,True,intake
+\Funds\Fund Beta\Inbox,IPF.Note,14866,1216,True,fund-beta@contoso-capital.example,True,2026-11-28,4,True,intake
+\Funds\Fund Gamma\Inbox,IPF.Note,9003,3658,True,fund-gamma@contoso-capital.example,True,2026-11-28,7,True,intake
+\Funds\Fund Delta\Inbox,IPF.Note,9142,978,True,fund-delta@contoso-capital.example,True,2026-11-28,8,True,intake
+\Finance\Capital Calls Calendar,IPF.Appointment,1840,120,False,,False,2026-11-30,25,False,calendar
+\Operations\Holidays,IPF.Appointment,310,8,False,,False,2026-10-02,60,False,calendar
+\Clients\Fabrikam Holdings,IPF.Note,7447,1096,False,,True,2026-11-29,5,True,client
+\Clients\Fabrikam Holdings\Restricted,IPF.Note,435,166,False,,False,2026-11-15,2,True,client
+\Clients\Northwind Partners,IPF.Note,7096,1660,False,,True,2026-11-27,6,True,client
+\Clients\Northwind Partners\Restricted,IPF.Note,328,73,False,,False,2026-11-18,2,True,client
+\Clients\Tailspin Ventures,IPF.Note,6001,976,False,,True,2026-11-26,4,True,client
+\Clients\Tailspin Ventures\Restricted,IPF.Note,111,224,False,,False,2026-11-15,2,True,client
+\Clients\Adatum Family Office,IPF.Note,7918,2597,False,,True,2026-11-29,3,True,client
+\Clients\Adatum Family Office\Restricted,IPF.Note,249,273,False,,False,2026-11-11,2,True,client
+\Clients\Litware Trust,IPF.Note,4049,868,False,,True,2026-11-22,6,True,client
+\Clients\Litware Trust\Restricted,IPF.Note,188,90,False,,False,2026-11-16,2,True,client
+\Clients\Woodgrove Estate,IPF.Note,4402,1148,False,,True,2026-11-25,6,True,client
+\Clients\Woodgrove Estate\Restricted,IPF.Note,528,280,False,,False,2026-11-14,2,True,client
+\Teams\Investment Committee,IPF.Note,5717,320,False,,False,2026-11-15,19,False,team
+\Teams\Compliance,IPF.Note,4051,320,False,,False,2026-11-15,18,False,team
+\Teams\IT Notices,IPF.Note,3554,130,False,,False,2026-11-15,23,False,team
+\Teams\Social Club,IPF.Note,4784,796,False,,False,2026-11-15,23,False,team
+\Shared Contacts\Brokers,IPF.Contact,2400,30,False,,False,2026-09-01,30,False,contacts
+\Operations\Office Tasks,IPF.Task,520,6,False,,False,2025-05-12,6,False,tasks
+\Archive\2004-2005,IPF.Note,19968,3471,False,,True,2006-01-15,3,False,archive
+\Archive\2006-2007,IPF.Note,14811,10007,False,,True,2008-01-15,3,False,archive
+\Archive\2008-2009,IPF.Note,39536,6920,False,,True,2010-01-15,3,False,archive
+\Archive\2010-2011,IPF.Note,36083,8964,False,,True,2012-01-15,3,False,archive
+\Archive\2012-2013,IPF.Note,37609,4093,False,,True,2014-01-15,3,False,archive
+\Archive\2014-2015,IPF.Note,10988,11607,False,,True,2016-01-15,3,False,archive
