@@ -1,0 +1,145 @@
+[
+  {
+    "event_id": "evt-1000",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880001",
+    "updated_at": "2026-11-10T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 2814
+    }
+  },
+  {
+    "event_id": "evt-1000",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880001",
+    "updated_at": "2026-11-10T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 2814
+    }
+  },
+  {
+    "event_id": "evt-1001",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880002",
+    "updated_at": "2026-11-11T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 33759
+    }
+  },
+  {
+    "event_id": "evt-1002",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880003",
+    "updated_at": "2026-11-12T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 5823
+    }
+  },
+  {
+    "event_id": "evt-1003",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880004",
+    "updated_at": "2026-11-13T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 3435
+    }
+  },
+  {
+    "event_id": "evt-1003",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880004",
+    "updated_at": "2026-11-13T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 3435
+    }
+  },
+  {
+    "event_id": "evt-1004",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880005",
+    "updated_at": "2026-11-14T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 4046
+    }
+  },
+  {
+    "event_id": "evt-1005",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880006",
+    "updated_at": "2026-11-15T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 22630
+    }
+  },
+  {
+    "event_id": "evt-1006",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880007",
+    "updated_at": "2026-11-16T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 52979
+    }
+  },
+  {
+    "event_id": "evt-1006",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880007",
+    "updated_at": "2026-11-16T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 52979
+    }
+  },
+  {
+    "event_id": "evt-1007",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880008",
+    "updated_at": "2026-11-17T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 28396
+    }
+  },
+  {
+    "event_id": "evt-0999",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "880001",
+    "updated_at": "2026-11-01T09:00:00Z",
+    "payload": {
+      "stage": "Estimating",
+      "cost_to_date": 0
+    }
+  },
+  {
+    "event_id": "evt-2000",
+    "system": "PM",
+    "resource": "project",
+    "external_id": "999999",
+    "updated_at": "2026-11-20T09:00:00Z",
+    "payload": {
+      "stage": "Active",
+      "cost_to_date": 100
+    }
+  }
+]

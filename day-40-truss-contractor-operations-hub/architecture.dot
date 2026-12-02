@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 40 · TRUSS — Tied Records, Unified Systems, Secure roles</b><br/><font point-size="13" color="#6B7280">One Dataverse job registry joins CRM, project management and accounting; one app, one portal<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  staff [label=<<b>Staff</b><br/><font point-size="10">PM · Accounting · Sales<br/>Estimating · Exec · Field</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  client [label=<<b>Owner clients</b><br/><font point-size="10">portfolio → unit</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_ext { label=<<b>Existing SaaS</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  crm [label=<<b>CRM</b><br/><font point-size="10">API</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  pm [label=<<b>Construction PM</b><br/><font point-size="10">API + webhooks</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  acct [label=<<b>Online accounting</b><br/><font point-size="10">custom connector</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform (dev → test → prod)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  stg [label=<<b>Staging table</b><br/><font point-size="10">key = event_id</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  flow [label=<<b>Upsert flows</b><br/><font point-size="10">alternate key + last-writer-wins<br/>error queue</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  dv [label=<<b>Dataverse hub</b><br/><font point-size="10">Job · External Reference<br/>Region → Property → Unit</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  app [label=<<b>TRUSS hub app</b><br/><font point-size="10">model-driven + Field custom page</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  portal [label=<<b>Power Pages portal</b><br/><font point-size="10">parent/child table permissions</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  sec [label=<<b>Security</b><br/><font point-size="10">BUs per region · owner teams<br/>column security on margin</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mail [label=<<b>AP mailbox</b><br/><font point-size="10">invoices → AP inbox</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  bi [label=<<b>Power BI</b><br/><font point-size="10">6 reports · RLS by region</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  pm -> stg [label="webhook"]; crm -> stg [label="poll / API"]; stg -> flow; flow -> dv [label="upsert"];
+  flow -> acct [label="push invoices", dir=both]; mail -> flow [label="attachments", style=dashed];
+  staff -> app; app -> dv; sec -> dv [style=dotted];
+  client -> portal; portal -> dv [label="only own scope"];
+  dv -> bi; bi -> app [label="embedded", style=dashed];
+}

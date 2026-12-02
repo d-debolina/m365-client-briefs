@@ -1,0 +1,31 @@
+job_id,name,property_id,region_id,status,contract_value,cost_to_date,project_manager
+JOB-26001,Emergency board-up – Georgia Residence 2,PR-GA2,RG-GA,Estimating,9500,2814,pm.sam
+JOB-26002,Unit turn renovation – Florida Residence 1,PR-FL1,RG-FL,Active,42000,33759,pm.jordan
+JOB-26003,Roof replacement – Texas Residence 1,PR-TX1,RG-TX,Estimating,9500,5823,pm.sam
+JOB-26004,Roof replacement – Georgia Residence 2,PR-GA2,RG-GA,Active,18000,3435,pm.jordan
+JOB-26005,Emergency board-up – Texas Residence 3,PR-TX3,RG-TX,Estimating,9500,4046,pm.alex
+JOB-26006,Roof replacement – Florida Residence 3,PR-FL3,RG-FL,Active,65000,22630,pm.sam
+JOB-26007,Fire restoration – Florida Residence 2,PR-FL2,RG-FL,Active,65000,52979,pm.alex
+JOB-26008,Emergency board-up – Georgia Residence 2,PR-GA2,RG-GA,Estimating,120000,28396,pm.alex
+JOB-26009,Fire restoration – Texas Residence 1,PR-TX1,RG-TX,Active,18000,3416,pm.alex
+JOB-26010,Water mitigation – Georgia Residence 2,PR-GA2,RG-GA,Closing,120000,105941,pm.jordan
+JOB-26011,Emergency board-up – Georgia Residence 2,PR-GA2,RG-GA,Active,65000,10131,pm.alex
+JOB-26012,Fire restoration – Texas Residence 3,PR-TX3,RG-TX,Active,9500,7002,pm.sam
+JOB-26013,Fire restoration – Georgia Residence 2,PR-GA2,RG-GA,Active,18000,10256,pm.jordan
+JOB-26014,Roof replacement – Georgia Residence 2,PR-GA2,RG-GA,Active,9500,4296,pm.sam
+JOB-26015,Roof replacement – Florida Residence 1,PR-FL1,RG-FL,Active,42000,36401,pm.sam
+JOB-26016,Unit turn renovation – Texas Residence 2,PR-TX2,RG-TX,Active,42000,30166,pm.alex
+JOB-26017,Water mitigation – Florida Residence 1,PR-FL1,RG-FL,Active,42000,11356,pm.sam
+JOB-26018,Unit turn renovation – Georgia Residence 1,PR-GA1,RG-GA,Active,120000,61154,pm.alex
+JOB-26019,Roof replacement – Georgia Residence 1,PR-GA1,RG-GA,Active,18000,6299,pm.alex
+JOB-26020,Fire restoration – Florida Residence 2,PR-FL2,RG-FL,Closing,65000,23158,pm.sam
+JOB-26021,Emergency board-up – Texas Residence 1,PR-TX1,RG-TX,Active,9500,5412,pm.jordan
+JOB-26022,Emergency board-up – Georgia Residence 3,PR-GA3,RG-GA,Active,18000,10272,pm.alex
+JOB-26023,Water mitigation – Florida Residence 3,PR-FL3,RG-FL,Estimating,65000,37104,pm.sam
+JOB-26024,Water mitigation – Texas Residence 1,PR-TX1,RG-TX,Active,65000,56674,pm.alex
+JOB-26025,Emergency board-up – Texas Residence 3,PR-TX3,RG-TX,Estimating,9500,1087,pm.sam
+JOB-26026,Unit turn renovation – Florida Residence 3,PR-FL3,RG-FL,Closing,42000,20446,pm.sam
+JOB-26027,Water mitigation – Texas Residence 3,PR-TX3,RG-TX,Closing,65000,11416,pm.jordan
+JOB-26028,Fire restoration – Georgia Residence 2,PR-GA2,RG-GA,Active,65000,30011,pm.jordan
+JOB-26029,Fire restoration – Florida Residence 3,PR-FL3,RG-FL,Closing,9500,1129,pm.jordan
+JOB-26030,Fire restoration – Florida Residence 3,PR-FL3,RG-FL,Closing,42000,5964,pm.alex

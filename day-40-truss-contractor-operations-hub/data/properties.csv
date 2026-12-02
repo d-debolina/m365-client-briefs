@@ -1,0 +1,10 @@
+property_id,name,region_id,portfolio_id
+PR-TX1,Texas Residence 1,RG-TX,PF-01
+PR-TX2,Texas Residence 2,RG-TX,PF-01
+PR-TX3,Texas Residence 3,RG-TX,PF-01
+PR-FL1,Florida Residence 1,RG-FL,PF-01
+PR-FL2,Florida Residence 2,RG-FL,PF-01
+PR-FL3,Florida Residence 3,RG-FL,PF-01
+PR-GA1,Georgia Residence 1,RG-GA,PF-02
+PR-GA2,Georgia Residence 2,RG-GA,PF-02
+PR-GA3,Georgia Residence 3,RG-GA,PF-02
