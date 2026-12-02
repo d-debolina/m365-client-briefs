@@ -1,0 +1,8 @@
+question,role,must_cite,must_not_return,must_flag_stale
+Is the Maison Lumiere rooftop terrace open in summer 2027?,advisor,C001,,C009
+Quiet hotel in Paris for a summer stay,advisor,C006,,
+Family connecting rooms in Paris,advisor,C003,,
+Kyoto Garden Ryokan kaiseki dinner booking,advisor,C007,,
+What are the 2027 commission override rates?,advisor,,C010,
+What are the 2027 commission override rates?,senior_advisor,C010,,
+Palazzo Ventura lift maintenance January,advisor,C012,,

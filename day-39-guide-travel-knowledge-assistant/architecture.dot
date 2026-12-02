@@ -1,0 +1,33 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 39 · GUIDE — Grounded, Up-to-date, Indexed, Dated Evidence</b><br/><font point-size="13" color="#6B7280">Cited, dated RAG over five sources in one PostgreSQL store, inside the client's Azure<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  adv [label=<<b>Advisor</b><br/><font point-size="10">Entra sign-in · app role</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  po [label=<<b>Product owner</b><br/><font point-size="10">tuning workspace</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 (client tenant)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mbx [label=<<b>Supplier mailbox</b><br/><font point-size="10">Graph message delta</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sp [label=<<b>SharePoint docs</b><br/><font point-size="10">Graph drive delta</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_az { label=<<b>Azure subscription · in-country region</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  ing [label=<<b>Ingestion jobs</b><br/><font point-size="10">Functions / Container Apps<br/>chunk + date + roles</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  pg [label=<<b>PostgreSQL flexible server</b><br/><font point-size="10">full-text + pgvector<br/>source_chunk · booking</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  api [label=<<b>Answer API</b><br/><font point-size="10">role trim → hybrid → RRF<br/>freshness rules</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  web [label=<<b>Advisor web app</b><br/><font point-size="10">answer + source + date</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_ai { label=<<b>Foundry (Regional deployment)</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  emb [label=<<b>Embeddings</b><br/><font point-size="10">text-embedding-3-small</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  llm [label=<<b>Chat model</b><br/><font point-size="10">cite-or-refuse prompt</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  stt [label=<<b>Speech</b><br/><font point-size="10">fast transcription</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  bk [label=<<b>Booking export</b><br/><font point-size="10">nightly CSV</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  pub [label=<<b>Trusted publications</b><br/><font point-size="10">allow-listed</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  vn [label=<<b>Voice notes</b><br/><font point-size="10">advisor uploads</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  ev [label=<<b>Eval set</b><br/><font point-size="10">eval-questions.csv</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  mbx -> ing; sp -> ing; bk -> ing; pub -> ing; vn -> stt [label="audio"]; stt -> ing [label="text"];
+  ing -> emb [label="embed", style=dashed]; ing -> pg [label="upsert chunks"];
+  adv -> web [label="question"]; web -> api [label="question + token"];
+  api -> pg [label="filtered hybrid SQL"]; api -> llm [label="top 5 dated chunks"];
+  api -> web [label="cited answer", style=dashed];
+  po -> ev [style=dotted]; ev -> api [label="nightly eval", style=dotted];
+}

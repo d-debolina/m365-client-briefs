@@ -1,0 +1,241 @@
+booking_id,advisor,hotel_id,hotel,city,check_in,nights,client_rating
+BK-0001,Elif Kaya,H004,Casa Alba,Lisbon,2026-10-31,5,4
+BK-0002,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2025-02-03,6,5
+BK-0003,Ava Lindqvist,H006,The Harbour Loft,Sydney,2026-01-29,3,4
+BK-0004,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-12-05,8,3
+BK-0005,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2026-02-26,3,5
+BK-0006,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2025-04-27,2,5
+BK-0007,Elif Kaya,H001,Maison Lumiere,Paris,2025-03-02,9,5
+BK-0008,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2025-10-26,7,5
+BK-0009,Chloe Marchetti,H003,Palazzo Ventura,Rome,2026-09-15,4,4
+BK-0010,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2024-12-18,3,5
+BK-0011,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2026-08-28,8,3
+BK-0012,Finn Duarte,H001,Maison Lumiere,Paris,2025-09-24,2,5
+BK-0013,Finn Duarte,H007,Villa Azzurra,Amalfi,2025-05-07,5,3
+BK-0014,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2024-08-26,5,5
+BK-0015,Elif Kaya,H004,Casa Alba,Lisbon,2026-08-27,9,4
+BK-0016,Ben Okafor,H005,Kyoto Garden Ryokan,Kyoto,2024-07-23,5,5
+BK-0017,Chloe Marchetti,H003,Palazzo Ventura,Rome,2026-06-04,7,4
+BK-0018,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-07-25,5,5
+BK-0019,Ava Lindqvist,H002,Hotel Rive Douce,Paris,2026-08-13,3,3
+BK-0020,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2025-08-19,7,4
+BK-0021,Elif Kaya,H004,Casa Alba,Lisbon,2026-05-22,6,5
+BK-0022,Dev Raman,H002,Hotel Rive Douce,Paris,2026-09-19,6,3
+BK-0023,Ben Okafor,H002,Hotel Rive Douce,Paris,2025-11-02,4,5
+BK-0024,Ben Okafor,H008,Alpine Lodge Sonne,Zermatt,2025-02-13,5,5
+BK-0025,Elif Kaya,H004,Casa Alba,Lisbon,2025-04-18,9,4
+BK-0026,Dev Raman,H001,Maison Lumiere,Paris,2026-03-29,9,4
+BK-0027,Elif Kaya,H001,Maison Lumiere,Paris,2025-04-21,3,4
+BK-0028,Ava Lindqvist,H004,Casa Alba,Lisbon,2025-06-12,7,3
+BK-0029,Finn Duarte,H006,The Harbour Loft,Sydney,2026-08-28,9,5
+BK-0030,Elif Kaya,H001,Maison Lumiere,Paris,2024-07-18,2,5
+BK-0031,Elif Kaya,H005,Kyoto Garden Ryokan,Kyoto,2026-08-31,9,5
+BK-0032,Finn Duarte,H001,Maison Lumiere,Paris,2026-07-22,4,5
+BK-0033,Ben Okafor,H006,The Harbour Loft,Sydney,2026-01-16,7,3
+BK-0034,Elif Kaya,H005,Kyoto Garden Ryokan,Kyoto,2025-07-21,3,4
+BK-0035,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-05-03,5,5
+BK-0036,Chloe Marchetti,H003,Palazzo Ventura,Rome,2026-11-25,2,3
+BK-0037,Finn Duarte,H005,Kyoto Garden Ryokan,Kyoto,2025-07-21,5,4
+BK-0038,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-03-11,4,4
+BK-0039,Chloe Marchetti,H006,The Harbour Loft,Sydney,2025-12-09,3,5
+BK-0040,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2024-06-27,2,5
+BK-0041,Dev Raman,H007,Villa Azzurra,Amalfi,2026-10-29,9,5
+BK-0042,Elif Kaya,H004,Casa Alba,Lisbon,2025-09-19,2,4
+BK-0043,Ava Lindqvist,H006,The Harbour Loft,Sydney,2025-04-23,7,4
+BK-0044,Elif Kaya,H004,Casa Alba,Lisbon,2025-04-25,7,4
+BK-0045,Finn Duarte,H002,Hotel Rive Douce,Paris,2026-06-05,6,4
+BK-0046,Dev Raman,H008,Alpine Lodge Sonne,Zermatt,2026-08-24,4,5
+BK-0047,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2025-07-09,5,4
+BK-0048,Dev Raman,H006,The Harbour Loft,Sydney,2025-07-01,3,5
+BK-0049,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2025-06-02,5,5
+BK-0050,Finn Duarte,H005,Kyoto Garden Ryokan,Kyoto,2025-01-11,7,5
+BK-0051,Ben Okafor,H006,The Harbour Loft,Sydney,2026-01-25,3,4
+BK-0052,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-04-04,2,5
+BK-0053,Elif Kaya,H006,The Harbour Loft,Sydney,2026-01-24,2,4
+BK-0054,Finn Duarte,H002,Hotel Rive Douce,Paris,2025-07-10,5,4
+BK-0055,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-09-08,2,5
+BK-0056,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2026-08-16,8,4
+BK-0057,Chloe Marchetti,H001,Maison Lumiere,Paris,2024-07-10,2,4
+BK-0058,Elif Kaya,H005,Kyoto Garden Ryokan,Kyoto,2025-12-08,9,5
+BK-0059,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-10-07,2,5
+BK-0060,Chloe Marchetti,H008,Alpine Lodge Sonne,Zermatt,2026-02-25,3,4
+BK-0061,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-02-22,7,5
+BK-0062,Elif Kaya,H005,Kyoto Garden Ryokan,Kyoto,2025-06-25,3,5
+BK-0063,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2025-11-14,7,5
+BK-0064,Ben Okafor,H007,Villa Azzurra,Amalfi,2024-12-14,8,3
+BK-0065,Chloe Marchetti,H005,Kyoto Garden Ryokan,Kyoto,2025-09-20,3,4
+BK-0066,Elif Kaya,H004,Casa Alba,Lisbon,2026-11-21,3,5
+BK-0067,Elif Kaya,H007,Villa Azzurra,Amalfi,2026-02-14,7,3
+BK-0068,Ben Okafor,H005,Kyoto Garden Ryokan,Kyoto,2026-10-15,6,5
+BK-0069,Finn Duarte,H002,Hotel Rive Douce,Paris,2024-12-08,3,5
+BK-0070,Elif Kaya,H004,Casa Alba,Lisbon,2026-04-16,6,5
+BK-0071,Elif Kaya,H004,Casa Alba,Lisbon,2026-01-09,5,5
+BK-0072,Ben Okafor,H002,Hotel Rive Douce,Paris,2025-07-13,3,4
+BK-0073,Ava Lindqvist,H006,The Harbour Loft,Sydney,2025-08-18,2,5
+BK-0074,Elif Kaya,H007,Villa Azzurra,Amalfi,2025-07-19,8,3
+BK-0075,Chloe Marchetti,H006,The Harbour Loft,Sydney,2026-02-21,2,5
+BK-0076,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2026-06-27,6,4
+BK-0077,Chloe Marchetti,H008,Alpine Lodge Sonne,Zermatt,2025-05-10,5,4
+BK-0078,Ben Okafor,H004,Casa Alba,Lisbon,2026-02-06,4,4
+BK-0079,Elif Kaya,H003,Palazzo Ventura,Rome,2025-02-07,3,3
+BK-0080,Chloe Marchetti,H008,Alpine Lodge Sonne,Zermatt,2025-08-13,2,4
+BK-0081,Dev Raman,H002,Hotel Rive Douce,Paris,2025-02-08,2,4
+BK-0082,Finn Duarte,H007,Villa Azzurra,Amalfi,2025-01-02,3,4
+BK-0083,Ben Okafor,H006,The Harbour Loft,Sydney,2025-02-10,5,3
+BK-0084,Finn Duarte,H007,Villa Azzurra,Amalfi,2025-11-14,2,4
+BK-0085,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2025-05-28,7,5
+BK-0086,Ava Lindqvist,H002,Hotel Rive Douce,Paris,2026-01-07,8,5
+BK-0087,Ava Lindqvist,H006,The Harbour Loft,Sydney,2025-02-22,9,5
+BK-0088,Finn Duarte,H003,Palazzo Ventura,Rome,2024-10-21,6,4
+BK-0089,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-08-26,5,4
+BK-0090,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-06-13,9,3
+BK-0091,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2024-12-12,7,5
+BK-0092,Ava Lindqvist,H004,Casa Alba,Lisbon,2025-10-27,3,4
+BK-0093,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2024-11-26,5,5
+BK-0094,Finn Duarte,H006,The Harbour Loft,Sydney,2026-03-24,4,5
+BK-0095,Ava Lindqvist,H006,The Harbour Loft,Sydney,2024-09-05,8,4
+BK-0096,Elif Kaya,H004,Casa Alba,Lisbon,2026-03-14,3,4
+BK-0097,Elif Kaya,H004,Casa Alba,Lisbon,2026-02-28,8,5
+BK-0098,Dev Raman,H007,Villa Azzurra,Amalfi,2026-10-17,3,5
+BK-0099,Chloe Marchetti,H002,Hotel Rive Douce,Paris,2026-01-23,4,4
+BK-0100,Dev Raman,H006,The Harbour Loft,Sydney,2024-10-17,2,5
+BK-0101,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-06-07,8,5
+BK-0102,Elif Kaya,H004,Casa Alba,Lisbon,2026-01-09,4,4
+BK-0103,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2025-04-30,4,4
+BK-0104,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-11-25,4,3
+BK-0105,Dev Raman,H007,Villa Azzurra,Amalfi,2024-09-26,5,4
+BK-0106,Dev Raman,H008,Alpine Lodge Sonne,Zermatt,2024-12-17,3,4
+BK-0107,Dev Raman,H004,Casa Alba,Lisbon,2025-06-18,7,3
+BK-0108,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-01-02,2,4
+BK-0109,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-11-16,9,4
+BK-0110,Ava Lindqvist,H004,Casa Alba,Lisbon,2024-07-19,2,3
+BK-0111,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-03-24,8,3
+BK-0112,Finn Duarte,H008,Alpine Lodge Sonne,Zermatt,2026-03-16,3,5
+BK-0113,Dev Raman,H003,Palazzo Ventura,Rome,2026-02-17,6,4
+BK-0114,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2024-12-29,4,3
+BK-0115,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2025-06-20,5,5
+BK-0116,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-06-23,5,4
+BK-0117,Dev Raman,H003,Palazzo Ventura,Rome,2026-07-10,7,5
+BK-0118,Ben Okafor,H001,Maison Lumiere,Paris,2026-10-17,8,5
+BK-0119,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2025-06-28,2,3
+BK-0120,Ava Lindqvist,H007,Villa Azzurra,Amalfi,2026-10-04,8,4
+BK-0121,Chloe Marchetti,H002,Hotel Rive Douce,Paris,2025-10-19,9,5
+BK-0122,Dev Raman,H001,Maison Lumiere,Paris,2026-09-30,2,3
+BK-0123,Finn Duarte,H002,Hotel Rive Douce,Paris,2025-11-17,2,5
+BK-0124,Ben Okafor,H006,The Harbour Loft,Sydney,2025-09-22,3,5
+BK-0125,Elif Kaya,H007,Villa Azzurra,Amalfi,2026-06-27,9,5
+BK-0126,Dev Raman,H006,The Harbour Loft,Sydney,2024-11-24,5,5
+BK-0127,Ben Okafor,H002,Hotel Rive Douce,Paris,2026-02-13,5,5
+BK-0128,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-08-10,9,5
+BK-0129,Elif Kaya,H007,Villa Azzurra,Amalfi,2025-01-13,3,3
+BK-0130,Dev Raman,H004,Casa Alba,Lisbon,2026-05-31,7,4
+BK-0131,Dev Raman,H007,Villa Azzurra,Amalfi,2024-08-09,6,5
+BK-0132,Ben Okafor,H004,Casa Alba,Lisbon,2026-07-29,2,5
+BK-0133,Dev Raman,H006,The Harbour Loft,Sydney,2025-06-17,3,3
+BK-0134,Dev Raman,H004,Casa Alba,Lisbon,2024-09-10,3,4
+BK-0135,Chloe Marchetti,H002,Hotel Rive Douce,Paris,2025-07-23,2,4
+BK-0136,Chloe Marchetti,H008,Alpine Lodge Sonne,Zermatt,2024-09-30,7,3
+BK-0137,Finn Duarte,H008,Alpine Lodge Sonne,Zermatt,2026-11-23,8,4
+BK-0138,Ben Okafor,H007,Villa Azzurra,Amalfi,2025-06-04,6,4
+BK-0139,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2024-10-21,4,4
+BK-0140,Finn Duarte,H002,Hotel Rive Douce,Paris,2024-10-04,4,4
+BK-0141,Elif Kaya,H004,Casa Alba,Lisbon,2025-12-02,8,5
+BK-0142,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-07-16,4,5
+BK-0143,Chloe Marchetti,H003,Palazzo Ventura,Rome,2026-05-16,8,4
+BK-0144,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-06-09,5,5
+BK-0145,Ben Okafor,H005,Kyoto Garden Ryokan,Kyoto,2026-06-05,5,4
+BK-0146,Elif Kaya,H001,Maison Lumiere,Paris,2026-10-28,9,5
+BK-0147,Ava Lindqvist,H004,Casa Alba,Lisbon,2025-02-12,2,4
+BK-0148,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-06-18,4,4
+BK-0149,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2024-08-14,6,4
+BK-0150,Dev Raman,H006,The Harbour Loft,Sydney,2026-02-07,5,4
+BK-0151,Elif Kaya,H007,Villa Azzurra,Amalfi,2026-07-23,8,5
+BK-0152,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2025-06-15,4,3
+BK-0153,Ben Okafor,H002,Hotel Rive Douce,Paris,2025-11-14,7,4
+BK-0154,Finn Duarte,H006,The Harbour Loft,Sydney,2026-01-08,7,5
+BK-0155,Ava Lindqvist,H003,Palazzo Ventura,Rome,2026-11-04,9,5
+BK-0156,Elif Kaya,H007,Villa Azzurra,Amalfi,2026-05-23,3,5
+BK-0157,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-06-11,4,5
+BK-0158,Chloe Marchetti,H006,The Harbour Loft,Sydney,2024-10-04,4,5
+BK-0159,Ben Okafor,H006,The Harbour Loft,Sydney,2025-06-08,3,5
+BK-0160,Chloe Marchetti,H006,The Harbour Loft,Sydney,2026-08-27,3,5
+BK-0161,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2024-10-08,8,3
+BK-0162,Elif Kaya,H006,The Harbour Loft,Sydney,2025-04-14,6,5
+BK-0163,Finn Duarte,H002,Hotel Rive Douce,Paris,2025-12-07,6,4
+BK-0164,Ben Okafor,H004,Casa Alba,Lisbon,2024-07-23,5,5
+BK-0165,Elif Kaya,H004,Casa Alba,Lisbon,2025-03-07,9,4
+BK-0166,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-02-18,6,3
+BK-0167,Ben Okafor,H002,Hotel Rive Douce,Paris,2026-06-23,6,3
+BK-0168,Ben Okafor,H007,Villa Azzurra,Amalfi,2025-08-02,9,4
+BK-0169,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2025-09-11,7,4
+BK-0170,Elif Kaya,H001,Maison Lumiere,Paris,2024-09-27,5,3
+BK-0171,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-05-22,6,4
+BK-0172,Dev Raman,H004,Casa Alba,Lisbon,2024-07-07,2,5
+BK-0173,Chloe Marchetti,H001,Maison Lumiere,Paris,2024-07-21,8,5
+BK-0174,Elif Kaya,H004,Casa Alba,Lisbon,2026-08-28,5,5
+BK-0175,Chloe Marchetti,H001,Maison Lumiere,Paris,2024-09-10,9,5
+BK-0176,Dev Raman,H006,The Harbour Loft,Sydney,2026-05-19,4,4
+BK-0177,Ben Okafor,H007,Villa Azzurra,Amalfi,2024-10-10,6,5
+BK-0178,Ava Lindqvist,H002,Hotel Rive Douce,Paris,2026-03-02,9,4
+BK-0179,Dev Raman,H006,The Harbour Loft,Sydney,2024-09-01,6,4
+BK-0180,Chloe Marchetti,H002,Hotel Rive Douce,Paris,2025-01-11,7,4
+BK-0181,Dev Raman,H003,Palazzo Ventura,Rome,2026-04-10,2,5
+BK-0182,Chloe Marchetti,H008,Alpine Lodge Sonne,Zermatt,2024-12-26,6,5
+BK-0183,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-01-27,2,5
+BK-0184,Ava Lindqvist,H002,Hotel Rive Douce,Paris,2026-11-07,3,5
+BK-0185,Dev Raman,H008,Alpine Lodge Sonne,Zermatt,2025-09-05,2,4
+BK-0186,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-10-31,9,3
+BK-0187,Ava Lindqvist,H008,Alpine Lodge Sonne,Zermatt,2024-11-06,2,4
+BK-0188,Elif Kaya,H007,Villa Azzurra,Amalfi,2025-08-27,7,3
+BK-0189,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-10-05,2,3
+BK-0190,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2025-09-30,3,5
+BK-0191,Finn Duarte,H007,Villa Azzurra,Amalfi,2025-03-11,8,4
+BK-0192,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-06-09,7,4
+BK-0193,Finn Duarte,H008,Alpine Lodge Sonne,Zermatt,2024-11-04,7,3
+BK-0194,Finn Duarte,H002,Hotel Rive Douce,Paris,2024-10-13,7,5
+BK-0195,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-12-03,2,3
+BK-0196,Elif Kaya,H004,Casa Alba,Lisbon,2024-08-06,3,5
+BK-0197,Chloe Marchetti,H003,Palazzo Ventura,Rome,2024-11-09,6,4
+BK-0198,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-09-06,8,5
+BK-0199,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-09-27,2,4
+BK-0200,Finn Duarte,H002,Hotel Rive Douce,Paris,2025-11-13,7,5
+BK-0201,Elif Kaya,H006,The Harbour Loft,Sydney,2024-12-30,3,4
+BK-0202,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-12-11,7,5
+BK-0203,Finn Duarte,H004,Casa Alba,Lisbon,2025-03-18,3,4
+BK-0204,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2025-06-19,2,4
+BK-0205,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2025-12-20,9,4
+BK-0206,Dev Raman,H002,Hotel Rive Douce,Paris,2026-05-17,7,5
+BK-0207,Finn Duarte,H008,Alpine Lodge Sonne,Zermatt,2026-09-19,7,4
+BK-0208,Ava Lindqvist,H006,The Harbour Loft,Sydney,2025-06-17,4,5
+BK-0209,Elif Kaya,H007,Villa Azzurra,Amalfi,2026-05-27,7,4
+BK-0210,Dev Raman,H002,Hotel Rive Douce,Paris,2026-04-03,9,5
+BK-0211,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-02-16,6,5
+BK-0212,Elif Kaya,H004,Casa Alba,Lisbon,2025-04-24,8,5
+BK-0213,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-03-14,8,4
+BK-0214,Chloe Marchetti,H002,Hotel Rive Douce,Paris,2024-11-01,3,5
+BK-0215,Elif Kaya,H004,Casa Alba,Lisbon,2026-02-25,8,5
+BK-0216,Elif Kaya,H001,Maison Lumiere,Paris,2024-08-12,7,4
+BK-0217,Elif Kaya,H008,Alpine Lodge Sonne,Zermatt,2024-11-24,9,5
+BK-0218,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-02-12,2,5
+BK-0219,Ben Okafor,H005,Kyoto Garden Ryokan,Kyoto,2026-08-08,2,5
+BK-0220,Ben Okafor,H001,Maison Lumiere,Paris,2026-07-17,2,5
+BK-0221,Chloe Marchetti,H001,Maison Lumiere,Paris,2026-05-18,4,4
+BK-0222,Elif Kaya,H004,Casa Alba,Lisbon,2025-01-03,6,4
+BK-0223,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-05-26,5,5
+BK-0224,Chloe Marchetti,H001,Maison Lumiere,Paris,2025-06-15,7,5
+BK-0225,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2025-06-24,6,5
+BK-0226,Ava Lindqvist,H005,Kyoto Garden Ryokan,Kyoto,2024-10-08,6,3
+BK-0227,Ben Okafor,H008,Alpine Lodge Sonne,Zermatt,2025-11-16,5,5
+BK-0228,Ben Okafor,H002,Hotel Rive Douce,Paris,2026-04-08,4,4
+BK-0229,Dev Raman,H002,Hotel Rive Douce,Paris,2026-01-30,4,4
+BK-0230,Ben Okafor,H004,Casa Alba,Lisbon,2026-04-17,7,5
+BK-0231,Chloe Marchetti,H003,Palazzo Ventura,Rome,2024-08-09,6,3
+BK-0232,Finn Duarte,H003,Palazzo Ventura,Rome,2026-05-21,7,4
+BK-0233,Dev Raman,H006,The Harbour Loft,Sydney,2026-03-16,6,5
+BK-0234,Dev Raman,H005,Kyoto Garden Ryokan,Kyoto,2026-01-08,6,5
+BK-0235,Finn Duarte,H002,Hotel Rive Douce,Paris,2025-02-03,2,3
+BK-0236,Elif Kaya,H002,Hotel Rive Douce,Paris,2026-07-26,3,5
+BK-0237,Dev Raman,H006,The Harbour Loft,Sydney,2024-06-22,9,3
+BK-0238,Chloe Marchetti,H007,Villa Azzurra,Amalfi,2026-04-04,4,4
+BK-0239,Chloe Marchetti,H003,Palazzo Ventura,Rome,2025-05-13,5,4
+BK-0240,Dev Raman,H006,The Harbour Loft,Sydney,2025-09-06,6,4
