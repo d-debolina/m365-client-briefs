@@ -1,0 +1,386 @@
+[
+ {
+  "assignment_id": "APR-2701",
+  "field": "owner_of_record",
+  "value": "Contoso Harbor LLC",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2701/APR-2701_CPA_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "owner_of_record",
+  "value": "CONTOSO HARBOR, LLC",
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2701/APR-2701_REC_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "site_area_acres",
+  "value": 12.4,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2701/APR-2701_CPA_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "site_area_acres",
+  "value": 12.41,
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2701/APR-2701_GIS_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "building_area_sf",
+  "value": 185000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2701/APR-2701_CPA_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "year_built",
+  "value": 2004,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2701/APR-2701_CPA_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "zoning",
+  "value": "I-2 Heavy Industrial",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2701/APR-2701_GIS_zoning.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "flood_zone",
+  "value": "X",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2701/APR-2701_GIS_flood_zone.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "last_sale_date",
+  "value": "2019-03-14",
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2701/APR-2701_REC_last_sale_date.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "last_sale_price",
+  "value": 14250000,
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2701/APR-2701_REC_last_sale_price.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "assessed_value",
+  "value": 16800000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2701/APR-2701_CPA_assessed_value.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2701",
+  "field": "assessed_value",
+  "value": 16800000,
+  "source_id": "TAX",
+  "evidence": "Evidence/APR-2701/APR-2701_TAX_assessed_value.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "owner_of_record",
+  "value": "Fabrikam Health Properties Inc",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2702/APR-2702_CPA_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "site_area_acres",
+  "value": 3.1,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2702/APR-2702_CPA_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "building_area_sf",
+  "value": 42000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2702/APR-2702_CPA_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "building_area_sf",
+  "value": 46500,
+  "source_id": "CMP",
+  "evidence": "Evidence/APR-2702/APR-2702_CMP_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "year_built",
+  "value": 1998,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2702/APR-2702_CPA_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "zoning",
+  "value": "MU-2 Mixed Use",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2702/APR-2702_GIS_zoning.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "flood_zone",
+  "value": "AE",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2702/APR-2702_GIS_flood_zone.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "last_sale_date",
+  "value": "2015-07-01",
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2702/APR-2702_REC_last_sale_date.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2702",
+  "field": "assessed_value",
+  "value": 9100000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2702/APR-2702_CPA_assessed_value.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "owner_of_record",
+  "value": "Northwind Retail Partners LP",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2703/APR-2703_CPA_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "site_area_acres",
+  "value": 1.85,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2703/APR-2703_CPA_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "building_area_sf",
+  "value": 18400,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2703/APR-2703_CPA_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "year_built",
+  "value": 1987,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2703/APR-2703_CPA_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "flood_zone",
+  "value": "X",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2703/APR-2703_GIS_flood_zone.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "last_sale_date",
+  "value": "2011-02-30",
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2703/APR-2703_REC_last_sale_date.pdf",
+  "confidence": 0.55
+ },
+ {
+  "assignment_id": "APR-2703",
+  "field": "assessed_value",
+  "value": 3350000,
+  "source_id": "TAX",
+  "evidence": "Evidence/APR-2703/APR-2703_TAX_assessed_value.pdf",
+  "confidence": 0.92
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "owner_of_record",
+  "value": "Tailspin Holdings LLC",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2704/APR-2704_CPA_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "site_area_acres",
+  "value": 6.0,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2704/APR-2704_CPA_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "site_area_acres",
+  "value": 6.05,
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2704/APR-2704_GIS_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "building_area_sf",
+  "value": 61000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2704/APR-2704_CPA_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "year_built",
+  "value": 2008,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2704/APR-2704_CPA_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "year_built",
+  "value": 2010,
+  "source_id": "CMP",
+  "evidence": "Evidence/APR-2704/APR-2704_CMP_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "zoning",
+  "value": "PD Planned Development",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2704/APR-2704_GIS_zoning.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "flood_zone",
+  "value": "X",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2704/APR-2704_GIS_flood_zone.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "last_sale_date",
+  "value": "2021-09-30",
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2704/APR-2704_REC_last_sale_date.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "last_sale_price",
+  "value": 7400000,
+  "source_id": "REC",
+  "evidence": "Evidence/APR-2704/APR-2704_REC_last_sale_price.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2704",
+  "field": "assessed_value",
+  "value": 6900000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2704/APR-2704_CPA_assessed_value.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "owner_of_record",
+  "value": "Adatum Civic Tower Owner LLC",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_owner_of_record.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "site_area_acres",
+  "value": 0.92,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_site_area_acres.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "building_area_sf",
+  "value": 310000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_building_area_sf.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "year_built",
+  "value": 1979,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_year_built.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "zoning",
+  "value": "CBD Central Business",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2705/APR-2705_GIS_zoning.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "flood_zone",
+  "value": "X",
+  "source_id": "GIS",
+  "evidence": "Evidence/APR-2705/APR-2705_GIS_flood_zone.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "last_sale_date",
+  "value": "2008-12-01",
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_last_sale_date.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "assessed_value",
+  "value": 41000000,
+  "source_id": "CPA",
+  "evidence": "Evidence/APR-2705/APR-2705_CPA_assessed_value.pdf",
+  "confidence": 0.95
+ },
+ {
+  "assignment_id": "APR-2705",
+  "field": "assessed_value",
+  "value": 39500000,
+  "source_id": "TAX",
+  "evidence": "Evidence/APR-2705/APR-2705_TAX_assessed_value.pdf",
+  "confidence": 0.95
+ }
+]

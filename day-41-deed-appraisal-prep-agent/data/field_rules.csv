@@ -1,0 +1,10 @@
+field,type,required,tolerance,sources
+owner_of_record,text,yes,,CPA|REC
+site_area_acres,number,yes,0.02,CPA|GIS|REC
+building_area_sf,number,yes,0.01,CPA|CMP
+year_built,int,yes,0,CPA|CMP
+zoning,text,yes,,GIS
+flood_zone,text,yes,,GIS
+last_sale_date,date,yes,,REC|CPA
+last_sale_price,number,no,0,REC|CPA
+assessed_value,number,yes,0,CPA|TAX

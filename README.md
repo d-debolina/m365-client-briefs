@@ -50,6 +50,7 @@ seen on a freelance marketplace and rebuilds it with Microsoft 365, Power Platfo
 | 38 | **ATTIC** – Audit, Target, Transfer, Inherit, Close | Leaving Exchange Online public folders before EWS switches off: inventory, decision matrix, intake addresses kept, EWS calendar feed moved to Graph with RBAC for Applications, lock and retention check | `day-38-attic-public-folders-ews-exit` |
 | 39 | **GUIDE** – Grounded, Up-to-date, Indexed, Dated Evidence | Cited, dated RAG for travel advisors: five sources in one PostgreSQL store (full-text + pgvector, RRF), role trim before retrieval, freshness rules, expert finder in SQL, evaluation set | `day-39-guide-travel-knowledge-assistant` |
 | 40 | **TRUSS** – Tied Records, Unified Systems, Secure roles | Contractor operations hub: Dataverse job registry joining CRM, project management and accounting, idempotent webhook upserts, role workspaces, four-level Power Pages portal, Power BI with RLS | `day-40-truss-contractor-operations-hub` |
+| 41 | **DEED** – Discover, Extract, Evidence, Deliver | Appraisal pre-production agent: county APIs, computer use for a portal with no API, every source file kept with a hash in SharePoint, an extraction prompt that returns page + quote, reconcile rules that never guess, and a Teams review card for conflicts | `day-41-deed-appraisal-prep-agent` |
 
 ## Licence
 Content: CC BY 4.0. Code: MIT.

@@ -1,0 +1,6 @@
+source_id,name,method,priority,notes
+CPA,County property appraiser (open-data API),api,1,JSON by parcel id
+REC,County recorder portal (deeds),computer_use,2,"no API; search by parcel, download deed PDF"
+GIS,County GIS zoning layer,api,1,zoning + flood zone by parcel
+TAX,Tax collector bill (PDF),download,2,latest bill PDF
+CMP,Licensed comps database (export),licensed_export,3,CSV export by a licensed user only; no scraping

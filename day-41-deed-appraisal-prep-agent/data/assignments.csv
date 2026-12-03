@@ -1,0 +1,6 @@
+assignment_id,property,address,county,parcel_id,property_type,due
+APR-2701,Contoso Logistics Center,"100 Harbor Way, Lakeview",Lakeview County,LV-12-3345-001,Industrial,2027-06-04
+APR-2702,Fabrikam Medical Plaza,"2200 Oak Ridge Blvd, Lakeview",Lakeview County,LV-08-1102-014,Medical office,2027-06-08
+APR-2703,Northwind Retail Strip,"45 Market St, Pinecrest",Pine County,PC-0045-7781,Retail,2027-06-10
+APR-2704,Tailspin Flex Park,"8 Runway Rd, Pinecrest",Pine County,PC-0102-0020,Flex,2027-06-11
+APR-2705,Adatum Office Tower,"1 Civic Sq, Lakeview",Lakeview County,LV-01-0001-100,Office,2027-06-15

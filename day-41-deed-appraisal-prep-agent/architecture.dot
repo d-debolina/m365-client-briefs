@@ -1,0 +1,35 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 41 · DEED — Discover, Extract, Evidence, Deliver</b><br/><font point-size="13" color="#6B7280">Appraisal pre-production: every value keeps its source, conflicts go to a person<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  pp_team [label=<<b>Pre-pro coordinator</b><br/><font point-size="10">new assignment</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  appr [label=<<b>Appraiser</b><br/><font point-size="10">reviews exceptions</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 · SharePoint</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  asg [label=<<b>Assignments list</b>>, fillcolor="#E0F2FE", color="#0369A1"];
+  evid [label=<<b>Evidence library</b><br/><font point-size="10">one folder per assignment<br/>versioned · SHA-256 · read-only</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  fv [label=<<b>Field values list</b><br/><font point-size="10">Accepted / Exception / Resolved</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams review card</b><br/><font point-size="10">pick a value or enter one + note</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flow [label=<<b>Collect flow</b><br/><font point-size="10">loop over source registry</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  rec [label=<<b>Reconcile step</b><br/><font point-size="10">type · tolerance · priority<br/>never guesses</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  out [label=<<b>Deliver</b><br/><font point-size="10">report platform API, import file<br/>or reviewed hand-off</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_src { label=<<b>Sources</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  api [label=<<b>County APIs</b><br/><font point-size="10">appraiser · GIS zoning / flood</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  pdf [label=<<b>Downloads</b><br/><font point-size="10">tax bill PDF</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  lic [label=<<b>Licensed comps export</b><br/><font point-size="10">official export only</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  subgraph cluster_cs { label=<<b>Copilot Studio / AI</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  cu [label=<<b>Computer use tool</b><br/><font point-size="10">recorder portal, no API<br/>allow-list · HTTPS · supervision</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  prompt [label=<<b>Extraction prompt</b><br/><font point-size="10">JSON: value · page · quote · confidence</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  ask [label=<<b>Ask DEED agent</b><br/><font point-size="10">answers with evidence links</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  pp_team -> asg; asg -> flow [label="item created"];
+  flow -> api [label="HTTP"]; flow -> pdf; flow -> lic [style=dashed, label="licensed user"];
+  flow -> cu [label="no API"]; api -> flow [style=invis]; cu -> evid [label="deed PDF", style=dotted]; flow -> evid [label="save + SHA-256"];
+  evid -> prompt; prompt -> rec [label="candidates"]; rec -> fv [label="accepted"];
+  rec -> teams [label="exceptions"]; teams -> appr; appr -> fv [label="resolved", style=dashed];
+  fv -> out [label="all required resolved"]; appr -> ask [style=dashed]; ask -> fv [style=dotted];
+}
