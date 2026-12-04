@@ -1,0 +1,22 @@
+[
+  {
+    "customer_code": "CUST-ALPINE",
+    "name": "Alpine Ski House (fictional)",
+    "servicedesk_company_id": 4101
+  },
+  {
+    "customer_code": "CUST-BRIGHT",
+    "name": "Bright School (fictional)",
+    "servicedesk_company_id": 4102
+  },
+  {
+    "customer_code": "CUST-CEDAR",
+    "name": "Cedar Dental (fictional)",
+    "servicedesk_company_id": 4103
+  },
+  {
+    "customer_code": "CUST-DELTA",
+    "name": "Delta Freight (fictional)",
+    "servicedesk_company_id": 4104
+  }
+]

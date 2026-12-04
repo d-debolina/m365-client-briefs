@@ -1,0 +1,103 @@
+[
+  {
+    "type": "backup_failure",
+    "label": "Backup job report",
+    "senders": [
+      "noreply@backupvault.example"
+    ],
+    "subject_keywords": [
+      "backup",
+      "job"
+    ],
+    "attachments": [
+      "pdf"
+    ],
+    "extract": "prompt",
+    "required": [
+      "customer_code",
+      "job_name",
+      "result",
+      "failed_items",
+      "run_date"
+    ],
+    "action": "ticket_if",
+    "condition": "result != 'Success'",
+    "priority": "P2"
+  },
+  {
+    "type": "patch_compliance",
+    "label": "Patch compliance export",
+    "senders": [
+      "reports@rmmtool.example"
+    ],
+    "subject_keywords": [
+      "patch"
+    ],
+    "attachments": [
+      "xlsx",
+      "csv"
+    ],
+    "extract": "office_script",
+    "required": [
+      "customer_code",
+      "devices_total",
+      "devices_missing_critical",
+      "report_date"
+    ],
+    "action": "ticket_if",
+    "condition": "devices_missing_critical > 0",
+    "priority": "P3"
+  },
+  {
+    "type": "security_alert",
+    "label": "Security alert digest",
+    "senders": [
+      "alerts@securewatch.example"
+    ],
+    "subject_keywords": [
+      "alert",
+      "security"
+    ],
+    "attachments": [
+      "pdf"
+    ],
+    "extract": "prompt",
+    "required": [
+      "customer_code",
+      "severity",
+      "alert_title",
+      "affected_host",
+      "detected_at"
+    ],
+    "action": "ticket_always",
+    "priority_from": {
+      "High": "P1",
+      "Medium": "P2",
+      "Low": "P4"
+    }
+  },
+  {
+    "type": "licence_usage",
+    "label": "Licence usage summary",
+    "senders": [
+      "billing@cloudlicences.example"
+    ],
+    "subject_keywords": [
+      "licence",
+      "license",
+      "usage"
+    ],
+    "attachments": [
+      "csv"
+    ],
+    "extract": "office_script",
+    "required": [
+      "customer_code",
+      "assigned",
+      "purchased",
+      "month"
+    ],
+    "action": "note_only",
+    "priority": "P4"
+  }
+]

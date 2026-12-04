@@ -1,0 +1,55 @@
+{
+  "swagger": "2.0",
+  "info": { "title": "Fabrikam Service Desk (fictional)", "version": "1.0",
+            "description": "Fictional ticketing API used by TRIAGE. One connector for Power Automate, Power Apps and Copilot Studio." },
+  "host": "servicedesk.fabrikam.example",
+  "basePath": "/api/v1",
+  "schemes": ["https"],
+  "consumes": ["application/json"],
+  "produces": ["application/json"],
+  "securityDefinitions": { "api_key": { "type": "apiKey", "in": "header", "name": "X-Api-Key" } },
+  "security": [ { "api_key": [] } ],
+  "paths": {
+    "/tickets": {
+      "post": {
+        "operationId": "CreateTicket", "summary": "Create a ticket",
+        "description": "Creates a ticket for a customer. Send the same Idempotency-Key again and you get 409 instead of a duplicate.",
+        "x-ms-visibility": "important",
+        "parameters": [
+          { "name": "Idempotency-Key", "in": "header", "required": true, "type": "string", "x-ms-summary": "Idempotency key",
+            "description": "Hash of the email message id + report type" },
+          { "name": "body", "in": "body", "required": true, "schema": { "$ref": "#/definitions/NewTicket" } } ],
+        "responses": { "201": { "description": "Created", "schema": { "$ref": "#/definitions/Ticket" } },
+                       "409": { "description": "Duplicate idempotency key", "schema": { "$ref": "#/definitions/Ticket" } } }
+      },
+      "get": {
+        "operationId": "ListOpenTickets", "summary": "List open tickets for a customer",
+        "description": "Use this to answer questions like 'what is open for Cedar Dental?'.",
+        "parameters": [ { "name": "customerCode", "in": "query", "required": true, "type": "string", "x-ms-summary": "Customer code" },
+                        { "name": "top", "in": "query", "required": false, "type": "integer", "default": 10 } ],
+        "responses": { "200": { "description": "OK", "schema": { "type": "array", "items": { "$ref": "#/definitions/Ticket" } } } }
+      }
+    },
+    "/tickets/{ticketId}/notes": {
+      "post": {
+        "operationId": "AddNote", "summary": "Add a note to a ticket",
+        "parameters": [ { "name": "ticketId", "in": "path", "required": true, "type": "integer", "x-ms-summary": "Ticket ID" },
+                        { "name": "body", "in": "body", "required": true,
+                          "schema": { "type": "object", "required": ["text"], "properties": { "text": { "type": "string", "x-ms-summary": "Note" } } } } ],
+        "responses": { "201": { "description": "Created" } }
+      }
+    }
+  },
+  "definitions": {
+    "NewTicket": { "type": "object", "required": ["customerCode", "title", "priority", "source"],
+      "properties": {
+        "customerCode": { "type": "string", "x-ms-summary": "Customer code" },
+        "title": { "type": "string", "x-ms-summary": "Title" },
+        "priority": { "type": "string", "enum": ["P1", "P2", "P3", "P4"], "x-ms-summary": "Priority" },
+        "details": { "type": "string", "x-ms-summary": "Details" },
+        "source": { "type": "string", "enum": ["email-report", "agent", "app"], "x-ms-summary": "Source" } } },
+    "Ticket": { "type": "object",
+      "properties": { "id": { "type": "integer" }, "customerCode": { "type": "string" }, "title": { "type": "string" },
+                      "priority": { "type": "string" }, "status": { "type": "string" }, "createdAt": { "type": "string", "format": "date-time" } } }
+  }
+}
