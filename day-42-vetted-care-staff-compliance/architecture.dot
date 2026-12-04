@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 42 · VETTED — Verify, Expiries, Training, Timely alerts, Employee files, Dashboard</b><br/><font point-size="13" color="#6B7280">HR compliance for a home care agency on SharePoint, Power Apps and Power Automate (standard licences)<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  app_l [label=<<b>Applicant</b><br/><font point-size="10">outside the organisation</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  hr [label=<<b>HR officer</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  mgr [label=<<b>Team manager</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  rota [label=<<b>Rota coordinator</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 (HR Compliance site)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  form [label=<<b>Microsoft Forms</b><br/><font point-size="10">application (anyone can respond)</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  req [label=<<b>Request files link</b><br/><font point-size="10">uploads into own folder</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lib [label=<<b>Employee Files library</b><br/><font point-size="10">Vetting · Contract · Training</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lists [label=<<b>SharePoint lists</b><br/><font point-size="10">Employees · Requirements<br/>Compliance Register · RunLog</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams</b><br/><font point-size="10">HR channel · urgent cards</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  mail [label=<<b>Outlook</b><br/><font point-size="10">one digest per manager</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform (standard connectors)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  f1 [label=<<b>Intake flow</b><br/><font point-size="10">Forms → Employees + folders</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f3 [label=<<b>Daily compliance check</b><br/><font point-size="10">06:00 · rules from Requirements</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f2 [label=<<b>Verify flow</b><br/><font point-size="10">Verified / Rejected</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  app [label=<<b>VETTED canvas app</b><br/><font point-size="10">Teams tab · dashboard · verify</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  rules [label=<<b>vetted.py</b><br/><font point-size="10">same rules, tested</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  app_l -> form [label="apply"]; form -> f1; f1 -> lists; f1 -> req [label="email link"];
+  app_l -> req [style=dashed, label="upload documents"]; req -> lib;
+  hr -> app [label="review"]; app -> f2; f2 -> lib [label="Verification"];
+  lib -> f3; lists -> f3 [dir=both]; rules -> f3 [style=dotted];
+  f3 -> mail [label="Expiring / Expired"]; mail -> mgr;
+  f3 -> teams [label="not cleared to work"]; teams -> rota;
+}

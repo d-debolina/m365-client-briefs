@@ -1,0 +1,21 @@
+employee_id,name,role,team,manager_email,start_date,status
+EMP-1001,Alex Fernandes,Care worker,North,manager.north@contoso-care.example,2023-09-26,Active
+EMP-1002,Sam Okafor,Care worker,North,manager.north@contoso-care.example,2025-10-11,Active
+EMP-1003,Jordan Novak,Care worker,East,manager.north@contoso-care.example,2026-07-16,Active
+EMP-1004,Priya Patel,Care worker,North,manager.east@contoso-care.example,2024-04-06,Active
+EMP-1005,Tomas Lindqvist,Care worker,North,manager.north@contoso-care.example,2024-12-14,Active
+EMP-1006,Grace Byrne,Care worker,North,manager.north@contoso-care.example,2026-10-18,Active
+EMP-1007,Leon Moreau,Care worker,East,manager.north@contoso-care.example,2024-06-27,Active
+EMP-1008,Mei Chen,Care worker,North,manager.east@contoso-care.example,2024-03-04,Active
+EMP-1009,Daniel Adeyemi,Care worker,East,manager.east@contoso-care.example,2023-09-05,Active
+EMP-1010,Amara Kowalski,Care worker,North,manager.south@contoso-care.example,2024-12-19,Active
+EMP-1011,Ruth Silva,Care worker,South,manager.north@contoso-care.example,2024-01-07,Active
+EMP-1012,Kofi Mensah,Care worker,East,manager.south@contoso-care.example,2026-06-05,Active
+EMP-1013,Elena Rossi,Care worker,South,manager.north@contoso-care.example,2027-05-27,Onboarding
+EMP-1014,Hugo Dubois,Senior care worker,South,manager.north@contoso-care.example,2026-02-11,Active
+EMP-1015,Nadia Haddad,Senior care worker,South,manager.north@contoso-care.example,2026-10-20,Active
+EMP-1016,Owen Price,Senior care worker,South,manager.east@contoso-care.example,2025-04-22,Active
+EMP-1017,Zara Ahmed,Senior care worker,North,manager.east@contoso-care.example,2025-11-02,Active
+EMP-1018,Ibrahim Jensen,Office staff,Office,manager.east@contoso-care.example,2024-09-29,Active
+EMP-1019,Chloe Walsh,Office staff,Office,manager.south@contoso-care.example,2026-08-15,Active
+EMP-1020,Marta Costa,Office staff,Office,manager.east@contoso-care.example,2026-11-17,Active
