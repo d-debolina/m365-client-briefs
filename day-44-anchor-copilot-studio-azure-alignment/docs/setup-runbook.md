@@ -15,7 +15,7 @@ Fictional client: Fabrikam Outdoor Play. Checked against Microsoft Learn on 5 De
 5. Create environment group `eg-fab-agents` and add the rules listed in `data/environment_plan.json`.
 
 ## 2. Network: VNet support (subnet delegation)
-1. Check the environment region with `Get-EnvironmentRegion` (subnet diagnostics module). Australia → **australiaeast + australiasoutheast**.
+1. Check the environment region with `Get-EnvironmentRegion` (subnet diagnostics module). Europe → **westeurope + northeurope**.
 2. Register resource providers `Microsoft.Network` and `Microsoft.PowerPlatform` in the subscription.
 3. One VNet per paired region, one delegated subnet each (same size), delegated to `Microsoft.PowerPlatform/enterprisePolicies`.
    Size with `python scripts/subnet_size.py 1 2`. You can't resize after delegation without Microsoft Support.

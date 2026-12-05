@@ -1,9 +1,9 @@
 {
   "client": "Fabrikam Outdoor Play (fictional)",
-  "geography": "Australia",
+  "geography": "Europe",
   "azure_regions": [
-    "australiaeast",
-    "australiasoutheast"
+    "westeurope",
+    "northeurope"
   ],
   "environments": [
     {
@@ -47,14 +47,14 @@
     "resource_group": "rg-fab-powerplatform",
     "vnets": [
       {
-        "name": "vnet-fab-pp-aue",
-        "region": "australiaeast",
+        "name": "vnet-fab-pp-weu",
+        "region": "westeurope",
         "subnet": "snet-pp-delegated",
         "cidr": "10.40.8.0/26"
       },
       {
-        "name": "vnet-fab-pp-ause",
-        "region": "australiasoutheast",
+        "name": "vnet-fab-pp-neu",
+        "region": "northeurope",
         "subnet": "snet-pp-delegated",
         "cidr": "10.41.8.0/26"
       }

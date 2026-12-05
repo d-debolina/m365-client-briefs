@@ -9,7 +9,7 @@ E03,Environment,Control,Test and Prod are Managed Environments,true,PPAC > Envir
 E04,Environment,Control,Each environment restricted to an Entra security group,true,PPAC > Environment > Edit > Security group,High
 E05,Environment,Control,Environments grouped with rules (environment group),true,PPAC > Manage > Environment groups,Medium
 E06,Environment,Network,Prod linked to a subnet-injection enterprise policy (VNet),true,PPAC > Environment > Policies or Get-EnvironmentEnterprisePolicy,High
-E07,Environment,Network,Delegated subnets in the paired regions of the environment geography,australiaeast+australiasoutheast,Azure portal > VNet > Subnets > Delegated to,High
+E07,Environment,Network,Delegated subnets in the paired regions of the environment geography,westeurope+northeurope,Azure portal > VNet > Subnets > Delegated to,High
 E08,Environment,Network,Delegated subnet size per Learn guidance,>=/27 prod,scripts/subnet_size.py,Medium
 E09,Environment,Network,Outbound internet from delegated subnet goes through NAT Gateway / firewall,true,Azure portal > Subnet > NAT gateway / route table,Medium
 E10,Environment,Control,Prod billing policy linked to the right Azure subscription,sub-fab-platform-prod,PPAC > Licensing > Billing policies,Medium

@@ -21,7 +21,7 @@ CHECKS = [
     ("E04", "Environment", "Control", "Each environment restricted to an Entra security group", "true", "PPAC > Environment > Edit > Security group", "High"),
     ("E05", "Environment", "Control", "Environments grouped with rules (environment group)", "true", "PPAC > Manage > Environment groups", "Medium"),
     ("E06", "Environment", "Network", "Prod linked to a subnet-injection enterprise policy (VNet)", "true", "PPAC > Environment > Policies or Get-EnvironmentEnterprisePolicy", "High"),
-    ("E07", "Environment", "Network", "Delegated subnets in the paired regions of the environment geography", "australiaeast+australiasoutheast", "Azure portal > VNet > Subnets > Delegated to", "High"),
+    ("E07", "Environment", "Network", "Delegated subnets in the paired regions of the environment geography", "westeurope+northeurope", "Azure portal > VNet > Subnets > Delegated to", "High"),
     ("E08", "Environment", "Network", "Delegated subnet size per Learn guidance", ">=/27 prod", "scripts/subnet_size.py", "Medium"),
     ("E09", "Environment", "Network", "Outbound internet from delegated subnet goes through NAT Gateway / firewall", "true", "Azure portal > Subnet > NAT gateway / route table", "Medium"),
     ("E10", "Environment", "Control", "Prod billing policy linked to the right Azure subscription", "sub-fab-platform-prod", "PPAC > Licensing > Billing policies", "Medium"),
@@ -46,7 +46,7 @@ with open(DATA / "readiness_checks.csv", "w", newline="", encoding="utf-8") as f
 CURRENT = {
     "T01": "everyone", "T02": "true", "T03": "allowed", "T04": "allowed",
     "E01": "2", "E02": "false", "E03": "false", "E04": "false", "E05": "false",
-    "E06": "false", "E07": "australiaeast", "E08": "none", "E09": "false",
+    "E06": "false", "E07": "westeurope", "E08": "none", "E09": "false",
     "E10": "sub-fab-sandbox", "E11": "allowed-documented", "E12": "sharepoint,dataverse,files,public-websites",
     "A01": "none", "A02": "false", "A03": "false", "A04": "false", "A05": "false",
     "A06": "allowed", "A07": "false", "A08": "false",
@@ -55,8 +55,8 @@ CURRENT = {
 
 PLAN = {
     "client": "Fabrikam Outdoor Play (fictional)",
-    "geography": "Australia",
-    "azure_regions": ["australiaeast", "australiasoutheast"],
+    "geography": "Europe",
+    "azure_regions": ["westeurope", "northeurope"],
     "environments": [
         {"name": "FAB-Agents-Dev", "type": "Sandbox", "managed": True, "security_group": "sg-pp-agents-dev",
          "enterprise_policy": "ep-fab-nonprod", "billing_policy": "bp-fab-nonprod", "data_policy": "dp-agents-dev"},
@@ -71,8 +71,8 @@ PLAN = {
     "azure": {
         "resource_group": "rg-fab-powerplatform",
         "vnets": [
-            {"name": "vnet-fab-pp-aue", "region": "australiaeast", "subnet": "snet-pp-delegated", "cidr": "10.40.8.0/26"},
-            {"name": "vnet-fab-pp-ause", "region": "australiasoutheast", "subnet": "snet-pp-delegated", "cidr": "10.41.8.0/26"},
+            {"name": "vnet-fab-pp-weu", "region": "westeurope", "subnet": "snet-pp-delegated", "cidr": "10.40.8.0/26"},
+            {"name": "vnet-fab-pp-neu", "region": "northeurope", "subnet": "snet-pp-delegated", "cidr": "10.41.8.0/26"},
         ],
         "key_vault": "kv-fab-agents-prod",
         "app_insights": ["appi-fab-agents-nonprod", "appi-fab-agents-prod"],
