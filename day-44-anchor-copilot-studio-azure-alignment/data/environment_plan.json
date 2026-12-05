@@ -1,0 +1,73 @@
+{
+  "client": "Fabrikam Outdoor Play (fictional)",
+  "geography": "Australia",
+  "azure_regions": [
+    "australiaeast",
+    "australiasoutheast"
+  ],
+  "environments": [
+    {
+      "name": "FAB-Agents-Dev",
+      "type": "Sandbox",
+      "managed": true,
+      "security_group": "sg-pp-agents-dev",
+      "enterprise_policy": "ep-fab-nonprod",
+      "billing_policy": "bp-fab-nonprod",
+      "data_policy": "dp-agents-dev"
+    },
+    {
+      "name": "FAB-Agents-Test",
+      "type": "Sandbox",
+      "managed": true,
+      "security_group": "sg-pp-agents-test",
+      "enterprise_policy": "ep-fab-nonprod",
+      "billing_policy": "bp-fab-nonprod",
+      "data_policy": "dp-agents-prod"
+    },
+    {
+      "name": "FAB-Agents-Prod",
+      "type": "Production",
+      "managed": true,
+      "security_group": "sg-pp-agents-prod",
+      "enterprise_policy": "ep-fab-prod",
+      "billing_policy": "bp-fab-prod",
+      "data_policy": "dp-agents-prod"
+    }
+  ],
+  "environment_group": {
+    "name": "eg-fab-agents",
+    "rules": [
+      "Generative AI settings",
+      "Cost controls - Draw from tenant credit pool",
+      "Accessing transcripts from conversations in Copilot Studio agents",
+      "Back-up retention"
+    ]
+  },
+  "azure": {
+    "resource_group": "rg-fab-powerplatform",
+    "vnets": [
+      {
+        "name": "vnet-fab-pp-aue",
+        "region": "australiaeast",
+        "subnet": "snet-pp-delegated",
+        "cidr": "10.40.8.0/26"
+      },
+      {
+        "name": "vnet-fab-pp-ause",
+        "region": "australiasoutheast",
+        "subnet": "snet-pp-delegated",
+        "cidr": "10.41.8.0/26"
+      }
+    ],
+    "key_vault": "kv-fab-agents-prod",
+    "app_insights": [
+      "appi-fab-agents-nonprod",
+      "appi-fab-agents-prod"
+    ],
+    "private_endpoints": [
+      "Key Vault",
+      "Azure SQL (job costing)",
+      "Azure Monitor private link scope"
+    ]
+  }
+}

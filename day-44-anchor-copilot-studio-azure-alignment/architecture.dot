@@ -1,0 +1,39 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 44 · ANCHOR — Align, Network, Control, Harden, Observe, Record</b><br/><font point-size="13" color="#6B7280">Copilot Studio environments set up to match an existing Azure estate<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  mk [label=<<b>Makers</b><br/><font point-size="10">sg-copilot-authors</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  us [label=<<b>Employees</b><br/><font point-size="10">Teams / M365 / website</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_pp { label=<<b>Power Platform (Managed Environments)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  dev [label=<<b>FAB-Agents-Dev</b><br/><font point-size="10">Sandbox · looser data policy</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  tst [label=<<b>FAB-Agents-Test</b><br/><font point-size="10">Sandbox · prod data policy</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  prd [label=<<b>FAB-Agents-Prod</b><br/><font point-size="10">Production · env group rules</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  pipe [label=<<b>Pipelines</b><br/><font point-size="10">managed solutions · approval gate</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  dlp [label=<<b>Data policies</b><br/><font point-size="10">connectors · knowledge · channels · auth</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_cs { label=<<b>Copilot Studio</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  agent [label=<<b>Agents</b><br/><font point-size="10">Entra auth · secure web channel</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_az { label=<<b>Azure (existing estate)</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  ep [label=<<b>Enterprise policy</b><br/><font point-size="10">subnet injection</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  vnet [label=<<b>2 VNets, delegated subnets</b><br/><font point-size="10">paired regions of the geography</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  kv [label=<<b>Key Vault</b><br/><font point-size="10">private endpoint</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  sql [label=<<b>Azure SQL</b><br/><font point-size="10">private endpoint</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  ai [label=<<b>Application Insights</b><br/><font point-size="10">via AMPLS</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  nat [label=<<b>NAT Gateway / firewall</b><br/><font point-size="10">controlled egress</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  bill [label=<<b>Billing policies</b><br/><font point-size="10">pay-as-you-go · Cost Management</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  entra [label=<<b>Entra ID</b><br/><font point-size="10">security groups · sign-in</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  gap [label=<<b>anchor_gap_check.py</b><br/><font point-size="10">24 controls · gap report</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  mk -> dev [label="build"]; dev -> pipe; pipe -> tst; pipe -> prd [label="after approval"];
+  dlp -> tst [style=dashed]; dlp -> prd [style=dashed];
+  us -> agent [label="signed in"]; entra -> agent [style=dashed, label="auth"];
+  prd -> agent [label="hosts"];
+  prd -> ep [label="linked"]; ep -> vnet;
+  agent -> vnet [label="connectors · HTTP"]; vnet -> kv; vnet -> sql; vnet -> ai; vnet -> nat;
+  prd -> bill [label="credits billed"];
+  gap -> prd [style=dotted, label="rerun until 0 High"];
+}

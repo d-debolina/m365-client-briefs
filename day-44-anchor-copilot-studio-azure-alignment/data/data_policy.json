@@ -1,0 +1,27 @@
+{
+  "name": "dp-agents-prod",
+  "scope": "FAB-Agents-Test, FAB-Agents-Prod",
+  "business": [
+    "Microsoft Dataverse",
+    "SharePoint",
+    "Office 365 Outlook",
+    "Microsoft Teams",
+    "Azure Key Vault",
+    "SQL Server",
+    "Knowledge source with SharePoint and OneDrive",
+    "Knowledge source with documents",
+    "Application Insights in Copilot Studio"
+  ],
+  "blocked": [
+    "Chat without Microsoft Entra ID authentication in Copilot Studio",
+    "Knowledge source with public websites and data",
+    "Skills with Copilot Studio",
+    "HTTP (unscoped)",
+    "Facebook channel",
+    "Direct Line channels (unless secured)"
+  ],
+  "non_business": [
+    "everything else, by default"
+  ],
+  "note": "Connector names follow the Copilot Studio entries shown in the data policy editor; check exact names in your tenant."
+}

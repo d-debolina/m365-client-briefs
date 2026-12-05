@@ -1,0 +1,25 @@
+id,level,area,control,target,how_to_check,severity
+T01,Tenant,Align,Copilot Studio authors limited to a security group,group:sg-copilot-authors,PPAC > Settings > Copilot Studio authors,High
+T02,Tenant,Control,Tenant-wide data policy covers all environments,true,PPAC > Security > Data and privacy > Data policy,High
+T03,Tenant,Control,Publishing agents with generative AI allowed only where needed,restricted,PPAC > Copilot > Settings,Medium
+T04,Tenant,Align,Self-service trials for Copilot Studio,blocked,Entra ID / M365 admin: self-service sign-up,Medium
+E01,Environment,Align,"Separate Dev, Test and Prod environments exist",3,PPAC > Manage > Environments,High
+E02,Environment,Align,"Prod is Production type, Dev/Test are Sandbox",true,PPAC > Environments > Type,Medium
+E03,Environment,Control,Test and Prod are Managed Environments,true,PPAC > Environment > Managed Environments,High
+E04,Environment,Control,Each environment restricted to an Entra security group,true,PPAC > Environment > Edit > Security group,High
+E05,Environment,Control,Environments grouped with rules (environment group),true,PPAC > Manage > Environment groups,Medium
+E06,Environment,Network,Prod linked to a subnet-injection enterprise policy (VNet),true,PPAC > Environment > Policies or Get-EnvironmentEnterprisePolicy,High
+E07,Environment,Network,Delegated subnets in the paired regions of the environment geography,australiaeast+australiasoutheast,Azure portal > VNet > Subnets > Delegated to,High
+E08,Environment,Network,Delegated subnet size per Learn guidance,>=/27 prod,scripts/subnet_size.py,Medium
+E09,Environment,Network,Outbound internet from delegated subnet goes through NAT Gateway / firewall,true,Azure portal > Subnet > NAT gateway / route table,Medium
+E10,Environment,Control,Prod billing policy linked to the right Azure subscription,sub-fab-platform-prod,PPAC > Licensing > Billing policies,Medium
+E11,Environment,Control,Cross-geo data movement for generative AI matches policy,allowed-documented,PPAC > Environment > Generative AI features,Medium
+E12,Environment,Control,Knowledge sources limited (no public websites in Prod),"sharepoint,dataverse,files",Data policy > Copilot Studio knowledge connectors,Medium
+A01,Agent,Harden,Agent authentication = Authenticate with Microsoft (or manual Entra),entra,Copilot Studio > Settings > Security > Authentication,High
+A02,Agent,Harden,Web channel secure access on (secret / token),true,Copilot Studio > Settings > Security > Web channel security,High
+A03,Agent,Harden,Secrets come from Key Vault via environment variables,true,Solution > Environment variables (secret type),High
+A04,Agent,Observe,Application Insights connection string set per environment,true,Copilot Studio > Settings > Advanced > Application Insights,Medium
+A05,Agent,Observe,Log sensitive activity properties OFF in Prod,false,Copilot Studio > Settings > Advanced > Application Insights,Medium
+A06,Agent,Harden,Sharing agents with embedded maker credentials blocked (preview setting),blocked,PPAC > Security > Threat detection,Medium
+A07,Agent,Record,Agents live in a custom solution with a custom publisher,true,Copilot Studio > Solutions,Medium
+A08,Agent,Record,"Deployment through pipelines, managed solutions only in Test/Prod",true,Power Platform Pipelines / Azure DevOps,Medium

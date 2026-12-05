@@ -1,0 +1,20 @@
+// ANCHOR: starter queries for Copilot Studio telemetry in Application Insights.
+// Event names come from Copilot Studio's built-in logging; check them in your own customEvents table first.
+
+// 1. Conversations per day, last 14 days (authenticated users give accurate user counts)
+customEvents
+| where timestamp > ago(14d)
+| summarize users = dcount(user_Id), events = count() by bin(timestamp, 1d)
+| render timechart
+
+// 2. Most frequent event names (use this to learn what your agent logs)
+customEvents
+| where timestamp > ago(7d)
+| summarize count() by name
+| order by count_ desc
+
+// 3. Events per agent environment, if you add an "environment" custom dimension from a topic
+customEvents
+| where timestamp > ago(7d)
+| extend env = tostring(customDimensions["environment"])
+| summarize count() by env, name
