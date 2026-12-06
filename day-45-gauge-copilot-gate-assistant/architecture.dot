@@ -1,0 +1,27 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 45 · GAUGE — Gates, Approvals, Updates, Grounded Evidence</b><br/><font point-size="13" color="#6B7280">A scheduled Copilot agent that briefs a PM daily and checks the next approval gate weekly<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  pm [label=<<b>Project manager</b><br/><font point-size="10">Copilot licence, no admin rights</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 (the PM's own data)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mail [label=<<b>Outlook mail</b><br/><font point-size="10">sent + received</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams</b><br/><font point-size="10">group + 1:1 chats · meetings · transcripts</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sp [label=<<b>Project library (SharePoint)</b><br/><font point-size="10">plan · status · playbook per gate<br/>gate-state.md</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_cs { label=<<b>Microsoft Copilot</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  sched [label=<<b>Scheduled prompts</b><br/><font point-size="10">daily (weekdays) · weekly</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  agent [label=<<b>GAUGE agent (Agent Builder)</b><br/><font point-size="10">instructions ≤ 8,000 chars<br/>evidence rules · plays by ID</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  chat [label=<<b>Copilot chat history</b><br/><font point-size="10">where each run's answer lands</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_repo { label=<<b>Repo (test kit)</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  gc [label=<<b>gate_check.py</b><br/><font point-size="10">known-good answer</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  cbud [label=<<b>char_budget.py</b><br/><font point-size="10">instructions + prompts</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  sched -> agent [label="runs prompt"];
+  agent -> mail [label="last 24 h"]; agent -> teams; agent -> sp [label="current gate + criteria"];
+  agent -> chat [label="brief / gate report"];
+  chat -> pm [label="reads, decides"];
+  pm -> sp [label="updates gate-state", style=dashed];
+  gc -> chat [label="compare", style=dotted]; cbud -> agent [style=dotted];
+}

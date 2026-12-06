@@ -1,0 +1,42 @@
+[
+  {
+    "id": "E1",
+    "date": "2027-05-20",
+    "channel": "email",
+    "from": "Megan Bowen",
+    "text": "I approve the baselined plan. Go ahead.",
+    "about": "plan"
+  },
+  {
+    "id": "E2",
+    "date": "2027-06-01",
+    "channel": "file",
+    "from": "Project manager",
+    "text": "requirements-v1.0.docx published to the project library",
+    "about": "requirements"
+  },
+  {
+    "id": "E3",
+    "date": "2027-06-02",
+    "channel": "teams_chat",
+    "from": "Alex Wilber",
+    "text": "Sounds good, thanks for pulling the requirements together!",
+    "about": "requirements"
+  },
+  {
+    "id": "E4",
+    "date": "2027-06-02",
+    "channel": "meeting_transcript",
+    "from": "Adele Vance",
+    "text": "Yes, I'm happy with that, let's sign off later this week.",
+    "about": "requirements"
+  },
+  {
+    "id": "E5",
+    "date": "2027-06-03",
+    "channel": "email",
+    "from": "Adele Vance",
+    "text": "I formally approve requirements v1.0 for the service team.",
+    "about": "requirements"
+  }
+]
