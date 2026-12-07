@@ -1,0 +1,148 @@
+{
+  "organisation": "Fabrikam Holdings (fictional)",
+  "languages": {
+    "default": "ar-SA (right to left)",
+    "translation": [
+      "en-US"
+    ]
+  },
+  "homeSite": {
+    "url": "/sites/fabrikam-home",
+    "type": "Communication site, set as SharePoint home site",
+    "sections": [
+      {
+        "id": "hero",
+        "webPart": "Hero",
+        "purposeEn": "News highlights (pinned)",
+        "titleAr": "أبرز الأخبار"
+      },
+      {
+        "id": "news",
+        "webPart": "News",
+        "purposeEn": "Organisation news, translated pages",
+        "titleAr": "الأخبار"
+      },
+      {
+        "id": "announcements",
+        "webPart": "News (announcement layout)",
+        "purposeEn": "Announcements",
+        "titleAr": "الإعلانات"
+      },
+      {
+        "id": "leadership",
+        "webPart": "Text + Image",
+        "purposeEn": "Leadership message",
+        "titleAr": "كلمة القيادة"
+      },
+      {
+        "id": "my-oracle-tasks",
+        "webPart": "MIRROR: My Oracle tasks (SPFx)",
+        "purposeEn": "Pending approvals, read-only",
+        "titleAr": "مهامي في أوراكل"
+      },
+      {
+        "id": "quick-links",
+        "webPart": "Quick links",
+        "purposeEn": "Top 8 tools",
+        "titleAr": "روابط سريعة"
+      },
+      {
+        "id": "media",
+        "webPart": "Image gallery + Stream video",
+        "purposeEn": "Photo and video centre",
+        "titleAr": "مركز الصور والفيديو"
+      },
+      {
+        "id": "documents",
+        "webPart": "Document library",
+        "purposeEn": "Policies and forms",
+        "titleAr": "السياسات والنماذج"
+      },
+      {
+        "id": "people",
+        "webPart": "People",
+        "purposeEn": "Employee directory and org chart (profile card)",
+        "titleAr": "دليل الموظفين"
+      },
+      {
+        "id": "new-joiners",
+        "webPart": "Highlighted content (Lists)",
+        "purposeEn": "New joiners",
+        "titleAr": "المنضمون الجدد"
+      },
+      {
+        "id": "celebrations",
+        "webPart": "Highlighted content (Lists)",
+        "purposeEn": "Birthdays and recognition",
+        "titleAr": "أعياد الميلاد والتكريم"
+      }
+    ]
+  },
+  "hub": "Fabrikam Intranet hub (home site is the hub)",
+  "departmentSites": [
+    {
+      "url": "/sites/fab-hr",
+      "titleEn": "Human Resources",
+      "titleAr": "الموارد البشرية",
+      "template": "MIRROR Department (site template)",
+      "associatedToHub": true
+    },
+    {
+      "url": "/sites/fab-finance",
+      "titleEn": "Finance",
+      "titleAr": "المالية",
+      "template": "MIRROR Department (site template)",
+      "associatedToHub": true
+    },
+    {
+      "url": "/sites/fab-it",
+      "titleEn": "Information Technology",
+      "titleAr": "تقنية المعلومات",
+      "template": "MIRROR Department (site template)",
+      "associatedToHub": true
+    },
+    {
+      "url": "/sites/fab-operations",
+      "titleEn": "Operations",
+      "titleAr": "العمليات",
+      "template": "MIRROR Department (site template)",
+      "associatedToHub": true
+    },
+    {
+      "url": "/sites/fab-comms",
+      "titleEn": "Corporate Communications",
+      "titleAr": "الاتصال المؤسسي",
+      "template": "MIRROR Department (site template)",
+      "associatedToHub": true
+    }
+  ],
+  "globalNavigation": [
+    {
+      "en": "Home",
+      "ar": "الرئيسية"
+    },
+    {
+      "en": "Departments",
+      "ar": "الإدارات",
+      "children": [
+        "Human Resources",
+        "Finance",
+        "Information Technology",
+        "Operations",
+        "Corporate Communications"
+      ]
+    },
+    {
+      "en": "Policies",
+      "ar": "السياسات"
+    },
+    {
+      "en": "People",
+      "ar": "الموظفون"
+    },
+    {
+      "en": "Help",
+      "ar": "المساعدة"
+    }
+  ]
+}

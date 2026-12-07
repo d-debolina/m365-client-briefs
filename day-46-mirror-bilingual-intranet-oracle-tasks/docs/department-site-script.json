@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/sp/site-design-script-actions.schema.json",
+  "actions": [
+    { "verb": "applyTheme", "themeName": "Fabrikam Intranet" },
+    { "verb": "joinHubSite", "hubSiteId": "<hub-site-id>" },
+    { "verb": "createSPList", "listName": "Department Documents", "templateType": 101,
+      "subactions": [ { "verb": "setDescription", "description": "Policies, forms and procedures for this department" } ] },
+    { "verb": "createSPList", "listName": "Department Announcements", "templateType": 100,
+      "subactions": [
+        { "verb": "addSPField", "fieldType": "DateTime", "displayName": "Expires", "internalName": "MirrorExpires", "addToDefaultView": true }
+      ] },
+    { "verb": "addNavLink", "url": "/Department Documents", "displayName": "Documents" },
+    { "verb": "addNavLink", "url": "/Lists/Department Announcements", "displayName": "Announcements" },
+    { "verb": "setRegionalSettings", "timeZone": "<time-zone-id>", "locale": "<locale-id>", "hourFormat": "24" }
+  ],
+  "bindata": {},
+  "version": 1,
+  "_comment": "Placeholder values: replace <hub-site-id> and pick the right time zone ID for your client. Set the site language (Arabic) when you CREATE the site – it can't be changed afterwards. Turn on page translation (English) in Site settings > Language settings."
+}

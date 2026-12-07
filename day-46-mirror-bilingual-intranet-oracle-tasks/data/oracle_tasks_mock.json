@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "number": 1001,
+      "title": "Expense Report EXM1001 for 20850 SAR",
+      "category": "Expense report",
+      "assignee": "MHADDAD",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-17T05:00:00Z",
+      "fromUser": "RQASSIM",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1001"
+    },
+    {
+      "number": 1002,
+      "title": "Journal batch JB1002",
+      "category": "Journal approval",
+      "assignee": "MHADDAD",
+      "state": "ASSIGNED",
+      "priority": 1,
+      "createdDate": "2027-01-02T03:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1002"
+    },
+    {
+      "number": 1003,
+      "title": "Requisition REQ1003: Network switch",
+      "category": "Purchase requisition",
+      "assignee": "MHADDAD",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-25T07:00:00Z",
+      "fromUser": "TJABER",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1003"
+    },
+    {
+      "number": 1004,
+      "title": "Annual leave request 8 days",
+      "category": "Absence request",
+      "assignee": "MHADDAD",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2027-01-02T01:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1004"
+    },
+    {
+      "number": 1005,
+      "title": "Supplier invoice INV1005 for 11950 SAR",
+      "category": "Invoice approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-21T04:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1005"
+    },
+    {
+      "number": 1006,
+      "title": "Journal batch JB1006",
+      "category": "Journal approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-25T01:00:00Z",
+      "fromUser": "RQASSIM",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1006"
+    },
+    {
+      "number": 1007,
+      "title": "Supplier invoice INV1007 for 15800 SAR",
+      "category": "Invoice approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-31T23:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1007"
+    },
+    {
+      "number": 1008,
+      "title": "Expense Report EXM1008 for 39100 SAR",
+      "category": "Expense report",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-24T00:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1008"
+    },
+    {
+      "number": 1009,
+      "title": "Journal batch JB1009",
+      "category": "Journal approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-30T00:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1009"
+    },
+    {
+      "number": 1010,
+      "title": "Supplier invoice INV1010 for 5550 SAR",
+      "category": "Invoice approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-17T08:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1010"
+    },
+    {
+      "number": 1011,
+      "title": "Supplier invoice INV1011 for 29800 SAR",
+      "category": "Invoice approval",
+      "assignee": "OSALEH",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-15T08:00:00Z",
+      "fromUser": "RQASSIM",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1011"
+    },
+    {
+      "number": 1012,
+      "title": "Annual leave request 7 days",
+      "category": "Absence request",
+      "assignee": "LNASSER",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2026-12-21T06:00:00Z",
+      "fromUser": "TJABER",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1012"
+    },
+    {
+      "number": 1013,
+      "title": "Journal batch JB1013",
+      "category": "Journal approval",
+      "assignee": "LNASSER",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-23T06:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1013"
+    },
+    {
+      "number": 1014,
+      "title": "Supplier invoice INV1014 for 7150 SAR",
+      "category": "Invoice approval",
+      "assignee": "LNASSER",
+      "state": "ASSIGNED",
+      "priority": 2,
+      "createdDate": "2027-01-01T08:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1014"
+    },
+    {
+      "number": 1015,
+      "title": "Supplier invoice INV1015 for 42700 SAR",
+      "category": "Invoice approval",
+      "assignee": "KAZIZ",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-14T23:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1015"
+    },
+    {
+      "number": 1016,
+      "title": "Expense Report EXM1016 for 21150 SAR",
+      "category": "Expense report",
+      "assignee": "KAZIZ",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-23T01:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1016"
+    },
+    {
+      "number": 1017,
+      "title": "Journal batch JB1017",
+      "category": "Journal approval",
+      "assignee": "KAZIZ",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-16T03:00:00Z",
+      "fromUser": "NFARES",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1017"
+    },
+    {
+      "number": 1018,
+      "title": "Expense Report EXM1018 for 31500 SAR",
+      "category": "Expense report",
+      "assignee": "KAZIZ",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2027-01-03T03:00:00Z",
+      "fromUser": "TJABER",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1018"
+    },
+    {
+      "number": 1019,
+      "title": "Journal batch JB1019",
+      "category": "Journal approval",
+      "assignee": "KAZIZ",
+      "state": "ASSIGNED",
+      "priority": 3,
+      "createdDate": "2026-12-30T23:00:00Z",
+      "fromUser": "RQASSIM",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1019"
+    },
+    {
+      "number": 1999,
+      "title": "Old expense already approved",
+      "category": "Expense report",
+      "assignee": "MHADDAD",
+      "state": "COMPLETED",
+      "priority": 3,
+      "createdDate": "2026-12-17T05:00:00Z",
+      "fromUser": "RQASSIM",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1001"
+    },
+    {
+      "number": 1998,
+      "title": "Withdrawn requisition",
+      "category": "Journal approval",
+      "assignee": "MHADDAD",
+      "state": "WITHDRAWN",
+      "priority": 1,
+      "createdDate": "2027-01-02T03:00:00Z",
+      "fromUser": "AHAMDAN",
+      "detailsUrl": "https://fusion.fabrikam.example/fscmUI/faces/FuseWelcome?task=1002"
+    }
+  ]
+}

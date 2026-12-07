@@ -1,0 +1,12 @@
+{
+  "solution": {
+    "name": "mirror-oracle-tasks",
+    "id": "00000000-0000-0000-0000-000000000046",
+    "version": "1.0.0.0",
+    "skipFeatureDeployment": true,
+    "webApiPermissionRequests": [
+      { "resource": "MIRROR Tasks API", "scope": "user_impersonation" }
+    ]
+  },
+  "_comment": "After uploading the .sppkg, an Application Administrator approves this request on SharePoint admin center > Advanced > API access. Grants are tenant-wide (every SPFx solution can use them), so the API must do its own per-user filtering."
+}
