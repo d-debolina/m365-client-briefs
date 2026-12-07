@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 47 · INDEX — Identify, Name, Describe, Expose, eXamine</b><br/><font point-size="13" color="#6B7280">A supplier document site where metadata, views and permissions do the work (and are tested)<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  buy [label=<<b>Purchasing</b><br/><font point-size="10">files &amp; reads</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  appr [label=<<b>Pricing Approvers</b><br/><font point-size="10">approve prices</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  staff [label=<<b>All Staff</b><br/><font point-size="10">technical sheets only</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>SharePoint Online – Supplier Documents site</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  home [label=<<b>Home page</b><br/><font point-size="10">search · quick links · list web parts</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sup [label=<<b>Suppliers list</b><br/><font point-size="10">52 suppliers · lookup source</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cols [label=<<b>12 site columns · 2 content types</b><br/><font point-size="10">Commercial · Technical</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  price [label=<<b>Supplier Pricing</b><br/><font point-size="10">unique permissions · confidential</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  tds [label=<<b>Technical Data Sheets</b><br/><font point-size="10">All Staff read</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  corr [label=<<b>Supplier Correspondence</b><br/><font point-size="10">Purchasing only</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  views [label=<<b>20 saved views</b><br/><font point-size="10">by supplier · stock no. · current · pending</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_kit { label=<<b>INDEX kit (repo)</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  ps [label=<<b>provision-index.ps1</b><br/><font point-size="10">PnP PowerShell from CSV</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  chk [label=<<b>check_acceptance.py</b><br/><font point-size="10">findability + permission tests</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  subgraph cluster_later { label=<<b>Later phase</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  db [label=<<b>External database / AI assistant</b><br/><font point-size="10">Graph · Sites.Selected · IdxExternalId</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  buy -> home; appr -> price [label="Edit"]; staff -> tds [label="Read"]; buy -> corr [label="Edit"];
+  sup -> cols [label="lookup", style=dashed]; cols -> price; cols -> tds; cols -> corr;
+  price -> views [style=dotted]; tds -> views [style=dotted]; corr -> views [style=dotted]; home -> views;
+  ps -> cols [label="creates", style=dotted]; chk -> views [label="tests", style=dotted];
+  db -> tds [label="least-privilege grant", style=dashed];
+}

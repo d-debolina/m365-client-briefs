@@ -1,0 +1,21 @@
+Library,ViewName,Filter,GroupBy,Sort,Columns
+Supplier Pricing,All documents,,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,By supplier,,Supplier,Supplier asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,By stock number,,IdxStockNumber,IdxStockNumber asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,Pending review,IdxReviewStatus=Pending review,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,All documents,,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,By supplier,,Supplier,Supplier asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,By stock number,,IdxStockNumber,IdxStockNumber asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,Pending review,IdxReviewStatus=Pending review,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,All documents,,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,By supplier,,Supplier,Supplier asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,By stock number,,IdxStockNumber,IdxStockNumber asc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,Pending review,IdxReviewStatus=Pending review,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,Current pricing,IdxPriceStatus=Current,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,Superseded pricing,IdxPriceStatus=Superseded,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,Price notices – upcoming,IdxDocType=Price notice,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Pricing,Current pricing by supplier,IdxPriceStatus=Current,Supplier,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,Expiring in 30 days,IdxExpiryDate<=+30,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Technical Data Sheets,Data sheets (TDS),IdxDocType=TDS,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,Received last 30 days,IdxReceivedDate>=-30,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate
+Supplier Correspondence,Commercial only,ContentType=Supplier Commercial Document,,IdxEffectiveDate desc,Name;Supplier;IdxStockNumber;IdxDocType;IdxEffectiveDate

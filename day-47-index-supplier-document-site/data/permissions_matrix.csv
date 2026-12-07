@@ -1,0 +1,14 @@
+Library,Group,PermissionLevel
+Supplier Pricing,Pricing Approvers,Edit
+Supplier Pricing,Purchasing,Read
+Supplier Pricing,Site Owners,Full Control
+Technical Data Sheets,All Staff,Read
+Technical Data Sheets,Purchasing,Edit
+Technical Data Sheets,Quality,Edit
+Technical Data Sheets,Site Owners,Full Control
+Supplier Correspondence,Purchasing,Edit
+Supplier Correspondence,Pricing Approvers,Read
+Supplier Correspondence,Site Owners,Full Control
+Suppliers (list),All Staff,Read
+Suppliers (list),Purchasing,Edit
+Suppliers (list),Site Owners,Full Control

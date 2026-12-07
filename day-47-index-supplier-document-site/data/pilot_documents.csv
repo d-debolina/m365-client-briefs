@@ -1,0 +1,62 @@
+DocID,Library,ContentType,FileName,SupplierID,Supplier,StockNumber,DocType,EffectiveDate,ExpiryDate,PriceStatus,Currency,ReviewStatus,Revision
+D001,Supplier Pricing,Supplier Commercial Document,SUP-001_PRICE_ST-44110_2026-06-29_v1.pdf,SUP-001,Alder Polymers,ST-44110,Price list,2026-06-29,,Superseded,CAD,Approved,
+D002,Supplier Pricing,Supplier Commercial Document,SUP-001_PRICE_ST-44110_2026-12-26_v1.pdf,SUP-001,Alder Polymers,ST-44110,Price list,2026-12-26,,Current,CAD,Approved,
+D003,Supplier Pricing,Supplier Commercial Document,SUP-001_NOTICE_ST-44110_2027-02-14_v1.pdf,SUP-001,Alder Polymers,ST-44110,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D004,Technical Data Sheets,Supplier Technical Document,SUP-001_TDS_ST-44110_2026-10-17_v3.pdf,SUP-001,Alder Polymers,ST-44110,TDS,,2028-02-19,,,Approved,3
+D005,Supplier Correspondence,Supplier Commercial Document,SUP-001_CORR_ALL_2026-12-14_v1.msg,SUP-001,Alder Polymers,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D006,Supplier Pricing,Supplier Commercial Document,SUP-002_PRICE_ST-43179_2026-06-29_v1.pdf,SUP-002,Birch Films,ST-43179,Price list,2026-06-29,,Superseded,CAD,Approved,
+D007,Supplier Pricing,Supplier Commercial Document,SUP-002_PRICE_ST-43179_2026-12-26_v1.pdf,SUP-002,Birch Films,ST-43179,Price list,2026-12-26,,Current,USD,Approved,
+D008,Supplier Pricing,Supplier Commercial Document,SUP-002_NOTICE_ST-43179_2027-02-14_v1.pdf,SUP-002,Birch Films,ST-43179,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D009,Technical Data Sheets,Supplier Technical Document,SUP-002_TDS_ST-43179_2026-10-17_v3.pdf,SUP-002,Birch Films,ST-43179,TDS,,2027-02-04,,,Approved,3
+D010,Supplier Correspondence,Supplier Commercial Document,SUP-002_CORR_ALL_2026-12-10_v1.msg,SUP-002,Birch Films,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D011,Supplier Pricing,Supplier Commercial Document,SUP-003_PRICE_ST-92202_2026-06-29_v1.pdf,SUP-003,Cobalt Coatings,ST-92202,Price list,2026-06-29,,Superseded,CAD,Approved,
+D012,Supplier Pricing,Supplier Commercial Document,SUP-003_PRICE_ST-92202_2026-12-26_v1.pdf,SUP-003,Cobalt Coatings,ST-92202,Price list,2026-12-26,,Current,CAD,Approved,
+D013,Supplier Pricing,Supplier Commercial Document,SUP-003_NOTICE_ST-92202_2027-02-14_v1.pdf,SUP-003,Cobalt Coatings,ST-92202,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D014,Technical Data Sheets,Supplier Technical Document,SUP-003_TDS_ST-92202_2026-10-17_v3.pdf,SUP-003,Cobalt Coatings,ST-92202,TDS,,2028-02-19,,,Approved,3
+D015,Supplier Correspondence,Supplier Commercial Document,SUP-003_CORR_ALL_2026-11-25_v1.msg,SUP-003,Cobalt Coatings,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D016,Supplier Pricing,Supplier Commercial Document,SUP-004_PRICE_ST-67096_2026-06-29_v1.pdf,SUP-004,Dune Polymers,ST-67096,Price list,2026-06-29,,Superseded,USD,Approved,
+D017,Supplier Pricing,Supplier Commercial Document,SUP-004_PRICE_ST-67096_2026-12-26_v1.pdf,SUP-004,Dune Polymers,ST-67096,Price list,2026-12-26,,Current,CAD,Approved,
+D018,Supplier Pricing,Supplier Commercial Document,SUP-004_NOTICE_ST-67096_2027-02-14_v1.pdf,SUP-004,Dune Polymers,ST-67096,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D019,Technical Data Sheets,Supplier Technical Document,SUP-004_TDS_ST-67096_2026-10-17_v3.pdf,SUP-004,Dune Polymers,ST-67096,TDS,,2028-02-19,,,Approved,3
+D020,Supplier Correspondence,Supplier Commercial Document,SUP-004_CORR_ALL_2026-11-17_v1.msg,SUP-004,Dune Polymers,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D021,Supplier Pricing,Supplier Commercial Document,SUP-005_PRICE_ST-93666_2026-06-29_v1.pdf,SUP-005,Ember Films,ST-93666,Price list,2026-06-29,,Superseded,USD,Approved,
+D022,Supplier Pricing,Supplier Commercial Document,SUP-005_PRICE_ST-93666_2026-12-26_v1.pdf,SUP-005,Ember Films,ST-93666,Price list,2026-12-26,,Current,CAD,Approved,
+D023,Supplier Pricing,Supplier Commercial Document,SUP-005_NOTICE_ST-93666_2027-02-14_v1.pdf,SUP-005,Ember Films,ST-93666,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D024,Technical Data Sheets,Supplier Technical Document,SUP-005_TDS_ST-93666_2026-10-17_v3.pdf,SUP-005,Ember Films,ST-93666,TDS,,2027-02-04,,,Approved,3
+D025,Supplier Correspondence,Supplier Commercial Document,SUP-005_CORR_ALL_2026-12-23_v1.msg,SUP-005,Ember Films,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D026,Supplier Pricing,Supplier Commercial Document,SUP-006_PRICE_ST-66575_2026-06-29_v1.pdf,SUP-006,Fjord Coatings,ST-66575,Price list,2026-06-29,,Superseded,CAD,Approved,
+D027,Supplier Pricing,Supplier Commercial Document,SUP-006_PRICE_ST-66575_2026-12-26_v1.pdf,SUP-006,Fjord Coatings,ST-66575,Price list,2026-12-26,,Current,CAD,Approved,
+D028,Supplier Pricing,Supplier Commercial Document,SUP-006_NOTICE_ST-66575_2027-02-14_v1.pdf,SUP-006,Fjord Coatings,ST-66575,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D029,Technical Data Sheets,Supplier Technical Document,SUP-006_TDS_ST-66575_2026-10-17_v3.pdf,SUP-006,Fjord Coatings,ST-66575,TDS,,2027-02-04,,,Approved,3
+D030,Supplier Correspondence,Supplier Commercial Document,SUP-006_CORR_ALL_2027-01-06_v1.msg,SUP-006,Fjord Coatings,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D031,Supplier Pricing,Supplier Commercial Document,SUP-007_PRICE_ST-22899_2026-06-29_v1.pdf,SUP-007,Granite Polymers,ST-22899,Price list,2026-06-29,,Superseded,CAD,Approved,
+D032,Supplier Pricing,Supplier Commercial Document,SUP-007_PRICE_ST-22899_2026-12-26_v1.pdf,SUP-007,Granite Polymers,ST-22899,Price list,2026-12-26,,Current,USD,Approved,
+D033,Supplier Pricing,Supplier Commercial Document,SUP-007_NOTICE_ST-22899_2027-02-14_v1.pdf,SUP-007,Granite Polymers,ST-22899,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D034,Technical Data Sheets,Supplier Technical Document,SUP-007_TDS_ST-22899_2026-10-17_v3.pdf,SUP-007,Granite Polymers,ST-22899,TDS,,2027-02-04,,,Approved,3
+D035,Supplier Correspondence,Supplier Commercial Document,SUP-007_CORR_ALL_2026-12-28_v1.msg,SUP-007,Granite Polymers,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D036,Supplier Pricing,Supplier Commercial Document,SUP-008_PRICE_ST-68185_2026-06-29_v1.pdf,SUP-008,Harbor Films,ST-68185,Price list,2026-06-29,,Superseded,CAD,Approved,
+D037,Supplier Pricing,Supplier Commercial Document,SUP-008_PRICE_ST-68185_2026-12-26_v1.pdf,SUP-008,Harbor Films,ST-68185,Price list,2026-12-26,,Current,CAD,Approved,
+D038,Supplier Pricing,Supplier Commercial Document,SUP-008_NOTICE_ST-68185_2027-02-14_v1.pdf,SUP-008,Harbor Films,ST-68185,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D039,Technical Data Sheets,Supplier Technical Document,SUP-008_TDS_ST-68185_2026-10-17_v3.pdf,SUP-008,Harbor Films,ST-68185,TDS,,2027-02-04,,,Approved,3
+D040,Supplier Correspondence,Supplier Commercial Document,SUP-008_CORR_ALL_2026-12-22_v1.msg,SUP-008,Harbor Films,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D041,Supplier Pricing,Supplier Commercial Document,SUP-009_PRICE_ST-12716_2026-06-29_v1.pdf,SUP-009,Iris Coatings,ST-12716,Price list,2026-06-29,,Superseded,USD,Approved,
+D042,Supplier Pricing,Supplier Commercial Document,SUP-009_PRICE_ST-12716_2026-12-26_v1.pdf,SUP-009,Iris Coatings,ST-12716,Price list,2026-12-26,,Current,CAD,Approved,
+D043,Supplier Pricing,Supplier Commercial Document,SUP-009_NOTICE_ST-12716_2027-02-14_v1.pdf,SUP-009,Iris Coatings,ST-12716,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D044,Technical Data Sheets,Supplier Technical Document,SUP-009_TDS_ST-12716_2026-10-17_v3.pdf,SUP-009,Iris Coatings,ST-12716,TDS,,2027-02-04,,,Approved,3
+D045,Supplier Correspondence,Supplier Commercial Document,SUP-009_CORR_ALL_2026-11-28_v1.msg,SUP-009,Iris Coatings,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D046,Supplier Pricing,Supplier Commercial Document,SUP-010_PRICE_ST-77064_2026-06-29_v1.pdf,SUP-010,Juniper Polymers,ST-77064,Price list,2026-06-29,,Superseded,USD,Approved,
+D047,Supplier Pricing,Supplier Commercial Document,SUP-010_PRICE_ST-77064_2026-12-26_v1.pdf,SUP-010,Juniper Polymers,ST-77064,Price list,2026-12-26,,Current,CAD,Approved,
+D048,Supplier Pricing,Supplier Commercial Document,SUP-010_NOTICE_ST-77064_2027-02-14_v1.pdf,SUP-010,Juniper Polymers,ST-77064,Price notice,2027-02-14,,Pending review,USD,Pending review,
+D049,Technical Data Sheets,Supplier Technical Document,SUP-010_TDS_ST-77064_2026-10-17_v3.pdf,SUP-010,Juniper Polymers,ST-77064,TDS,,2028-02-19,,,Approved,3
+D050,Supplier Correspondence,Supplier Commercial Document,SUP-010_CORR_ALL_2026-12-09_v1.msg,SUP-010,Juniper Polymers,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D051,Supplier Pricing,Supplier Commercial Document,SUP-011_PRICE_ST-84361_2026-06-29_v1.pdf,SUP-011,Kestrel Films,ST-84361,Price list,2026-06-29,,Superseded,CAD,Approved,
+D052,Supplier Pricing,Supplier Commercial Document,SUP-011_PRICE_ST-84361_2026-12-26_v1.pdf,SUP-011,Kestrel Films,ST-84361,Price list,2026-12-26,,Current,CAD,Approved,
+D053,Supplier Pricing,Supplier Commercial Document,SUP-011_NOTICE_ST-84361_2027-02-14_v1.pdf,SUP-011,Kestrel Films,ST-84361,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D054,Technical Data Sheets,Supplier Technical Document,SUP-011_TDS_ST-84361_2026-10-17_v3.pdf,SUP-011,Kestrel Films,ST-84361,TDS,,2027-02-04,,,Approved,3
+D055,Supplier Correspondence,Supplier Commercial Document,SUP-011_CORR_ALL_2026-11-17_v1.msg,SUP-011,Kestrel Films,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D056,Supplier Pricing,Supplier Commercial Document,SUP-012_PRICE_ST-81230_2026-06-29_v1.pdf,SUP-012,Lumen Coatings,ST-81230,Price list,2026-06-29,,Superseded,USD,Approved,
+D057,Supplier Pricing,Supplier Commercial Document,SUP-012_PRICE_ST-81230_2026-12-26_v1.pdf,SUP-012,Lumen Coatings,ST-81230,Price list,2026-12-26,,Current,CAD,Approved,
+D058,Supplier Pricing,Supplier Commercial Document,SUP-012_NOTICE_ST-81230_2027-02-14_v1.pdf,SUP-012,Lumen Coatings,ST-81230,Price notice,2027-02-14,,Pending review,CAD,Pending review,
+D059,Technical Data Sheets,Supplier Technical Document,SUP-012_TDS_ST-81230_2026-10-17_v3.pdf,SUP-012,Lumen Coatings,ST-81230,TDS,,2027-02-04,,,Approved,3
+D060,Supplier Correspondence,Supplier Commercial Document,SUP-012_CORR_ALL_2026-12-21_v1.msg,SUP-012,Lumen Coatings,ALL,Correspondence,2026-11-16,,Current,,Approved,
+D999,Supplier Pricing,Supplier Commercial Document,Price list FINAL (2).pdf,SUP-001,Alder Polymers,ST-44110,Price list,2026-06-29,,Superseded,CAD,Approved,

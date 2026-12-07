@@ -1,0 +1,13 @@
+InternalName,DisplayName,Type,Required,AppliesTo,Indexed,Notes
+IdxSupplier,Supplier,Lookup(Suppliers.SupplierName),Yes,Both,Yes,Lookup to the Suppliers list; also shows SupplierID
+IdxStockNumber,Stock number,Text,No,Both,Yes,Format ST-#####; ALL when the document covers a whole range
+IdxDocType,Document type,Choice,Yes,Both,Yes,"Commercial: Price list, Price notice, Quotation, Contract, Correspondence. Technical: TDS, SDS, Certificate, Spec"
+IdxEffectiveDate,Effective date,Date,Yes,Commercial,Yes,Date the price or terms start
+IdxExpiryDate,Expiry date,Date,No,Both,Yes,Blank = no expiry
+IdxPriceStatus,Price status,Choice,Yes,Commercial,Yes,"Current, Superseded, Pending review"
+IdxCurrency,Currency,Choice,No,Commercial,No,"CAD, USD, EUR"
+IdxReviewStatus,Review status,Choice,Yes,Both,Yes,"Pending review, Approved, Rejected"
+IdxRevision,Revision,Text,No,Technical,No,"Supplier's revision, e.g. 3 or C"
+IdxMaterialGrade,Material grade,Text,No,Technical,No,Free text from the data sheet
+IdxReceivedDate,Received date,Date,No,Both,Yes,When the email or file arrived
+IdxExternalId,External ID,Text,No,Both,Yes,Hidden in forms; filled later by the database integration

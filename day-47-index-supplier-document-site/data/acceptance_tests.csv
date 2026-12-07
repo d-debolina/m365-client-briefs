@@ -1,0 +1,12 @@
+TestID,Type,Description,Input,Expected
+F01,find,Current price list for one stock number returns exactly one document,Library=Supplier Pricing;IdxStockNumber=ST-44110;IdxPriceStatus=Current,1
+F02,find,Every supplier in the pilot has exactly one current price list,Library=Supplier Pricing;IdxPriceStatus=Current;IdxDocType=Price list;per=SupplierID,1
+F03,find,Pending review queue shows all price notices,Library=Supplier Pricing;IdxReviewStatus=Pending review,12
+F04,find,All files follow the naming standard,naming,0 failures
+F05,find,Every document has the required columns for its content type,required,0 failures
+P01,permission,Pricing approver can open Supplier Pricing,amira.p@tailspin.example|Supplier Pricing,Edit
+P02,permission,Purchasing can read but not edit Supplier Pricing,ben.k@tailspin.example|Supplier Pricing,Read
+P03,permission,Quality can NOT see Supplier Pricing,chloe.q@tailspin.example|Supplier Pricing,None
+P04,permission,All Staff can NOT see Supplier Pricing,dev.s@tailspin.example|Supplier Pricing,None
+P05,permission,All Staff can read Technical Data Sheets,dev.s@tailspin.example|Technical Data Sheets,Read
+P06,permission,All Staff can NOT see Supplier Correspondence,dev.s@tailspin.example|Supplier Correspondence,None

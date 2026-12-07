@@ -1,0 +1,44 @@
+{
+  "group": "Tailspin Supplier Documents",
+  "contentTypes": [
+    {
+      "name": "Supplier Commercial Document",
+      "parent": "Document",
+      "columns": [
+        "IdxSupplier",
+        "IdxStockNumber",
+        "IdxDocType",
+        "IdxEffectiveDate",
+        "IdxExpiryDate",
+        "IdxPriceStatus",
+        "IdxCurrency",
+        "IdxReviewStatus",
+        "IdxReceivedDate",
+        "IdxExternalId"
+      ],
+      "libraries": [
+        "Supplier Pricing",
+        "Supplier Correspondence"
+      ]
+    },
+    {
+      "name": "Supplier Technical Document",
+      "parent": "Document",
+      "columns": [
+        "IdxSupplier",
+        "IdxStockNumber",
+        "IdxDocType",
+        "IdxExpiryDate",
+        "IdxReviewStatus",
+        "IdxRevision",
+        "IdxMaterialGrade",
+        "IdxReceivedDate",
+        "IdxExternalId"
+      ],
+      "libraries": [
+        "Technical Data Sheets",
+        "Supplier Correspondence"
+      ]
+    }
+  ]
+}
