@@ -1,0 +1,1002 @@
+ClientID,ClientName,Country,ReturnType,Frequency,DueDay,ToEmail,CcEmails,Active,Owner
+CL-0001,Northwind Labs 0001,Australia,BAS,Quarterly,21,accounts@northwindlabs0.example.org,director@northwindlabs0.example.org;ops@northwindlabs0.example.org;owner@northwindlabs0.example.org,Yes,Karan
+CL-0002,Trey Systems 0002,United Arab Emirates,VAT,Monthly,28,accounts@treysystems000.example.org,,Yes,Ravi
+CL-0003,Woodgrove Textiles 0003,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovetexti.example.com,,Yes,Ravi
+CL-0004,Northwind Traders 0004,Singapore,GST,Monthly,30,accounts@northwindtrade.example.org,director@northwindtrade.example.org;finance@northwindtrade.example.org;ops@northwindtrade.example.org,Yes,Ravi
+CL-0005,Margie Traders 0005,United Kingdom,PAYE,Monthly,7,accounts@margietraders0.example.org,finance@margietraders0.example.org,Yes,Karan
+CL-0006,Proseware Pharma 0006,United Arab Emirates,VAT,Monthly,28,accounts@prosewarepharm.example.org,owner@prosewarepharm.example.org,Yes,Meera
+CL-0007,Lamna Exports 0007,Australia,BAS,Quarterly,21,accounts@lamnaexports00.example.org,,Yes,Ravi
+CL-0008,Woodgrove Labs 0008,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovelabs0.example.org,ops@woodgrovelabs0.example.org,Yes,Asha
+CL-0009,Proseware Farms 0009,United Kingdom,PAYE,Monthly,7,accounts@prosewarefarms.example.net,,Yes,Karan
+CL-0010,Lamna Studio 0010,Singapore,GST,Monthly,30,accounts@lamnastudio001.example.com,finance@lamnastudio001.example.com,Yes,Ravi
+CL-0011,Tailspin Logistics 0011,Australia,BAS,Quarterly,21,accounts@tailspinlogist.example.com,ops@tailspinlogist.example.com,Yes,Nisha
+CL-0012,Trey Motors 0012,Singapore,GST,Monthly,30,accounts@@broken.example.com,,Yes,Nisha
+CL-0013,Margie Foods 0013,United Kingdom,VAT,Monthly,7,accounts@margiefoods001.example.com,,Yes,Meera
+CL-0014,Margie Pharma 0014,United Kingdom,VAT,Monthly,7,accounts@margiepharma00.example.org,ops@margiepharma00.example.org;owner@margiepharma00.example.org,Yes,Nisha
+CL-0015,Northwind Textiles 0015,India,TDS,Monthly,20,accounts@northwindtexti.example.com,finance@northwindtexti.example.com;owner@northwindtexti.example.com;ops@northwindtexti.example.com,No,Nisha
+CL-0016,Adventure Retail 0016,Singapore,GST,Monthly,30,accounts@adventureretai.example.com,ops@adventureretai.example.com,Yes,Asha
+CL-0017,Litware Systems 0017,United Arab Emirates,VAT,Monthly,28,accounts@litwaresystems.example.com,,Yes,Ravi
+CL-0018,Northwind Textiles 0018,United Arab Emirates,VAT,Monthly,28,accounts@northwindtexti.example.net,finance@northwindtexti.example.net,Yes,Nisha
+CL-0019,Fabrikam Retail 0019,Singapore,GST,Monthly,30,accounts@fabrikamretail.example.org,,Yes,Nisha
+CL-0020,Margie Retail 0020,India,TDS,Monthly,20,accounts@margieretail00.example.com,,Yes,Asha
+CL-0021,Alpine Pharma 0021,India,TDS,Monthly,20,accounts@alpinepharma00.example.org,director@alpinepharma00.example.org;finance@alpinepharma00.example.org,Yes,Meera
+CL-0022,Tailspin Logistics 0022,United Kingdom,PAYE,Monthly,7,accounts@tailspinlogist.example.com,ops@tailspinlogist.example.com;owner@tailspinlogist.example.com,Yes,Asha
+CL-0023,Northwind Builders 0023,United Arab Emirates,VAT,Monthly,28,accounts@northwindbuild.example.com,ops@northwindbuild.example.com,No,Nisha
+CL-0024,Tailspin Systems 0024,Australia,BAS,Quarterly,21,accounts@tailspinsystem.example.org,finance@tailspinsystem.example.org,Yes,Nisha
+CL-0025,Contoso Exports 0025,United Arab Emirates,VAT,Monthly,28,accounts@contosoexports.example.com,ops@contosoexports.example.com;finance@contosoexports.example.com;owner@contosoexports.example.com,Yes,Asha
+CL-0026,Trey Logistics 0026,India,GST,Monthly,20,accounts@treylogistics0.example.com,owner@treylogistics0.example.com;ops@treylogistics0.example.com,Yes,Ravi
+CL-0027,Margie Studio 0027,India,GST,Monthly,20,accounts@margiestudio00.example.com,finance@margiestudio00.example.com;ops@margiestudio00.example.com;director@margiestudio00.example.com,Yes,Meera
+CL-0028,Northwind Farms 0028,India,TDS,Monthly,20,accounts@northwindfarms.example.com,ops@northwindfarms.example.com,Yes,Nisha
+CL-0029,Litware Pharma 0029,Australia,BAS,Quarterly,21,accounts@litwarepharma0.example.net,finance@litwarepharma0.example.net,Yes,Nisha
+CL-0030,Coho Consulting 0030,India,GST,Monthly,20,accounts@cohoconsulting.example.org,director@cohoconsulting.example.org,Yes,Asha
+CL-0031,Lamna Farms 0031,United Arab Emirates,VAT,Monthly,28,accounts@lamnafarms0031.example.net,director@lamnafarms0031.example.net;finance@lamnafarms0031.example.net,Yes,Karan
+CL-0032,Lamna Studio 0032,India,TDS,Monthly,20,accounts@lamnastudio003.example.com,director@lamnastudio003.example.com;finance@lamnastudio003.example.com,Yes,Meera
+CL-0033,Bellows Farms 0033,United Arab Emirates,VAT,Monthly,28,accounts@bellowsfarms00.example.com,,Yes,Asha
+CL-0034,Proseware Systems 0034,India,TDS,Monthly,20,accounts@prosewaresyste.example.org,finance@prosewaresyste.example.org,Yes,Meera
+CL-0035,Adventure Motors 0035,Singapore,GST,Monthly,30,accounts@adventuremotor.example.com,director@adventuremotor.example.com,Yes,Karan
+CL-0036,Alpine Motors 0036,India,GST,Monthly,20,accounts@alpinemotors00.example.com,director@alpinemotors00.example.com;ops@alpinemotors00.example.com,Yes,Nisha
+CL-0037,Wingtip Clinic 0037,United Kingdom,PAYE,Monthly,7,accounts@wingtipclinic0.example.net,owner@wingtipclinic0.example.net,Yes,Nisha
+CL-0038,Fabrikam Traders 0038,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamtrader.example.net,director@fabrikamtrader.example.net,Yes,Asha
+CL-0039,Bellows Builders 0039,Singapore,GST,Monthly,30,accounts@bellowsbuilder.example.com,owner@bellowsbuilder.example.com;finance@bellowsbuilder.example.com,Yes,Ravi
+CL-0040,Fabrikam Retail 0040,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamretail.example.com,owner@fabrikamretail.example.com,Yes,Karan
+CL-0041,Adventure Foods 0041,India,TDS,Monthly,20,accounts@adventurefoods.example.com,finance@adventurefoods.example.com;ops@adventurefoods.example.com,Yes,Asha
+CL-0042,Coho Consulting 0042,United Kingdom,PAYE,Monthly,7,accounts@cohoconsulting.example.net,ops@cohoconsulting.example.net;owner@cohoconsulting.example.net;director@cohoconsulting.example.net,Yes,Karan
+CL-0043,Woodgrove Traders 0043,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovetrade.example.com,owner@woodgrovetrade.example.com;director@woodgrovetrade.example.com,Yes,Nisha
+CL-0044,Woodgrove Retail 0044,India,TDS,Monthly,20,accounts@woodgroveretai.example.com,ops@woodgroveretai.example.com;owner@woodgroveretai.example.com;director@woodgroveretai.example.com,Yes,Meera
+CL-0045,Coho Logistics 0045,United Arab Emirates,VAT,Monthly,28,accounts@cohologistics0.example.net,,No,Asha
+CL-0046,Bellows Retail 0046,India,GST,Monthly,20,accounts@bellowsretail0.example.org,director@bellowsretail0.example.org;finance@bellowsretail0.example.org;owner@bellowsretail0.example.org,Yes,Asha
+CL-0047,Coho Studio 0047,United Arab Emirates,VAT,Monthly,28,accounts@cohostudio0047.example.org,ops@cohostudio0047.example.org,Yes,Asha
+CL-0048,Contoso Traders 0048,India,GST,Monthly,20,accounts@contosotraders.example.org,ops@contosotraders.example.org,Yes,Ravi
+CL-0049,Coho Textiles 0049,India,TDS,Monthly,20,accounts@cohotextiles00.example.com,,Yes,Nisha
+CL-0050,Woodgrove Labs 0050,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovelabs0.example.org,finance@woodgrovelabs0.example.org,Yes,Meera
+CL-0051,Lamna Foods 0051,Singapore,GST,Monthly,30,accounts@lamnafoods0051.example.org,owner@lamnafoods0051.example.org;finance@lamnafoods0051.example.org;director@lamnafoods0051.example.org,Yes,Nisha
+CL-0052,Adventure Studio 0052,Australia,BAS,Quarterly,21,accounts@adventurestudi.example.org,ops@adventurestudi.example.org,Yes,Meera
+CL-0053,Wingtip Systems 0053,India,TDS,Monthly,20,accounts@wingtipsystems.example.com,ops@wingtipsystems.example.com;finance@wingtipsystems.example.com;director@wingtipsystems.example.com,Yes,Ravi
+CL-0054,Adventure Systems 0054,United Kingdom,VAT,Monthly,7,accounts@adventuresyste.example.org,director@adventuresyste.example.org,Yes,Meera
+CL-0055,Litware Exports 0055,India,TDS,Monthly,20,accounts@litwareexports.example.com,finance@litwareexports.example.com,Yes,Karan
+CL-0056,Tailspin Logistics 0056,Australia,BAS,Quarterly,21,accounts@tailspinlogist.example.net,ops@tailspinlogist.example.net,Yes,Nisha
+CL-0057,Trey Foods 0057,India,GST,Monthly,20,accounts@treyfoods0057.example.net,finance@treyfoods0057.example.net;owner@treyfoods0057.example.net;ops@treyfoods0057.example.net,Yes,Karan
+CL-0058,Coho Pharma 0058,United Arab Emirates,VAT,Monthly,28,accounts@cohopharma0058.example.com,"finance@example.com, owner@example.com",Yes,Karan
+CL-0059,Trey Logistics 0059,United Kingdom,VAT,Monthly,7,accounts@treylogistics0.example.com,ops@treylogistics0.example.com;director@treylogistics0.example.com;owner@treylogistics0.example.com,Yes,Asha
+CL-0060,Wingtip Consulting 0060,United Arab Emirates,VAT,Monthly,28,accounts@wingtipconsult.example.org,ops@wingtipconsult.example.org;finance@wingtipconsult.example.org,Yes,Karan
+CL-0061,Tailspin Retail 0061,Singapore,GST,Monthly,30,accounts@tailspinretail.example.com,director@tailspinretail.example.com,Yes,Nisha
+CL-0062,Litware Studio 0062,Singapore,GST,Monthly,30,accounts@litwarestudio0.example.com,,Yes,Meera
+CL-0063,Woodgrove Retail 0063,Singapore,GST,Monthly,30,accounts@woodgroveretai.example.net,finance@woodgroveretai.example.net;director@woodgroveretai.example.net;ops@woodgroveretai.example.net,Yes,Nisha
+CL-0064,Tailspin Builders 0064,Singapore,GST,Monthly,30,accounts@tailspinbuilde.example.org,,Yes,Asha
+CL-0065,Alpine Consulting 0065,United Arab Emirates,VAT,Monthly,28,accounts@alpineconsulti.example.com,finance@alpineconsulti.example.com,No,Nisha
+CL-0066,Alpine Studio 0066,United Kingdom,PAYE,Monthly,7,accounts@alpinestudio00.example.org,ops@alpinestudio00.example.org;director@alpinestudio00.example.org;owner@alpinestudio00.example.org,Yes,Ravi
+CL-0067,Bellows Exports 0067,United Kingdom,VAT,Monthly,7,accounts@bellowsexports.example.com,,Yes,Nisha
+CL-0068,Proseware Logistics 0068,Australia,BAS,Quarterly,21,accounts@prosewarelogis.example.com,,Yes,Nisha
+CL-0069,Lamna Motors 0069,Australia,BAS,Quarterly,21,accounts@lamnamotors006.example.net,,Yes,Karan
+CL-0070,Adventure Retail 0070,Singapore,GST,Monthly,30,accounts@adventureretai.example.org,,Yes,Asha
+CL-0071,Northwind Farms 0071,Singapore,GST,Monthly,30,accounts@northwindfarms.example.net,director@northwindfarms.example.net;owner@northwindfarms.example.net,Yes,Ravi
+CL-0072,Bellows Textiles 0072,Australia,BAS,Quarterly,21,accounts@bellowstextile.example.org,,Yes,Asha
+CL-0073,Lamna Foods 0073,India,TDS,Monthly,20,accounts@lamnafoods0073.example.com,director@lamnafoods0073.example.com,Yes,Meera
+CL-0074,Coho Farms 0074,United Kingdom,PAYE,Monthly,7,accounts@cohofarms0074.example.net,director@cohofarms0074.example.net;owner@cohofarms0074.example.net,Yes,Karan
+CL-0075,Woodgrove Logistics 0075,United Kingdom,PAYE,Monthly,7,accounts@woodgrovelogis.example.net,finance@woodgrovelogis.example.net;director@woodgrovelogis.example.net;owner@woodgrovelogis.example.net,Yes,Nisha
+CL-0076,Adventure Foods 0076,Singapore,GST,Monthly,30,accounts@adventurefoods.example.com,finance@adventurefoods.example.com,Yes,Asha
+CL-0077,Coho Clinic 0077,Singapore,GST,Monthly,30,accounts@cohoclinic0077.example.org,finance@cohoclinic0077.example.org;ops@cohoclinic0077.example.org,Yes,Ravi
+CL-0078,Coho Farms 0078,India,GST,Monthly,20,accounts@cohofarms0078.example.net,director@cohofarms0078.example.net,Yes,Nisha
+CL-0079,Trey Retail 0079,Singapore,GST,Monthly,30,accounts@treyretail0079.example.com,,Yes,Ravi
+CL-0080,Bellows Builders 0080,United Arab Emirates,VAT,Monthly,28,accounts@bellowsbuilder.example.com,ops@bellowsbuilder.example.com,Yes,Nisha
+CL-0081,Coho Exports 0081,United Arab Emirates,VAT,Monthly,28,accounts@cohoexports008.example.net,owner@cohoexports008.example.net,Yes,Ravi
+CL-0082,Fabrikam Consulting 0082,Singapore,GST,Monthly,30,accounts@fabrikamconsul.example.net,,Yes,Karan
+CL-0083,Litware Pharma 0083,Australia,BAS,Quarterly,21,accounts@litwarepharma0.example.com,,Yes,Ravi
+CL-0084,Margie Consulting 0084,Australia,BAS,Quarterly,21,accounts@margieconsulti.example.org,director@margieconsulti.example.org,Yes,Karan
+CL-0085,Bellows Labs 0085,United Kingdom,VAT,Monthly,7,accounts@bellowslabs008.example.com,owner@bellowslabs008.example.com;finance@bellowslabs008.example.com,Yes,Meera
+CL-0086,Woodgrove Farms 0086,United Kingdom,VAT,Monthly,7,accounts@woodgrovefarms.example.com,,Yes,Asha
+CL-0087,Lamna Consulting 0087,Australia,BAS,Quarterly,21,accounts@lamnaconsultin.example.com,director@lamnaconsultin.example.com;finance@lamnaconsultin.example.com,Yes,Asha
+CL-0088,Proseware Foods 0088,India,GST,Monthly,20,accounts@prosewarefoods.example.net,finance@prosewarefoods.example.net,Yes,Asha
+CL-0089,Alpine Builders 0089,Singapore,GST,Monthly,30,accounts@alpinebuilders.example.org,director@alpinebuilders.example.org,Yes,Ravi
+CL-0090,Contoso Foods 0090,Australia,BAS,Quarterly,21,accounts@contosofoods00.example.com,owner@contosofoods00.example.com;ops@contosofoods00.example.com;director@contosofoods00.example.com,Yes,Meera
+CL-0091,Lamna Foods 0091,United Arab Emirates,VAT,Monthly,28,accounts@lamnafoods0091.example.org,,Yes,Asha
+CL-0092,Woodgrove Clinic 0092,United Arab Emirates,VAT,Monthly,28,accounts@woodgroveclini.example.net,director@woodgroveclini.example.net;ops@woodgroveclini.example.net,Yes,Asha
+CL-0093,Wingtip Traders 0093,United Kingdom,VAT,Monthly,7,accounts@wingtiptraders.example.org,ops@wingtiptraders.example.org;director@wingtiptraders.example.org,Yes,Meera
+CL-0094,Woodgrove Foods 0094,India,GST,Monthly,20,accounts@woodgrovefoods.example.net,,Yes,Nisha
+CL-0095,Alpine Systems 0095,Australia,BAS,Quarterly,21,accounts@alpinesystems0.example.org,ops@alpinesystems0.example.org,Yes,Karan
+CL-0096,Alpine Builders 0096,Singapore,GST,Monthly,30,accounts@alpinebuilders.example.org,director@alpinebuilders.example.org;ops@alpinebuilders.example.org;finance@alpinebuilders.example.org,Yes,Meera
+CL-0097,Fabrikam Pharma 0097,Singapore,GST,Monthly,30,accounts@fabrikampharma.example.com,ops@fabrikampharma.example.com;finance@fabrikampharma.example.com,Yes,Karan
+CL-0098,Contoso Consulting 0098,United Arab Emirates,VAT,Monthly,28,accounts@contosoconsult.example.com,owner@contosoconsult.example.com,Yes,Karan
+CL-0099,Tailspin Logistics 0099,India,TDS,Monthly,20,accounts@tailspinlogist.example.net,owner@tailspinlogist.example.net;finance@tailspinlogist.example.net;ops@tailspinlogist.example.net,Yes,Nisha
+CL-0100,Northwind Builders 0100,United Arab Emirates,VAT,Monthly,28,accounts@northwindbuild.example.com,finance@northwindbuild.example.com;director@northwindbuild.example.com,Yes,Nisha
+CL-0101,Litware Builders 0101,Australia,BAS,Quarterly,21,accounts@litwarebuilder.example.net,finance@litwarebuilder.example.net,Yes,Asha
+CL-0102,Lamna Pharma 0102,United Kingdom,VAT,Monthly,7,accounts@lamnapharma010.example.org,finance@lamnapharma010.example.org;ops@lamnapharma010.example.org;director@lamnapharma010.example.org,Yes,Nisha
+CL-0103,Litware Textiles 0103,United Arab Emirates,VAT,Monthly,28,accounts@litwaretextile.example.com,director@litwaretextile.example.com,No,Meera
+CL-0104,Alpine Motors 0104,United Arab Emirates,VAT,Monthly,28,accounts@alpinemotors01.example.net,owner@alpinemotors01.example.net,Yes,Asha
+CL-0105,Margie Retail 0105,Australia,BAS,Quarterly,21,accounts@margieretail01.example.net,owner@margieretail01.example.net;finance@margieretail01.example.net,Yes,Karan
+CL-0106,Trey Studio 0106,United Kingdom,VAT,Monthly,7,accounts@treystudio0106.example.org,ops@treystudio0106.example.org;finance@treystudio0106.example.org;director@treystudio0106.example.org,Yes,Meera
+CL-0107,Proseware Clinic 0107,Australia,BAS,Quarterly,21,accounts@prosewareclini.example.com,ops@prosewareclini.example.com;director@prosewareclini.example.com;owner@prosewareclini.example.com,Yes,Meera
+CL-0108,Woodgrove Retail 0108,Singapore,GST,Monthly,30,accounts@woodgroveretai.example.com,director@woodgroveretai.example.com,Yes,Asha
+CL-0109,Margie Studio 0109,India,GST,Monthly,20,accounts@margiestudio01.example.com,,Yes,Nisha
+CL-0110,Tailspin Logistics 0110,United Kingdom,VAT,Monthly,7,accounts@tailspinlogist.example.com,owner@tailspinlogist.example.com;finance@tailspinlogist.example.com;director@tailspinlogist.example.com,Yes,Karan
+CL-0111,Lamna Systems 0111,United Kingdom,VAT,Monthly,7,accounts@lamnasystems01.example.net,,Yes,Karan
+CL-0112,Fabrikam Studio 0112,United Kingdom,VAT,Monthly,7,accounts@fabrikamstudio.example.net,ops@fabrikamstudio.example.net,Yes,Karan
+CL-0113,Litware Consulting 0113,United Kingdom,PAYE,Monthly,7,accounts@litwareconsult.example.net,director@litwareconsult.example.net,Yes,Meera
+CL-0114,Wingtip Builders 0114,India,GST,Monthly,20,accounts@wingtipbuilder.example.org,ops@wingtipbuilder.example.org,Yes,Karan
+CL-0115,Coho Farms 0115,United Arab Emirates,VAT,Monthly,28,accounts@cohofarms0115.example.com,ops@cohofarms0115.example.com,Yes,Asha
+CL-0116,Bellows Retail 0116,United Kingdom,PAYE,Monthly,7,accounts@bellowsretail0.example.org,finance@bellowsretail0.example.org,Yes,Meera
+CL-0117,Woodgrove Logistics 0117,Singapore,GST,Monthly,30,accounts@woodgrovelogis.example.com,,Yes,Ravi
+CL-0118,Bellows Traders 0118,United Arab Emirates,VAT,Monthly,28,accounts@bellowstraders.example.net,finance@bellowstraders.example.net;director@bellowstraders.example.net,Yes,Meera
+CL-0119,Wingtip Clinic 0119,Australia,BAS,Quarterly,21,accounts@wingtipclinic0.example.net,finance@wingtipclinic0.example.net;ops@wingtipclinic0.example.net,Yes,Ravi
+CL-0120,Tailspin Foods 0120,United Arab Emirates,VAT,Monthly,28,accounts@tailspinfoods0.example.net,finance@tailspinfoods0.example.net,Yes,Ravi
+CL-0121,Alpine Systems 0121,Singapore,GST,Monthly,30,accounts@alpinesystems0.example.org,,Yes,Nisha
+CL-0122,Proseware Pharma 0122,Australia,BAS,Quarterly,21,accounts@prosewarepharm.example.net,director@prosewarepharm.example.net,Yes,Karan
+CL-0123,Wingtip Foods 0123,United Kingdom,VAT,Monthly,7,accounts@wingtipfoods01.example.org,finance@wingtipfoods01.example.org,Yes,Ravi
+CL-0124,Trey Studio 0124,Singapore,GST,Monthly,30,accounts@treystudio0124.example.org,,Yes,Meera
+CL-0125,Coho Retail 0125,India,TDS,Monthly,20,accounts@cohoretail0125.example.net,ops@cohoretail0125.example.net;owner@cohoretail0125.example.net;finance@cohoretail0125.example.net,Yes,Nisha
+CL-0126,Woodgrove Foods 0126,Singapore,GST,Monthly,30,accounts@woodgrovefoods.example.net,,Yes,Nisha
+CL-0127,Adventure Foods 0127,United Kingdom,PAYE,Monthly,7,accounts@adventurefoods.example.org,finance@adventurefoods.example.org,Yes,Ravi
+CL-0128,Contoso Logistics 0128,United Arab Emirates,VAT,Monthly,28,accounts@contosologisti.example.com,finance@contosologisti.example.com,Yes,Ravi
+CL-0129,Adventure Farms 0129,Singapore,GST,Monthly,30,accounts@adventurefarms.example.org,owner@adventurefarms.example.org;director@adventurefarms.example.org;ops@adventurefarms.example.org,Yes,Nisha
+CL-0130,Woodgrove Motors 0130,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovemotor.example.com,ops@woodgrovemotor.example.com,Yes,Nisha
+CL-0131,Coho Systems 0131,United Kingdom,VAT,Monthly,7,accounts@cohosystems013.example.net,,Yes,Karan
+CL-0132,Bellows Foods 0132,United Kingdom,PAYE,Monthly,7,accounts@bellowsfoods01.example.net,,Yes,Ravi
+CL-0133,Contoso Farms 0133,India,GST,Monthly,20,accounts@contosofarms01.example.org,owner@contosofarms01.example.org;finance@contosofarms01.example.org;director@contosofarms01.example.org,Yes,Meera
+CL-0134,Woodgrove Pharma 0134,Singapore,GST,Monthly,30,accounts@woodgrovepharm.example.net,ops@woodgrovepharm.example.net,Yes,Nisha
+CL-0135,Proseware Exports 0135,Australia,BAS,Quarterly,21,accounts@prosewareexpor.example.com,finance@prosewareexpor.example.com,Yes,Meera
+CL-0136,Woodgrove Clinic 0136,Singapore,GST,Monthly,30,accounts@woodgroveclini.example.org,owner@woodgroveclini.example.org;director@woodgroveclini.example.org,Yes,Nisha
+CL-0137,Proseware Clinic 0137,United Arab Emirates,VAT,Monthly,28,accounts@prosewareclini.example.com,director@prosewareclini.example.com;owner@prosewareclini.example.com;ops@prosewareclini.example.com,Yes,Nisha
+CL-0138,Litware Labs 0138,United Kingdom,VAT,Monthly,7,accounts@litwarelabs013.example.net,director@litwarelabs013.example.net,Yes,Karan
+CL-0139,Adventure Studio 0139,India,TDS,Monthly,20,accounts@adventurestudi.example.net,owner@adventurestudi.example.net,Yes,Nisha
+CL-0140,Contoso Clinic 0140,Australia,BAS,Quarterly,21,accounts@contosoclinic0.example.net,owner@contosoclinic0.example.net;director@contosoclinic0.example.net,No,Meera
+CL-0141,Proseware Logistics 0141,United Kingdom,PAYE,Monthly,7,accounts@prosewarelogis.example.org,finance@prosewarelogis.example.org,Yes,Nisha
+CL-0142,Proseware Clinic 0142,United Arab Emirates,VAT,Monthly,28,accounts@prosewareclini.example.com,,Yes,Asha
+CL-0143,Litware Logistics 0143,United Arab Emirates,VAT,Monthly,28,accounts@litwarelogisti.example.org,owner@litwarelogisti.example.org;ops@litwarelogisti.example.org;director@litwarelogisti.example.org,Yes,Nisha
+CL-0144,Fabrikam Studio 0144,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamstudio.example.net,,Yes,Ravi
+CL-0145,Tailspin Logistics 0145,Singapore,GST,Monthly,30,accounts@tailspinlogist.example.net,,Yes,Ravi
+CL-0146,Fabrikam Builders 0146,Singapore,GST,Monthly,30,accounts@fabrikambuilde.example.com,finance@fabrikambuilde.example.com;ops@fabrikambuilde.example.com,Yes,Asha
+CL-0147,Adventure Farms 0147,United Arab Emirates,VAT,Monthly,28,accounts@adventurefarms.example.net,owner@adventurefarms.example.net,Yes,Meera
+CL-0148,Woodgrove Retail 0148,Singapore,GST,Monthly,30,accounts@woodgroveretai.example.com,owner@woodgroveretai.example.com;director@woodgroveretai.example.com;finance@woodgroveretai.example.com,Yes,Asha
+CL-0149,Bellows Farms 0149,Singapore,GST,Monthly,30,accounts@bellowsfarms01.example.org,,Yes,Meera
+CL-0150,Wingtip Retail 0150,Singapore,GST,Monthly,30,accounts@wingtipretail0.example.com,owner@wingtipretail0.example.com;finance@wingtipretail0.example.com;director@wingtipretail0.example.com,Yes,Meera
+CL-0151,Adventure Textiles 0151,Australia,BAS,Quarterly,21,accounts@adventuretexti.example.org,,Yes,Asha
+CL-0152,Tailspin Pharma 0152,United Arab Emirates,VAT,Monthly,28,accounts@tailspinpharma.example.net,ops@tailspinpharma.example.net,Yes,Nisha
+CL-0153,Adventure Motors 0153,Singapore,GST,Monthly,30,accounts@adventuremotor.example.org,finance@adventuremotor.example.org;owner@adventuremotor.example.org,Yes,Karan
+CL-0154,Coho Traders 0154,Australia,BAS,Quarterly,21,accounts@cohotraders015.example.com,director@cohotraders015.example.com;finance@cohotraders015.example.com;ops@cohotraders015.example.com,Yes,Meera
+CL-0155,Tailspin Foods 0155,Australia,BAS,Quarterly,21,accounts@tailspinfoods0.example.net,director@tailspinfoods0.example.net;finance@tailspinfoods0.example.net,Yes,Ravi
+CL-0156,Contoso Textiles 0156,Singapore,GST,Monthly,30,accounts@contosotextile.example.org,ops@contosotextile.example.org;director@contosotextile.example.org;owner@contosotextile.example.org,Yes,Asha
+CL-0157,Trey Exports 0157,United Kingdom,VAT,Monthly,7,accounts@treyexports015.example.org,director@treyexports015.example.org,Yes,Asha
+CL-0158,Wingtip Labs 0158,United Arab Emirates,VAT,Monthly,28,accounts@wingtiplabs015.example.com,,Yes,Ravi
+CL-0159,Bellows Builders 0159,India,GST,Monthly,20,accounts@bellowsbuilder.example.com,director@bellowsbuilder.example.com;owner@bellowsbuilder.example.com,Yes,Nisha
+CL-0160,Coho Systems 0160,United Arab Emirates,VAT,Monthly,28,accounts@cohosystems016.example.com,director@cohosystems016.example.com;finance@cohosystems016.example.com;ops@cohosystems016.example.com,Yes,Ravi
+CL-0161,Wingtip Studio 0161,Australia,BAS,Quarterly,21,accounts@wingtipstudio0.example.net,ops@wingtipstudio0.example.net,Yes,Nisha
+CL-0162,Trey Textiles 0162,Singapore,GST,Monthly,30,accounts@treytextiles01.example.org,finance@treytextiles01.example.org;ops@treytextiles01.example.org;owner@treytextiles01.example.org,Yes,Asha
+CL-0163,Wingtip Builders 0163,United Kingdom,VAT,Monthly,7,accounts@wingtipbuilder.example.org,ops@wingtipbuilder.example.org,No,Asha
+CL-0164,Wingtip Studio 0164,Australia,BAS,Quarterly,21,accounts@wingtipstudio0.example.com,owner@wingtipstudio0.example.com;director@wingtipstudio0.example.com,Yes,Meera
+CL-0165,Wingtip Foods 0165,United Arab Emirates,VAT,Monthly,28,accounts@wingtipfoods01.example.net,ops@wingtipfoods01.example.net,Yes,Meera
+CL-0166,Fabrikam Systems 0166,United Kingdom,VAT,Monthly,7,accounts@fabrikamsystem.example.net,owner@fabrikamsystem.example.net;ops@fabrikamsystem.example.net;finance@fabrikamsystem.example.net,Yes,Meera
+CL-0167,Tailspin Farms 0167,United Kingdom,VAT,Monthly,7,accounts@tailspinfarms0.example.net,finance@tailspinfarms0.example.net,Yes,Nisha
+CL-0168,Margie Logistics 0168,United Kingdom,PAYE,Monthly,7,accounts@margielogistic.example.com,finance@margielogistic.example.com;ops@margielogistic.example.com,Yes,Karan
+CL-0169,Margie Logistics 0169,United Arab Emirates,VAT,Monthly,28,accounts@margielogistic.example.org,director@margielogistic.example.org;owner@margielogistic.example.org,Yes,Meera
+CL-0170,Bellows Clinic 0170,Singapore,GST,Monthly,30,accounts@bellowsclinic0.example.com,director@bellowsclinic0.example.com,Yes,Ravi
+CL-0171,Contoso Clinic 0171,India,GST,Monthly,20,accounts@contosoclinic0.example.net,ops@contosoclinic0.example.net;owner@contosoclinic0.example.net;finance@contosoclinic0.example.net,No,Meera
+CL-0172,Northwind Clinic 0172,Australia,BAS,Quarterly,21,accounts@northwindclini.example.com,,Yes,Ravi
+CL-0173,Fabrikam Pharma 0173,United Kingdom,PAYE,Monthly,7,accounts@fabrikampharma.example.com,ops@fabrikampharma.example.com,Yes,Karan
+CL-0174,Litware Pharma 0174,Australia,BAS,Quarterly,21,accounts@litwarepharma0.example.com,finance@litwarepharma0.example.com;owner@litwarepharma0.example.com;director@litwarepharma0.example.com,Yes,Asha
+CL-0175,Lamna Studio 0175,Singapore,GST,Monthly,30,accounts@lamnastudio017.example.net,finance@lamnastudio017.example.net;ops@lamnastudio017.example.net,Yes,Karan
+CL-0176,Alpine Foods 0176,United Kingdom,VAT,Monthly,7,accounts@alpinefoods017.example.net,finance@alpinefoods017.example.net,Yes,Asha
+CL-0177,Adventure Exports 0177,Australia,BAS,Quarterly,21,accounts@adventureexpor.example.net,owner@adventureexpor.example.net;director@adventureexpor.example.net,No,Nisha
+CL-0178,Bellows Logistics 0178,Singapore,GST,Monthly,30,accounts@bellowslogisti.example.org,,Yes,Ravi
+CL-0179,Contoso Textiles 0179,United Arab Emirates,VAT,Monthly,28,accounts@contosotextile.example.net,,Yes,Asha
+CL-0180,Tailspin Textiles 0180,United Arab Emirates,VAT,Monthly,28,accounts@tailspintextil.example.org,owner@tailspintextil.example.org,Yes,Meera
+CL-0181,Tailspin Studio 0181,India,TDS,Monthly,20,accounts@tailspinstudio.example.org,finance@tailspinstudio.example.org,Yes,Ravi
+CL-0182,Northwind Clinic 0182,Australia,BAS,Quarterly,21,accounts@northwindclini.example.com,owner@northwindclini.example.com;finance@northwindclini.example.com,Yes,Nisha
+CL-0183,Tailspin Traders 0183,United Kingdom,VAT,Monthly,7,accounts@tailspintrader.example.net,finance@tailspintrader.example.net;owner@tailspintrader.example.net,Yes,Meera
+CL-0184,Bellows Traders 0184,Singapore,GST,Monthly,30,accounts@bellowstraders.example.com,ops@bellowstraders.example.com;owner@bellowstraders.example.com;director@bellowstraders.example.com,Yes,Karan
+CL-0185,Woodgrove Pharma 0185,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovepharm.example.com,ops@woodgrovepharm.example.com,Yes,Karan
+CL-0186,Wingtip Exports 0186,Singapore,GST,Monthly,30,accounts@wingtipexports.example.org,,Yes,Asha
+CL-0187,Margie Exports 0187,United Kingdom,VAT,Monthly,7,accounts@margieexports0.example.net,,Yes,Asha
+CL-0188,Proseware Textiles 0188,India,TDS,Monthly,20,accounts@prosewaretexti.example.com,finance@prosewaretexti.example.com;ops@prosewaretexti.example.com,Yes,Meera
+CL-0189,Wingtip Pharma 0189,United Arab Emirates,VAT,Monthly,28,accounts@wingtippharma0.example.org,,Yes,Meera
+CL-0190,Bellows Clinic 0190,India,GST,Monthly,20,accounts@bellowsclinic0.example.org,owner@bellowsclinic0.example.org,Yes,Ravi
+CL-0191,Bellows Traders 0191,Singapore,GST,Monthly,30,accounts@bellowstraders.example.com,finance@bellowstraders.example.com;ops@bellowstraders.example.com,Yes,Karan
+CL-0192,Margie Textiles 0192,Singapore,GST,Monthly,30,accounts@margietextiles.example.net,ops@margietextiles.example.net,Yes,Meera
+CL-0193,Trey Pharma 0193,India,TDS,Monthly,20,accounts@treypharma0193.example.com,director@treypharma0193.example.com,Yes,Karan
+CL-0194,Litware Consulting 0194,Australia,BAS,Quarterly,21,accounts@litwareconsult.example.net,ops@litwareconsult.example.net,Yes,Nisha
+CL-0195,Coho Exports 0195,Singapore,GST,Monthly,30,accounts@cohoexports019.example.com,finance@cohoexports019.example.com;owner@cohoexports019.example.com;ops@cohoexports019.example.com,Yes,Asha
+CL-0196,Litware Exports 0196,United Kingdom,PAYE,Monthly,7,accounts@litwareexports.example.com,,Yes,Karan
+CL-0197,Adventure Pharma 0197,Singapore,GST,Monthly,30,accounts@adventurepharm.example.com,finance@adventurepharm.example.com;ops@adventurepharm.example.com;owner@adventurepharm.example.com,Yes,Asha
+CL-0198,Alpine Farms 0198,United Arab Emirates,VAT,Monthly,28,accounts@alpinefarms019.example.org,director@alpinefarms019.example.org,Yes,Asha
+CL-0199,Woodgrove Farms 0199,United Kingdom,VAT,Monthly,7,accounts@woodgrovefarms.example.org,finance@woodgrovefarms.example.org;director@woodgrovefarms.example.org;ops@woodgrovefarms.example.org,Yes,Nisha
+CL-0200,Litware Traders 0200,Australia,BAS,Quarterly,21,accounts@litwaretraders.example.net,director@litwaretraders.example.net;ops@litwaretraders.example.net;finance@litwaretraders.example.net,Yes,Meera
+CL-0201,Bellows Logistics 0201,Australia,BAS,Quarterly,21,accounts@bellowslogisti.example.net,director@bellowslogisti.example.net,Yes,Meera
+CL-0202,Northwind Pharma 0202,United Kingdom,PAYE,Monthly,7,accounts@northwindpharm.example.org,finance@northwindpharm.example.org;owner@northwindpharm.example.org;director@northwindpharm.example.org,Yes,Nisha
+CL-0203,Woodgrove Retail 0203,Australia,BAS,Quarterly,21,accounts@woodgroveretai.example.net,owner@woodgroveretai.example.net,Yes,Nisha
+CL-0204,Northwind Retail 0204,Singapore,GST,Monthly,30,,director@northwindretai.example.org,Yes,Karan
+CL-0205,Coho Consulting 0205,India,TDS,Monthly,20,accounts@cohoconsulting.example.com,owner@cohoconsulting.example.com;director@cohoconsulting.example.com,Yes,Asha
+CL-0206,Coho Exports 0206,Australia,BAS,Quarterly,21,accounts@cohoexports020.example.org,ops@cohoexports020.example.org,Yes,Meera
+CL-0207,Wingtip Builders 0207,United Kingdom,VAT,Monthly,7,accounts@wingtipbuilder.example.net,owner@wingtipbuilder.example.net;ops@wingtipbuilder.example.net;finance@wingtipbuilder.example.net,Yes,Meera
+CL-0208,Contoso Farms 0208,Australia,BAS,Quarterly,21,accounts@contosofarms02.example.net,finance@contosofarms02.example.net,Yes,Asha
+CL-0209,Margie Traders 0209,United Arab Emirates,VAT,Monthly,28,accounts@margietraders0.example.org,ops@margietraders0.example.org;director@margietraders0.example.org;owner@margietraders0.example.org,Yes,Karan
+CL-0210,Bellows Logistics 0210,Australia,BAS,Quarterly,21,accounts@bellowslogisti.example.org,ops@bellowslogisti.example.org;finance@bellowslogisti.example.org,Yes,Nisha
+CL-0211,Bellows Pharma 0211,India,TDS,Monthly,20,accounts@bellowspharma0.example.net,,Yes,Meera
+CL-0212,Trey Motors 0212,United Kingdom,VAT,Monthly,7,accounts@treymotors0212.example.org,owner@treymotors0212.example.org,Yes,Nisha
+CL-0213,Lamna Logistics 0213,United Kingdom,VAT,Monthly,7,accounts@lamnalogistics.example.net,owner@lamnalogistics.example.net;director@lamnalogistics.example.net,Yes,Asha
+CL-0214,Trey Exports 0214,United Arab Emirates,VAT,Monthly,28,accounts@treyexports021.example.net,ops@treyexports021.example.net;director@treyexports021.example.net;finance@treyexports021.example.net,Yes,Meera
+CL-0215,Litware Motors 0215,United Arab Emirates,VAT,Monthly,28,accounts@litwaremotors0.example.com,,Yes,Nisha
+CL-0216,Litware Foods 0216,Singapore,GST,Monthly,30,accounts@litwarefoods02.example.net,ops@litwarefoods02.example.net,Yes,Asha
+CL-0217,Lamna Motors 0217,Australia,BAS,Quarterly,21,accounts@lamnamotors021.example.org,owner@lamnamotors021.example.org;ops@lamnamotors021.example.org;finance@lamnamotors021.example.org,Yes,Nisha
+CL-0218,Woodgrove Traders 0218,Singapore,GST,Monthly,30,accounts@woodgrovetrade.example.org,owner@woodgrovetrade.example.org;director@woodgrovetrade.example.org,Yes,Meera
+CL-0219,Trey Motors 0219,India,TDS,Monthly,20,accounts@treymotors0219.example.org,finance@treymotors0219.example.org;director@treymotors0219.example.org;ops@treymotors0219.example.org,Yes,Ravi
+CL-0220,Trey Textiles 0220,Australia,BAS,Quarterly,21,accounts@treytextiles02.example.org,ops@treytextiles02.example.org;director@treytextiles02.example.org,Yes,Karan
+CL-0221,Trey Textiles 0221,United Kingdom,VAT,Monthly,7,accounts@treytextiles02.example.com,director@treytextiles02.example.com,Yes,Ravi
+CL-0222,Northwind Pharma 0222,India,GST,Monthly,20,accounts@northwindpharm.example.net,director@northwindpharm.example.net;finance@northwindpharm.example.net;owner@northwindpharm.example.net,Yes,Karan
+CL-0223,Northwind Pharma 0223,India,GST,Monthly,20,accounts@northwindpharm.example.com,ops@northwindpharm.example.com,Yes,Meera
+CL-0224,Coho Systems 0224,Singapore,GST,Monthly,30,accounts@cohosystems022.example.net,finance@cohosystems022.example.net;director@cohosystems022.example.net,No,Karan
+CL-0225,Contoso Retail 0225,India,GST,Monthly,20,accounts@contosoretail0.example.org,owner@contosoretail0.example.org,Yes,Nisha
+CL-0226,Bellows Logistics 0226,Australia,BAS,Quarterly,21,accounts@bellowslogisti.example.net,owner@bellowslogisti.example.net,Yes,Nisha
+CL-0227,Coho Motors 0227,United Kingdom,PAYE,Monthly,7,accounts@cohomotors0227.example.org,finance@cohomotors0227.example.org;ops@cohomotors0227.example.org;owner@cohomotors0227.example.org,Yes,Nisha
+CL-0228,Litware Studio 0228,United Arab Emirates,VAT,Monthly,28,accounts@litwarestudio0.example.org,,Yes,Ravi
+CL-0229,Trey Motors 0229,United Kingdom,PAYE,Monthly,7,accounts@treymotors0229.example.com,ops@treymotors0229.example.com,Yes,Ravi
+CL-0230,Adventure Textiles 0230,Singapore,GST,Monthly,30,accounts@adventuretexti.example.net,,Yes,Karan
+CL-0231,Alpine Foods 0231,Singapore,GST,Monthly,30,accounts@alpinefoods023.example.com,owner@alpinefoods023.example.com,Yes,Nisha
+CL-0232,Alpine Farms 0232,United Kingdom,PAYE,Monthly,7,accounts@alpinefarms023.example.org,director@alpinefarms023.example.org;owner@alpinefarms023.example.org;finance@alpinefarms023.example.org,Yes,Nisha
+CL-0233,Margie Exports 0233,Australia,BAS,Quarterly,21,accounts@margieexports0.example.net,director@margieexports0.example.net,Yes,Ravi
+CL-0234,Litware Exports 0234,India,GST,Monthly,20,accounts@litwareexports.example.net,,Yes,Meera
+CL-0235,Margie Traders 0235,Australia,BAS,Quarterly,21,accounts@margietraders0.example.net,finance@margietraders0.example.net;ops@margietraders0.example.net;director@margietraders0.example.net,Yes,Nisha
+CL-0236,Alpine Systems 0236,United Arab Emirates,VAT,Monthly,28,accounts@alpinesystems0.example.net,,Yes,Ravi
+CL-0237,Lamna Labs 0237,United Arab Emirates,VAT,Monthly,28,accounts@lamnalabs0237.example.net,finance@lamnalabs0237.example.net;ops@lamnalabs0237.example.net;owner@lamnalabs0237.example.net,Yes,Nisha
+CL-0238,Coho Exports 0238,United Arab Emirates,VAT,Monthly,28,accounts@cohoexports023.example.net,finance@cohoexports023.example.net;owner@cohoexports023.example.net,Yes,Asha
+CL-0239,Coho Logistics 0239,Singapore,GST,Monthly,30,accounts@cohologistics0.example.net,,Yes,Ravi
+CL-0240,Wingtip Logistics 0240,United Kingdom,PAYE,Monthly,7,accounts@wingtiplogisti.example.net,,Yes,Nisha
+CL-0241,Contoso Exports 0241,United Kingdom,VAT,Monthly,7,accounts@contosoexports.example.com,,Yes,Nisha
+CL-0242,Tailspin Clinic 0242,Australia,BAS,Quarterly,21,accounts@tailspinclinic.example.net,director@tailspinclinic.example.net,Yes,Nisha
+CL-0243,Margie Studio 0243,Australia,BAS,Quarterly,21,accounts@margiestudio02.example.org,director@margiestudio02.example.org,Yes,Ravi
+CL-0244,Woodgrove Consulting 0244,United Kingdom,PAYE,Monthly,7,accounts@woodgroveconsu.example.com,ops@woodgroveconsu.example.com,Yes,Asha
+CL-0245,Fabrikam Pharma 0245,Singapore,GST,Monthly,30,accounts@fabrikampharma.example.org,ops@fabrikampharma.example.org,Yes,Meera
+CL-0246,Woodgrove Builders 0246,Australia,BAS,Quarterly,21,accounts@woodgrovebuild.example.org,finance@woodgrovebuild.example.org,Yes,Ravi
+CL-0247,Proseware Studio 0247,India,GST,Monthly,20,accounts@prosewarestudi.example.net,,Yes,Meera
+CL-0248,Wingtip Clinic 0248,Australia,BAS,Quarterly,21,accounts@wingtipclinic0.example.org,finance@wingtipclinic0.example.org,Yes,Ravi
+CL-0249,Trey Studio 0249,United Kingdom,VAT,Monthly,7,accounts@treystudio0249.example.com,,Yes,Meera
+CL-0250,Contoso Foods 0250,Singapore,GST,Monthly,30,accounts@contosofoods02.example.org,director@contosofoods02.example.org;ops@contosofoods02.example.org,Yes,Ravi
+CL-0251,Litware Retail 0251,United Kingdom,VAT,Monthly,7,accounts@litwareretail0.example.net,director@litwareretail0.example.net,Yes,Asha
+CL-0252,Fabrikam Studio 0252,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamstudio.example.net,owner@fabrikamstudio.example.net;director@fabrikamstudio.example.net;ops@fabrikamstudio.example.net,Yes,Ravi
+CL-0253,Woodgrove Foods 0253,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovefoods.example.net,owner@woodgrovefoods.example.net,Yes,Ravi
+CL-0254,Wingtip Studio 0254,Singapore,GST,Monthly,30,accounts@wingtipstudio0.example.org,director@wingtipstudio0.example.org;ops@wingtipstudio0.example.org;finance@wingtipstudio0.example.org,Yes,Karan
+CL-0255,Coho Studio 0255,Australia,BAS,Quarterly,21,accounts@cohostudio0255.example.net,director@cohostudio0255.example.net;finance@cohostudio0255.example.net;owner@cohostudio0255.example.net,Yes,Asha
+CL-0256,Margie Systems 0256,India,TDS,Monthly,20,accounts@margiesystems0.example.org,finance@margiesystems0.example.org;director@margiesystems0.example.org;owner@margiesystems0.example.org,Yes,Meera
+CL-0257,Bellows Labs 0257,Singapore,GST,Monthly,30,accounts@bellowslabs025.example.com,ops@bellowslabs025.example.com;finance@bellowslabs025.example.com;owner@bellowslabs025.example.com,Yes,Karan
+CL-0258,Contoso Traders 0258,Singapore,GST,Monthly,30,accounts@contosotraders.example.org,ops@contosotraders.example.org,Yes,Asha
+CL-0259,Wingtip Exports 0259,Singapore,GST,Monthly,30,accounts@wingtipexports.example.org,finance@wingtipexports.example.org;director@wingtipexports.example.org;ops@wingtipexports.example.org,Yes,Karan
+CL-0260,Margie Retail 0260,United Arab Emirates,VAT,Monthly,28,accounts@margieretail02.example.net,finance@margieretail02.example.net,Yes,Nisha
+CL-0261,Lamna Traders 0261,United Arab Emirates,VAT,Monthly,28,accounts@lamnatraders02.example.net,finance@lamnatraders02.example.net;ops@lamnatraders02.example.net;owner@lamnatraders02.example.net,Yes,Nisha
+CL-0262,Proseware Logistics 0262,India,TDS,Monthly,20,accounts@prosewarelogis.example.org,director@prosewarelogis.example.org;finance@prosewarelogis.example.org,Yes,Asha
+CL-0263,Coho Motors 0263,India,GST,Monthly,20,accounts@cohomotors0263.example.net,ops@cohomotors0263.example.net;owner@cohomotors0263.example.net,Yes,Meera
+CL-0264,Wingtip Labs 0264,United Kingdom,VAT,Monthly,7,accounts@wingtiplabs026.example.org,director@wingtiplabs026.example.org,Yes,Karan
+CL-0265,Trey Foods 0265,Singapore,GST,Monthly,30,accounts@treyfoods0265.example.org,,Yes,Meera
+CL-0266,Proseware Studio 0266,Australia,BAS,Quarterly,21,accounts@prosewarestudi.example.org,owner@prosewarestudi.example.org;director@prosewarestudi.example.org;ops@prosewarestudi.example.org,Yes,Karan
+CL-0267,Alpine Consulting 0267,Singapore,GST,Monthly,30,accounts@alpineconsulti.example.org,,Yes,Meera
+CL-0268,Alpine Farms 0268,India,GST,Monthly,20,accounts@alpinefarms026.example.net,ops@alpinefarms026.example.net,Yes,Meera
+CL-0269,Fabrikam Consulting 0269,India,TDS,Monthly,20,accounts@fabrikamconsul.example.org,,Yes,Meera
+CL-0270,Lamna Labs 0270,United Kingdom,VAT,Monthly,7,accounts@lamnalabs0270.example.net,director@lamnalabs0270.example.net,Yes,Asha
+CL-0271,Alpine Logistics 0271,Singapore,GST,Monthly,30,accounts@alpinelogistic.example.org,director@alpinelogistic.example.org,No,Nisha
+CL-0272,Northwind Clinic 0272,United Kingdom,VAT,Monthly,7,accounts@northwindclini.example.org,finance@northwindclini.example.org;director@northwindclini.example.org,Yes,Asha
+CL-0273,Tailspin Pharma 0273,India,TDS,Monthly,20,accounts@tailspinpharma.example.net,,Yes,Asha
+CL-0274,Bellows Exports 0274,Australia,BAS,Quarterly,21,accounts@bellowsexports.example.org,,Yes,Karan
+CL-0275,Bellows Textiles 0275,United Kingdom,PAYE,Monthly,7,accounts@bellowstextile.example.com,director@bellowstextile.example.com;finance@bellowstextile.example.com,Yes,Meera
+CL-0276,Fabrikam Builders 0276,United Arab Emirates,VAT,Monthly,28,accounts@fabrikambuilde.example.com,,Yes,Nisha
+CL-0277,Adventure Studio 0277,United Kingdom,VAT,Monthly,7,accounts@adventurestudi.example.org,ops@adventurestudi.example.org,Yes,Karan
+CL-0278,Alpine Systems 0278,United Arab Emirates,VAT,Monthly,28,accounts@alpinesystems0.example.com,owner@alpinesystems0.example.com,Yes,Asha
+CL-0279,Tailspin Exports 0279,United Kingdom,VAT,Monthly,7,accounts@tailspinexport.example.com,owner@tailspinexport.example.com;ops@tailspinexport.example.com,Yes,Asha
+CL-0280,Fabrikam Farms 0280,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamfarms0.example.org,finance@fabrikamfarms0.example.org,Yes,Ravi
+CL-0281,Contoso Builders 0281,United Kingdom,PAYE,Monthly,7,accounts@contosobuilder.example.org,ops@contosobuilder.example.org;finance@contosobuilder.example.org,Yes,Ravi
+CL-0282,Contoso Exports 0282,United Arab Emirates,VAT,Monthly,28,accounts@contosoexports.example.com,owner@contosoexports.example.com;director@contosoexports.example.com;ops@contosoexports.example.com,Yes,Karan
+CL-0283,Coho Systems 0283,United Kingdom,PAYE,Monthly,7,accounts@cohosystems028.example.com,,Yes,Meera
+CL-0284,Tailspin Foods 0284,Singapore,GST,Monthly,30,accounts@tailspinfoods0.example.org,ops@tailspinfoods0.example.org;director@tailspinfoods0.example.org;finance@tailspinfoods0.example.org,Yes,Karan
+CL-0285,Bellows Systems 0285,Singapore,GST,Monthly,30,accounts@bellowssystems.example.org,ops@bellowssystems.example.org;owner@bellowssystems.example.org,Yes,Nisha
+CL-0286,Trey Retail 0286,Singapore,GST,Monthly,30,accounts@treyretail0286.example.org,finance@treyretail0286.example.org,Yes,Nisha
+CL-0287,Litware Farms 0287,United Arab Emirates,VAT,Monthly,28,accounts@litwarefarms02.example.org,,Yes,Asha
+CL-0288,Adventure Textiles 0288,Australia,BAS,Quarterly,21,accounts@adventuretexti.example.net,finance@adventuretexti.example.net;ops@adventuretexti.example.net;owner@adventuretexti.example.net,Yes,Karan
+CL-0289,Margie Retail 0289,Singapore,GST,Monthly,30,accounts@margieretail02.example.com,owner@margieretail02.example.com,Yes,Karan
+CL-0290,Bellows Farms 0290,United Kingdom,PAYE,Monthly,7,accounts@bellowsfarms02.example.net,,Yes,Karan
+CL-0291,Litware Retail 0291,United Arab Emirates,VAT,Monthly,28,accounts@litwareretail0.example.com,,Yes,Asha
+CL-0292,Wingtip Retail 0292,United Arab Emirates,VAT,Monthly,28,accounts@wingtipretail0.example.net,ops@wingtipretail0.example.net;director@wingtipretail0.example.net,Yes,Asha
+CL-0293,Coho Logistics 0293,United Kingdom,PAYE,Monthly,7,accounts@cohologistics0.example.net,owner@cohologistics0.example.net;finance@cohologistics0.example.net;ops@cohologistics0.example.net,Yes,Ravi
+CL-0294,Alpine Builders 0294,Singapore,GST,Monthly,30,accounts@alpinebuilders.example.net,owner@alpinebuilders.example.net;finance@alpinebuilders.example.net,Yes,Nisha
+CL-0295,Margie Labs 0295,Australia,BAS,Quarterly,21,accounts@margielabs0295.example.com,finance@margielabs0295.example.com;director@margielabs0295.example.com;owner@margielabs0295.example.com,Yes,Nisha
+CL-0296,Contoso Systems 0296,India,TDS,Monthly,20,accounts@contososystems.example.com,,Yes,Ravi
+CL-0297,Tailspin Exports 0297,United Arab Emirates,VAT,Monthly,28,accounts@tailspinexport.example.net,director@tailspinexport.example.net,Yes,Karan
+CL-0298,Wingtip Retail 0298,United Kingdom,PAYE,Monthly,7,accounts@wingtipretail0.example.org,,Yes,Ravi
+CL-0299,Alpine Traders 0299,United Kingdom,PAYE,Monthly,7,accounts@alpinetraders0.example.org,ops@alpinetraders0.example.org,Yes,Meera
+CL-0300,Adventure Builders 0300,United Arab Emirates,VAT,Monthly,28,accounts@adventurebuild.example.net,director@adventurebuild.example.net;ops@adventurebuild.example.net;owner@adventurebuild.example.net,No,Nisha
+CL-0301,Litware Foods 0301,Singapore,GST,Monthly,30,accounts@litwarefoods03.example.org,ops@litwarefoods03.example.org;owner@litwarefoods03.example.org,Yes,Nisha
+CL-0302,Coho Labs 0302,United Kingdom,VAT,Monthly,7,accounts@coholabs0302.example.net,finance@coholabs0302.example.net,Yes,Ravi
+CL-0303,Tailspin Traders 0303,United Kingdom,PAYE,Monthly,7,accounts@tailspintrader.example.net,finance@tailspintrader.example.net;owner@tailspintrader.example.net,Yes,Asha
+CL-0304,Wingtip Systems 0304,United Kingdom,VAT,Monthly,7,accounts@wingtipsystems.example.net,owner@wingtipsystems.example.net;director@wingtipsystems.example.net;finance@wingtipsystems.example.net,Yes,Meera
+CL-0305,Margie Consulting 0305,Singapore,GST,Monthly,30,accounts@margieconsulti.example.org,,No,Meera
+CL-0306,Litware Studio 0306,Singapore,GST,Monthly,30,accounts@litwarestudio0.example.net,ops@litwarestudio0.example.net,Yes,Meera
+CL-0307,Coho Motors 0307,United Kingdom,VAT,Monthly,7,accounts@cohomotors0307.example.org,,Yes,Asha
+CL-0308,Bellows Builders 0308,Australia,BAS,Quarterly,21,accounts@bellowsbuilder.example.org,owner@bellowsbuilder.example.org,Yes,Ravi
+CL-0309,Contoso Traders 0309,United Arab Emirates,VAT,Monthly,28,accounts@contosotraders.example.org,ops@contosotraders.example.org,Yes,Ravi
+CL-0310,Adventure Retail 0310,United Arab Emirates,VAT,Monthly,28,accounts@adventureretai.example.org,ops@adventureretai.example.org,Yes,Karan
+CL-0311,Trey Studio 0311,United Kingdom,VAT,Monthly,7,accounts@treystudio0311.example.org,,No,Karan
+CL-0312,Alpine Farms 0312,India,TDS,Monthly,20,accounts@alpinefarms031.example.com,finance@alpinefarms031.example.com,Yes,Nisha
+CL-0313,Tailspin Foods 0313,Singapore,GST,Monthly,30,accounts@tailspinfoods0.example.com,director@tailspinfoods0.example.com,Yes,Meera
+CL-0314,Alpine Pharma 0314,India,GST,Monthly,20,accounts@alpinepharma03.example.com,ops@alpinepharma03.example.com,Yes,Asha
+CL-0315,Contoso Builders 0315,India,TDS,Monthly,20,accounts@contosobuilder.example.org,director@contosobuilder.example.org;finance@contosobuilder.example.org;ops@contosobuilder.example.org,Yes,Ravi
+CL-0316,Northwind Exports 0316,Singapore,GST,Monthly,30,accounts@northwindexpor.example.com,director@northwindexpor.example.com,Yes,Asha
+CL-0317,Northwind Farms 0317,Singapore,GST,Monthly,30,accounts@northwindfarms.example.net,director@northwindfarms.example.net;owner@northwindfarms.example.net,Yes,Nisha
+CL-0318,Adventure Textiles 0318,United Kingdom,PAYE,Monthly,7,accounts@adventuretexti.example.org,director@adventuretexti.example.org,Yes,Asha
+CL-0319,Adventure Farms 0319,United Kingdom,PAYE,Monthly,7,accounts@adventurefarms.example.net,,Yes,Karan
+CL-0320,Contoso Retail 0320,United Kingdom,VAT,Monthly,7,accounts@contosoretail0.example.net,owner@contosoretail0.example.net;ops@contosoretail0.example.net,Yes,Nisha
+CL-0321,Northwind Studio 0321,India,TDS,Monthly,20,accounts@northwindstudi.example.org,director@northwindstudi.example.org,Yes,Karan
+CL-0322,Proseware Farms 0322,Australia,BAS,Quarterly,21,accounts@prosewarefarms.example.net,director@prosewarefarms.example.net,Yes,Ravi
+CL-0323,Wingtip Motors 0323,Australia,BAS,Quarterly,21,accounts@wingtipmotors0.example.com,finance@wingtipmotors0.example.com,No,Meera
+CL-0324,Adventure Logistics 0324,Australia,BAS,Quarterly,21,accounts@adventurelogis.example.com,finance@adventurelogis.example.com,Yes,Meera
+CL-0325,Fabrikam Motors 0325,Singapore,GST,Monthly,30,accounts@fabrikammotors.example.org,,Yes,Ravi
+CL-0326,Adventure Traders 0326,United Kingdom,PAYE,Monthly,7,accounts@adventuretrade.example.org,,Yes,Nisha
+CL-0327,Fabrikam Clinic 0327,Singapore,GST,Monthly,30,accounts@fabrikamclinic.example.com,owner@fabrikamclinic.example.com;finance@fabrikamclinic.example.com,Yes,Asha
+CL-0328,Alpine Logistics 0328,India,GST,Monthly,20,accounts@alpinelogistic.example.org,,Yes,Nisha
+CL-0329,Woodgrove Textiles 0329,Australia,BAS,Quarterly,21,accounts@woodgrovetexti.example.org,ops@woodgrovetexti.example.org,Yes,Nisha
+CL-0330,Fabrikam Retail 0330,Singapore,GST,Monthly,30,accounts@fabrikamretail.example.org,director@fabrikamretail.example.org,Yes,Karan
+CL-0331,Proseware Retail 0331,Singapore,GST,Monthly,30,accounts@prosewareretai.example.org,finance@prosewareretai.example.org;owner@prosewareretai.example.org;ops@prosewareretai.example.org,Yes,Nisha
+CL-0332,Adventure Retail 0332,India,TDS,Monthly,20,accounts@adventureretai.example.com,,Yes,Ravi
+CL-0333,Margie Motors 0333,Singapore,GST,Monthly,30,accounts@margiemotors03.example.net,finance@margiemotors03.example.net;owner@margiemotors03.example.net,Yes,Meera
+CL-0334,Alpine Studio 0334,Singapore,GST,Monthly,30,accounts@alpinestudio03.example.net,owner@alpinestudio03.example.net;finance@alpinestudio03.example.net,Yes,Meera
+CL-0335,Margie Builders 0335,India,GST,Monthly,20,accounts@margiebuilders.example.org,director@margiebuilders.example.org,Yes,Karan
+CL-0336,Margie Builders 0336,Singapore,GST,Monthly,30,accounts@margiebuilders.example.org,,Yes,Karan
+CL-0337,Coho Retail 0337,United Arab Emirates,VAT,Monthly,28,accounts@cohoretail0337.example.com,ops@cohoretail0337.example.com,Yes,Asha
+CL-0338,Bellows Logistics 0338,Singapore,GST,Monthly,30,accounts@bellowslogisti.example.net,owner@bellowslogisti.example.net;director@bellowslogisti.example.net;finance@bellowslogisti.example.net,Yes,Meera
+CL-0339,Lamna Retail 0339,United Arab Emirates,VAT,Monthly,28,accounts@lamnaretail033.example.org,finance@lamnaretail033.example.org,Yes,Asha
+CL-0340,Proseware Labs 0340,Singapore,GST,Monthly,30,accounts@prosewarelabs0.example.com,owner@prosewarelabs0.example.com;finance@prosewarelabs0.example.com;director@prosewarelabs0.example.com,Yes,Karan
+CL-0341,Bellows Exports 0341,Singapore,GST,Monthly,30,accounts@bellowsexports.example.org,ops@bellowsexports.example.org;director@bellowsexports.example.org,Yes,Meera
+CL-0342,Litware Retail 0342,India,GST,Monthly,20,accounts@litwareretail0.example.org,owner@litwareretail0.example.org;finance@litwareretail0.example.org;ops@litwareretail0.example.org,Yes,Asha
+CL-0343,Northwind Farms 0343,United Arab Emirates,VAT,Monthly,28,accounts@northwindfarms.example.org,director@northwindfarms.example.org,Yes,Meera
+CL-0344,Proseware Consulting 0344,India,GST,Monthly,20,accounts@prosewareconsu.example.org,owner@prosewareconsu.example.org;finance@prosewareconsu.example.org;ops@prosewareconsu.example.org,Yes,Karan
+CL-0345,Bellows Exports 0345,United Arab Emirates,VAT,Monthly,28,accounts@bellowsexports.example.net,director@bellowsexports.example.net,Yes,Ravi
+CL-0346,Adventure Logistics 0346,United Kingdom,VAT,Monthly,7,accounts@adventurelogis.example.org,,Yes,Asha
+CL-0347,Proseware Motors 0347,Australia,BAS,Quarterly,21,accounts@prosewaremotor.example.org,finance@prosewaremotor.example.org;director@prosewaremotor.example.org;owner@prosewaremotor.example.org,Yes,Nisha
+CL-0348,Alpine Exports 0348,Singapore,GST,Monthly,30,accounts@alpineexports0.example.net,owner@alpineexports0.example.net;ops@alpineexports0.example.net;finance@alpineexports0.example.net,Yes,Nisha
+CL-0349,Northwind Motors 0349,United Arab Emirates,VAT,Monthly,28,accounts@northwindmotor.example.com,director@northwindmotor.example.com,Yes,Nisha
+CL-0350,Fabrikam Consulting 0350,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamconsul.example.net,director@fabrikamconsul.example.net;ops@fabrikamconsul.example.net,Yes,Nisha
+CL-0351,Trey Labs 0351,Australia,BAS,Quarterly,21,accounts@treylabs0351.example.org,owner@treylabs0351.example.org;director@treylabs0351.example.org,Yes,Ravi
+CL-0352,Tailspin Pharma 0352,United Kingdom,VAT,Monthly,7,accounts@tailspinpharma.example.com,finance@tailspinpharma.example.com,No,Asha
+CL-0353,Tailspin Labs 0353,United Arab Emirates,VAT,Monthly,28,accounts@tailspinlabs03.example.net,director@tailspinlabs03.example.net,Yes,Nisha
+CL-0354,Tailspin Motors 0354,United Arab Emirates,VAT,Monthly,28,accounts@tailspinmotors.example.org,ops@tailspinmotors.example.org,Yes,Meera
+CL-0355,Trey Exports 0355,United Arab Emirates,VAT,Monthly,28,accounts@treyexports035.example.org,ops@treyexports035.example.org;owner@treyexports035.example.org,Yes,Karan
+CL-0356,Margie Labs 0356,Australia,BAS,Quarterly,21,accounts@margielabs0356.example.com,ops@margielabs0356.example.com,Yes,Karan
+CL-0357,Northwind Consulting 0357,Singapore,GST,Monthly,30,accounts@northwindconsu.example.com,owner@northwindconsu.example.com,Yes,Nisha
+CL-0358,Fabrikam Studio 0358,United Kingdom,VAT,Monthly,7,accounts@fabrikamstudio.example.com,,Yes,Asha
+CL-0359,Trey Consulting 0359,United Kingdom,PAYE,Monthly,7,accounts@treyconsulting.example.net,ops@treyconsulting.example.net;owner@treyconsulting.example.net;director@treyconsulting.example.net,Yes,Asha
+CL-0360,Lamna Exports 0360,United Kingdom,VAT,Monthly,7,accounts@lamnaexports03.example.org,owner@lamnaexports03.example.org;ops@lamnaexports03.example.org,Yes,Nisha
+CL-0361,Trey Motors 0361,India,TDS,Monthly,20,accounts@treymotors0361.example.com,ops@treymotors0361.example.com,Yes,Nisha
+CL-0362,Northwind Systems 0362,Australia,BAS,Quarterly,21,accounts@northwindsyste.example.net,ops@northwindsyste.example.net,Yes,Nisha
+CL-0363,Litware Labs 0363,Singapore,GST,Monthly,30,accounts@litwarelabs036.example.org,owner@litwarelabs036.example.org;ops@litwarelabs036.example.org,Yes,Nisha
+CL-0364,Litware Systems 0364,United Arab Emirates,VAT,Monthly,28,accounts@litwaresystems.example.org,finance@litwaresystems.example.org;owner@litwaresystems.example.org;director@litwaresystems.example.org,Yes,Nisha
+CL-0365,Woodgrove Systems 0365,United Kingdom,PAYE,Monthly,7,accounts@woodgrovesyste.example.org,,Yes,Nisha
+CL-0366,Litware Motors 0366,United Kingdom,VAT,Monthly,7,accounts@litwaremotors0.example.org,ops@litwaremotors0.example.org;finance@litwaremotors0.example.org;director@litwaremotors0.example.org,Yes,Karan
+CL-0367,Tailspin Systems 0367,Australia,BAS,Quarterly,21,accounts@tailspinsystem.example.com,ops@tailspinsystem.example.com,Yes,Karan
+CL-0368,Adventure Consulting 0368,Australia,BAS,Quarterly,21,accounts@adventureconsu.example.com,finance@adventureconsu.example.com,Yes,Asha
+CL-0369,Bellows Farms 0369,United Kingdom,PAYE,Monthly,7,accounts@bellowsfarms03.example.com,,Yes,Asha
+CL-0370,Coho Systems 0370,United Kingdom,VAT,Monthly,7,accounts@cohosystems037.example.com,ops@cohosystems037.example.com;finance@cohosystems037.example.com,Yes,Karan
+CL-0371,Wingtip Builders 0371,Singapore,GST,Monthly,30,accounts@wingtipbuilder.example.net,owner@wingtipbuilder.example.net,Yes,Meera
+CL-0372,Trey Exports 0372,United Arab Emirates,VAT,Monthly,28,accounts@treyexports037.example.org,,Yes,Meera
+CL-0373,Lamna Textiles 0373,Australia,BAS,Quarterly,21,accounts@lamnatextiles0.example.org,ops@lamnatextiles0.example.org,Yes,Meera
+CL-0374,Trey Builders 0374,India,GST,Monthly,20,accounts@treybuilders03.example.net,director@treybuilders03.example.net;owner@treybuilders03.example.net;ops@treybuilders03.example.net,Yes,Nisha
+CL-0375,Wingtip Logistics 0375,Singapore,GST,Monthly,30,accounts@wingtiplogisti.example.org,owner@wingtiplogisti.example.org;ops@wingtiplogisti.example.org;finance@wingtiplogisti.example.org,Yes,Meera
+CL-0376,Tailspin Textiles 0376,India,TDS,Monthly,20,accounts@tailspintextil.example.net,finance@tailspintextil.example.net,Yes,Asha
+CL-0377,Contoso Consulting 0377,Singapore,GST,Monthly,30,accounts@contosoconsult.example.com,owner@contosoconsult.example.com,Yes,Ravi
+CL-0378,Trey Logistics 0378,Singapore,GST,Monthly,30,accounts@treylogistics0.example.org,finance@treylogistics0.example.org,No,Asha
+CL-0379,Fabrikam Foods 0379,Australia,BAS,Quarterly,21,accounts@fabrikamfoods0.example.net,owner@fabrikamfoods0.example.net,Yes,Ravi
+CL-0380,Bellows Clinic 0380,United Kingdom,VAT,Monthly,7,accounts@bellowsclinic0.example.org,director@bellowsclinic0.example.org;ops@bellowsclinic0.example.org,Yes,Karan
+CL-0381,Margie Logistics 0381,Australia,BAS,Quarterly,21,accounts@margielogistic.example.net,,Yes,Asha
+CL-0382,Litware Studio 0382,United Arab Emirates,VAT,Monthly,28,accounts@litwarestudio0.example.com,,No,Nisha
+CL-0383,Woodgrove Studio 0383,India,GST,Monthly,20,accounts@woodgrovestudi.example.com,ops@woodgrovestudi.example.com,Yes,Nisha
+CL-0384,Lamna Builders 0384,Singapore,GST,Monthly,30,accounts@lamnabuilders0.example.com,director@lamnabuilders0.example.com;owner@lamnabuilders0.example.com;ops@lamnabuilders0.example.com,Yes,Ravi
+CL-0385,Coho Retail 0385,United Arab Emirates,VAT,Monthly,28,accounts@cohoretail0385.example.com,director@cohoretail0385.example.com;finance@cohoretail0385.example.com;ops@cohoretail0385.example.com,Yes,Asha
+CL-0386,Trey Textiles 0386,India,GST,Monthly,20,accounts@treytextiles03.example.net,,Yes,Asha
+CL-0387,Tailspin Exports 0387,India,GST,Monthly,20,accounts@tailspinexport.example.com,ops@tailspinexport.example.com;director@tailspinexport.example.com;owner@tailspinexport.example.com,No,Asha
+CL-0388,Fabrikam Clinic 0388,India,GST,Monthly,20,accounts@fabrikamclinic.example.org,director@fabrikamclinic.example.org;ops@fabrikamclinic.example.org;owner@fabrikamclinic.example.org,Yes,Karan
+CL-0389,Proseware Labs 0389,India,TDS,Monthly,20,accounts@prosewarelabs0.example.org,ops@prosewarelabs0.example.org,Yes,Asha
+CL-0390,Bellows Builders 0390,Singapore,GST,Monthly,30,accounts@bellowsbuilder.example.com,director@bellowsbuilder.example.com;owner@bellowsbuilder.example.com;ops@bellowsbuilder.example.com,Yes,Nisha
+CL-0391,Contoso Systems 0391,United Kingdom,PAYE,Monthly,7,accounts@contososystems.example.com,owner@contososystems.example.com;ops@contososystems.example.com;finance@contososystems.example.com,No,Ravi
+CL-0392,Proseware Pharma 0392,Singapore,GST,Monthly,30,accounts@prosewarepharm.example.net,ops@prosewarepharm.example.net,Yes,Ravi
+CL-0393,Lamna Pharma 0393,Singapore,GST,Monthly,30,accounts@lamnapharma039.example.org,owner@lamnapharma039.example.org,No,Karan
+CL-0394,Bellows Systems 0394,India,TDS,Monthly,20,accounts@bellowssystems.example.com,,Yes,Meera
+CL-0395,Alpine Retail 0395,India,TDS,Monthly,20,accounts@alpineretail03.example.com,ops@alpineretail03.example.com;director@alpineretail03.example.com,Yes,Nisha
+CL-0396,Tailspin Systems 0396,Singapore,GST,Monthly,30,accounts@tailspinsystem.example.com,ops@tailspinsystem.example.com;owner@tailspinsystem.example.com;director@tailspinsystem.example.com,Yes,Karan
+CL-0397,Lamna Exports 0397,United Kingdom,PAYE,Monthly,7,accounts@lamnaexports03.example.net,director@lamnaexports03.example.net;finance@lamnaexports03.example.net;owner@lamnaexports03.example.net,Yes,Ravi
+CL-0398,Coho Foods 0398,Australia,BAS,Quarterly,21,accounts@cohofoods0398.example.com,owner@cohofoods0398.example.com;director@cohofoods0398.example.com;finance@cohofoods0398.example.com,Yes,Asha
+CL-0399,Litware Pharma 0399,United Kingdom,PAYE,Monthly,7,accounts@litwarepharma0.example.org,director@litwarepharma0.example.org,Yes,Nisha
+CL-0400,Fabrikam Foods 0400,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamfoods0.example.org,director@fabrikamfoods0.example.org;owner@fabrikamfoods0.example.org;finance@fabrikamfoods0.example.org,Yes,Ravi
+CL-0401,Wingtip Studio 0401,Australia,BAS,Quarterly,21,accounts@wingtipstudio0.example.com,finance@wingtipstudio0.example.com;director@wingtipstudio0.example.com;ops@wingtipstudio0.example.com,Yes,Meera
+CL-0402,Lamna Textiles 0402,Australia,BAS,Quarterly,21,accounts@lamnatextiles0.example.com,ops@lamnatextiles0.example.com,Yes,Ravi
+CL-0403,Wingtip Traders 0403,United Kingdom,VAT,Monthly,7,accounts@wingtiptraders.example.com,owner@wingtiptraders.example.com;finance@wingtiptraders.example.com,Yes,Karan
+CL-0404,Trey Motors 0404,United Kingdom,VAT,Monthly,7,accounts@treymotors0404.example.org,finance@treymotors0404.example.org,Yes,Ravi
+CL-0405,Lamna Consulting 0405,Singapore,GST,Monthly,30,accounts@lamnaconsultin.example.org,owner@lamnaconsultin.example.org;director@lamnaconsultin.example.org;ops@lamnaconsultin.example.org,Yes,Meera
+CL-0406,Margie Builders 0406,Australia,BAS,Quarterly,21,accounts@margiebuilders.example.net,ops@margiebuilders.example.net,Yes,Meera
+CL-0407,Northwind Pharma 0407,United Arab Emirates,VAT,Monthly,28,accounts@northwindpharm.example.net,director@northwindpharm.example.net,Yes,Ravi
+CL-0408,Margie Foods 0408,United Kingdom,PAYE,Monthly,7,accounts@margiefoods040.example.com,ops@margiefoods040.example.com;director@margiefoods040.example.com;finance@margiefoods040.example.com,Yes,Karan
+CL-0409,Litware Foods 0409,India,GST,Monthly,20,accounts@litwarefoods04.example.com,finance@litwarefoods04.example.com;owner@litwarefoods04.example.com,Yes,Nisha
+CL-0410,Litware Traders 0410,Singapore,GST,Monthly,30,accounts@litwaretraders.example.net,director@litwaretraders.example.net;finance@litwaretraders.example.net,Yes,Ravi
+CL-0411,Contoso Builders 0411,Singapore,GST,Monthly,30,accounts@contosobuilder.example.com,director@contosobuilder.example.com;finance@contosobuilder.example.com;owner@contosobuilder.example.com,Yes,Karan
+CL-0412,Northwind Builders 0412,United Arab Emirates,VAT,Monthly,28,accounts@northwindbuild.example.org,director@northwindbuild.example.org;owner@northwindbuild.example.org,Yes,Meera
+CL-0413,Northwind Exports 0413,Singapore,GST,Monthly,30,accounts@northwindexpor.example.com,,No,Karan
+CL-0414,Contoso Retail 0414,United Kingdom,VAT,Monthly,7,accounts@contosoretail0.example.net,owner@contosoretail0.example.net;finance@contosoretail0.example.net,Yes,Meera
+CL-0415,Northwind Retail 0415,United Arab Emirates,VAT,Monthly,28,accounts@northwindretai.example.net,ops@northwindretai.example.net,Yes,Nisha
+CL-0416,Northwind Textiles 0416,Australia,BAS,Quarterly,21,accounts@northwindtexti.example.org,finance@northwindtexti.example.org,Yes,Karan
+CL-0417,Alpine Logistics 0417,Australia,BAS,Quarterly,21,accounts@alpinelogistic.example.com,director@alpinelogistic.example.com,Yes,Nisha
+CL-0418,Fabrikam Pharma 0418,Australia,BAS,Quarterly,21,accounts@fabrikampharma.example.net,,Yes,Nisha
+CL-0419,Northwind Traders 0419,United Kingdom,PAYE,Monthly,7,accounts@northwindtrade.example.org,,Yes,Ravi
+CL-0420,Woodgrove Consulting 0420,Australia,BAS,Quarterly,21,accounts@woodgroveconsu.example.net,,Yes,Asha
+CL-0421,Proseware Clinic 0421,Singapore,GST,Monthly,30,accounts@prosewareclini.example.org,,Yes,Karan
+CL-0422,Wingtip Studio 0422,Australia,BAS,Quarterly,21,accounts@wingtipstudio0.example.com,finance@wingtipstudio0.example.com,Yes,Ravi
+CL-0423,Lamna Textiles 0423,United Kingdom,VAT,Monthly,7,accounts@lamnatextiles0.example.org,finance@lamnatextiles0.example.org,Yes,Meera
+CL-0424,Bellows Textiles 0424,United Arab Emirates,VAT,Monthly,28,accounts@bellowstextile.example.org,director@bellowstextile.example.org;ops@bellowstextile.example.org;owner@bellowstextile.example.org,Yes,Meera
+CL-0425,Proseware Textiles 0425,United Arab Emirates,VAT,Monthly,28,accounts@prosewaretexti.example.net,ops@prosewaretexti.example.net,Yes,Meera
+CL-0426,Trey Pharma 0426,India,GST,Monthly,20,accounts@treypharma0426.example.com,finance@treypharma0426.example.com,Yes,Karan
+CL-0427,Northwind Pharma 0427,Singapore,GST,Monthly,30,accounts@northwindpharm.example.com,ops@northwindpharm.example.com,Yes,Meera
+CL-0428,Fabrikam Motors 0428,United Arab Emirates,VAT,Monthly,28,accounts@fabrikammotors.example.org,ops@fabrikammotors.example.org;director@fabrikammotors.example.org;finance@fabrikammotors.example.org,Yes,Meera
+CL-0429,Margie Clinic 0429,India,GST,Monthly,20,accounts@margieclinic04.example.net,owner@margieclinic04.example.net;director@margieclinic04.example.net,Yes,Ravi
+CL-0430,Litware Studio 0430,Australia,BAS,Quarterly,21,accounts@litwarestudio0.example.org,director@litwarestudio0.example.org;owner@litwarestudio0.example.org;ops@litwarestudio0.example.org,Yes,Ravi
+CL-0431,Lamna Exports 0431,Singapore,GST,Monthly,30,accounts@lamnaexports04.example.com,,Yes,Asha
+CL-0432,Litware Farms 0432,United Arab Emirates,VAT,Monthly,28,accounts@litwarefarms04.example.net,owner@litwarefarms04.example.net,Yes,Ravi
+CL-0433,Wingtip Labs 0433,United Kingdom,PAYE,Monthly,7,accounts@wingtiplabs043.example.com,finance@wingtiplabs043.example.com;director@wingtiplabs043.example.com;owner@wingtiplabs043.example.com,Yes,Karan
+CL-0434,Litware Studio 0434,United Arab Emirates,VAT,Monthly,28,accounts@litwarestudio0.example.net,,Yes,Ravi
+CL-0435,Bellows Labs 0435,United Arab Emirates,VAT,Monthly,28,accounts@bellowslabs043.example.net,owner@bellowslabs043.example.net;finance@bellowslabs043.example.net;ops@bellowslabs043.example.net,Yes,Meera
+CL-0436,Coho Foods 0436,United Kingdom,PAYE,Monthly,7,accounts@cohofoods0436.example.com,owner@cohofoods0436.example.com,Yes,Asha
+CL-0437,Coho Retail 0437,India,GST,Monthly,20,accounts@cohoretail0437.example.com,director@cohoretail0437.example.com,Yes,Ravi
+CL-0438,Coho Studio 0438,Singapore,GST,Monthly,30,accounts@cohostudio0438.example.com,,Yes,Nisha
+CL-0439,Alpine Foods 0439,United Arab Emirates,VAT,Monthly,28,accounts@alpinefoods043.example.com,finance@alpinefoods043.example.com;director@alpinefoods043.example.com;ops@alpinefoods043.example.com,Yes,Nisha
+CL-0440,Tailspin Logistics 0440,United Kingdom,VAT,Monthly,7,accounts@tailspinlogist.example.com,ops@tailspinlogist.example.com;owner@tailspinlogist.example.com;director@tailspinlogist.example.com,Yes,Ravi
+CL-0441,Adventure Builders 0441,United Arab Emirates,VAT,Monthly,28,accounts@adventurebuild.example.org,ops@adventurebuild.example.org;finance@adventurebuild.example.org;owner@adventurebuild.example.org,Yes,Meera
+CL-0442,Margie Clinic 0442,United Arab Emirates,VAT,Monthly,28,accounts@margieclinic04.example.net,finance@margieclinic04.example.net;ops@margieclinic04.example.net,Yes,Asha
+CL-0443,Northwind Retail 0443,United Kingdom,VAT,Monthly,7,accounts@northwindretai.example.com,owner@northwindretai.example.com,Yes,Asha
+CL-0444,Lamna Foods 0444,United Arab Emirates,VAT,Monthly,28,accounts@lamnafoods0444.example.com,director@lamnafoods0444.example.com;finance@lamnafoods0444.example.com,Yes,Ravi
+CL-0445,Lamna Clinic 0445,Singapore,GST,Monthly,30,accounts@lamnaclinic044.example.net,finance@lamnaclinic044.example.net,Yes,Asha
+CL-0446,Margie Farms 0446,India,GST,Monthly,20,accounts@margiefarms044.example.com,director@margiefarms044.example.com;owner@margiefarms044.example.com,Yes,Karan
+CL-0447,Northwind Retail 0447,United Kingdom,PAYE,Monthly,7,accounts@northwindretai.example.com,,Yes,Asha
+CL-0448,Northwind Studio 0448,Australia,BAS,Quarterly,21,accounts@northwindstudi.example.org,owner@northwindstudi.example.org;finance@northwindstudi.example.org,Yes,Meera
+CL-0449,Contoso Retail 0449,Singapore,GST,Monthly,30,accounts@contosoretail0.example.net,ops@contosoretail0.example.net;director@contosoretail0.example.net,Yes,Meera
+CL-0450,Proseware Exports 0450,Singapore,GST,Monthly,30,accounts@prosewareexpor.example.org,ops@prosewareexpor.example.org;owner@prosewareexpor.example.org,Yes,Ravi
+CL-0451,Margie Studio 0451,United Kingdom,VAT,Monthly,7,accounts@margiestudio04.example.org,director@margiestudio04.example.org;ops@margiestudio04.example.org;finance@margiestudio04.example.org,Yes,Ravi
+CL-0452,Northwind Pharma 0452,Australia,BAS,Quarterly,21,accounts@northwindpharm.example.com,,Yes,Asha
+CL-0453,Fabrikam Farms 0453,Singapore,GST,Monthly,30,accounts@fabrikamfarms0.example.org,owner@fabrikamfarms0.example.org,Yes,Nisha
+CL-0454,Tailspin Foods 0454,United Arab Emirates,VAT,Monthly,28,accounts@tailspinfoods0.example.org,,Yes,Nisha
+CL-0455,Fabrikam Systems 0455,India,TDS,Monthly,20,accounts@fabrikamsystem.example.org,,Yes,Asha
+CL-0456,Bellows Systems 0456,Singapore,GST,Monthly,30,accounts@bellowssystems.example.org,finance@bellowssystems.example.org,Yes,Karan
+CL-0457,Proseware Exports 0457,Australia,BAS,Quarterly,21,accounts@prosewareexpor.example.net,ops@prosewareexpor.example.net,Yes,Meera
+CL-0458,Contoso Pharma 0458,United Arab Emirates,VAT,Monthly,28,accounts@contosopharma0.example.org,director@contosopharma0.example.org,Yes,Karan
+CL-0459,Tailspin Clinic 0459,United Kingdom,PAYE,Monthly,7,accounts@tailspinclinic.example.org,ops@tailspinclinic.example.org,Yes,Ravi
+CL-0460,Fabrikam Logistics 0460,Australia,BAS,Quarterly,21,accounts@fabrikamlogist.example.org,ops@fabrikamlogist.example.org,Yes,Karan
+CL-0461,Trey Consulting 0461,United Arab Emirates,VAT,Monthly,28,accounts@treyconsulting.example.com,director@treyconsulting.example.com;finance@treyconsulting.example.com,Yes,Nisha
+CL-0462,Tailspin Labs 0462,United Arab Emirates,VAT,Monthly,28,accounts@tailspinlabs04.example.net,owner@tailspinlabs04.example.net,Yes,Nisha
+CL-0463,Northwind Studio 0463,United Arab Emirates,VAT,Monthly,28,accounts@northwindstudi.example.org,finance@northwindstudi.example.org;ops@northwindstudi.example.org;owner@northwindstudi.example.org,Yes,Meera
+CL-0464,Northwind Studio 0464,United Kingdom,VAT,Monthly,7,accounts@northwindstudi.example.com,finance@northwindstudi.example.com;owner@northwindstudi.example.com;ops@northwindstudi.example.com,Yes,Ravi
+CL-0465,Wingtip Clinic 0465,United Kingdom,VAT,Monthly,7,accounts@wingtipclinic0.example.com,,Yes,Nisha
+CL-0466,Litware Exports 0466,United Kingdom,PAYE,Monthly,7,accounts@litwareexports.example.org,director@litwareexports.example.org;ops@litwareexports.example.org,Yes,Nisha
+CL-0467,Tailspin Systems 0467,Singapore,GST,Monthly,30,accounts@tailspinsystem.example.org,finance@tailspinsystem.example.org,Yes,Nisha
+CL-0468,Alpine Traders 0468,United Kingdom,VAT,Monthly,7,accounts@alpinetraders0.example.net,,No,Ravi
+CL-0469,Trey Labs 0469,United Arab Emirates,VAT,Monthly,28,accounts@treylabs0469.example.com,director@treylabs0469.example.com,Yes,Nisha
+CL-0470,Trey Retail 0470,United Arab Emirates,VAT,Monthly,28,accounts@treyretail0470.example.net,finance@treyretail0470.example.net,Yes,Asha
+CL-0471,Woodgrove Farms 0471,Australia,BAS,Quarterly,21,accounts@woodgrovefarms.example.com,ops@woodgrovefarms.example.com,Yes,Meera
+CL-0472,Alpine Studio 0472,Singapore,GST,Monthly,30,accounts@alpinestudio04.example.net,,Yes,Ravi
+CL-0473,Adventure Retail 0473,Singapore,GST,Monthly,30,accounts@adventureretai.example.net,ops@adventureretai.example.net,Yes,Asha
+CL-0474,Margie Farms 0474,United Kingdom,VAT,Monthly,7,accounts@margiefarms047.example.net,owner@margiefarms047.example.net;finance@margiefarms047.example.net;director@margiefarms047.example.net,Yes,Ravi
+CL-0475,Tailspin Systems 0475,United Arab Emirates,VAT,Monthly,28,accounts@tailspinsystem.example.org,finance@tailspinsystem.example.org,Yes,Meera
+CL-0476,Margie Motors 0476,Singapore,GST,Monthly,30,accounts@margiemotors04.example.org,finance@margiemotors04.example.org,Yes,Nisha
+CL-0477,Alpine Motors 0477,India,GST,Monthly,20,accounts@alpinemotors04.example.net,,Yes,Karan
+CL-0478,Northwind Studio 0478,Australia,BAS,Quarterly,21,accounts@northwindstudi.example.net,finance@northwindstudi.example.net,Yes,Karan
+CL-0479,Tailspin Logistics 0479,United Arab Emirates,VAT,Monthly,28,accounts@tailspinlogist.example.net,owner@tailspinlogist.example.net,Yes,Karan
+CL-0480,Woodgrove Studio 0480,India,GST,Monthly,20,accounts@woodgrovestudi.example.com,finance@woodgrovestudi.example.com,Yes,Nisha
+CL-0481,Margie Traders 0481,Singapore,GST,Monthly,30,accounts@margietraders0.example.org,owner@margietraders0.example.org;director@margietraders0.example.org;ops@margietraders0.example.org,Yes,Asha
+CL-0482,Bellows Textiles 0482,Australia,BAS,Quarterly,21,accounts@bellowstextile.example.org,director@bellowstextile.example.org;finance@bellowstextile.example.org,Yes,Nisha
+CL-0483,Woodgrove Systems 0483,United Kingdom,VAT,Monthly,7,accounts@woodgrovesyste.example.com,owner@woodgrovesyste.example.com,Yes,Karan
+CL-0484,Northwind Builders 0484,Singapore,GST,Monthly,30,accounts@northwindbuild.example.org,director@northwindbuild.example.org,Yes,Karan
+CL-0485,Trey Foods 0485,Singapore,GST,Monthly,30,accounts@treyfoods0485.example.com,owner@treyfoods0485.example.com;finance@treyfoods0485.example.com;director@treyfoods0485.example.com,Yes,Asha
+CL-0486,Fabrikam Textiles 0486,United Kingdom,PAYE,Monthly,7,accounts@fabrikamtextil.example.net,owner@fabrikamtextil.example.net,Yes,Ravi
+CL-0487,Tailspin Labs 0487,United Kingdom,PAYE,Monthly,7,accounts@tailspinlabs04.example.org,finance@tailspinlabs04.example.org,Yes,Karan
+CL-0488,Adventure Studio 0488,United Arab Emirates,VAT,Monthly,28,accounts@adventurestudi.example.com,director@adventurestudi.example.com;ops@adventurestudi.example.com,Yes,Ravi
+CL-0489,Alpine Systems 0489,India,TDS,Monthly,20,accounts@alpinesystems0.example.com,finance@alpinesystems0.example.com;ops@alpinesystems0.example.com;director@alpinesystems0.example.com,No,Ravi
+CL-0490,Alpine Studio 0490,United Kingdom,VAT,Monthly,7,accounts@alpinestudio04.example.net,owner@alpinestudio04.example.net;director@alpinestudio04.example.net;finance@alpinestudio04.example.net,Yes,Nisha
+CL-0491,Bellows Builders 0491,Singapore,GST,Monthly,30,accounts@bellowsbuilder.example.net,,Yes,Meera
+CL-0492,Woodgrove Logistics 0492,India,GST,Monthly,20,accounts@woodgrovelogis.example.com,owner@woodgrovelogis.example.com;finance@woodgrovelogis.example.com;ops@woodgrovelogis.example.com,Yes,Karan
+CL-0493,Coho Systems 0493,United Kingdom,PAYE,Monthly,7,accounts@cohosystems049.example.net,finance@cohosystems049.example.net;ops@cohosystems049.example.net;owner@cohosystems049.example.net,Yes,Nisha
+CL-0494,Woodgrove Labs 0494,Australia,BAS,Quarterly,21,accounts@woodgrovelabs0.example.org,,Yes,Karan
+CL-0495,Wingtip Exports 0495,Australia,BAS,Quarterly,21,accounts@wingtipexports.example.com,owner@wingtipexports.example.com;director@wingtipexports.example.com;ops@wingtipexports.example.com,Yes,Asha
+CL-0496,Margie Retail 0496,India,TDS,Monthly,20,accounts@margieretail04.example.com,ops@margieretail04.example.com,Yes,Ravi
+CL-0497,Adventure Foods 0497,United Kingdom,PAYE,Monthly,7,accounts@adventurefoods.example.com,,Yes,Nisha
+CL-0498,Tailspin Labs 0498,United Arab Emirates,VAT,Monthly,28,accounts@tailspinlabs04.example.org,owner@tailspinlabs04.example.org,Yes,Meera
+CL-0499,Proseware Consulting 0499,United Kingdom,PAYE,Monthly,7,accounts@prosewareconsu.example.org,,Yes,Karan
+CL-0500,Adventure Pharma 0500,United Arab Emirates,VAT,Monthly,28,accounts@adventurepharm.example.net,director@adventurepharm.example.net,Yes,Ravi
+CL-0501,Adventure Labs 0501,India,TDS,Monthly,20,accounts@adventurelabs0.example.org,owner@adventurelabs0.example.org,Yes,Nisha
+CL-0502,Wingtip Logistics 0502,Singapore,GST,Monthly,30,accounts@wingtiplogisti.example.org,owner@wingtiplogisti.example.org;ops@wingtiplogisti.example.org;finance@wingtiplogisti.example.org,Yes,Ravi
+CL-0503,Bellows Systems 0503,United Kingdom,PAYE,Monthly,7,accounts@bellowssystems.example.org,ops@bellowssystems.example.org,Yes,Ravi
+CL-0504,Margie Consulting 0504,United Arab Emirates,VAT,Monthly,28,accounts@margieconsulti.example.org,ops@margieconsulti.example.org;owner@margieconsulti.example.org,Yes,Nisha
+CL-0505,Lamna Traders 0505,United Kingdom,PAYE,Monthly,7,accounts@lamnatraders05.example.org,ops@lamnatraders05.example.org;finance@lamnatraders05.example.org,Yes,Meera
+CL-0506,Proseware Clinic 0506,India,GST,Monthly,20,accounts@prosewareclini.example.org,,Yes,Ravi
+CL-0507,Proseware Textiles 0507,Australia,BAS,Quarterly,21,accounts@prosewaretexti.example.net,owner@prosewaretexti.example.net;director@prosewaretexti.example.net;finance@prosewaretexti.example.net,Yes,Ravi
+CL-0508,Litware Traders 0508,Australia,BAS,Quarterly,21,accounts@litwaretraders.example.org,owner@litwaretraders.example.org;ops@litwaretraders.example.org;director@litwaretraders.example.org,Yes,Nisha
+CL-0509,Northwind Builders 0509,United Kingdom,PAYE,Monthly,7,accounts@northwindbuild.example.net,,Yes,Karan
+CL-0510,Adventure Motors 0510,United Arab Emirates,VAT,Monthly,28,accounts@adventuremotor.example.org,ops@adventuremotor.example.org;finance@adventuremotor.example.org,Yes,Meera
+CL-0511,Wingtip Exports 0511,Australia,BAS,Quarterly,21,accounts@wingtipexports.example.net,ops@wingtipexports.example.net,Yes,Asha
+CL-0512,Tailspin Foods 0512,Singapore,GST,Monthly,30,accounts@tailspinfoods0.example.net,finance@tailspinfoods0.example.net;owner@tailspinfoods0.example.net,Yes,Asha
+CL-0513,Northwind Logistics 0513,Singapore,GST,Monthly,30,accounts@northwindlogis.example.org,,Yes,Ravi
+CL-0514,Litware Clinic 0514,United Arab Emirates,VAT,Monthly,28,accounts@litwareclinic0.example.org,director@litwareclinic0.example.org;ops@litwareclinic0.example.org,Yes,Ravi
+CL-0515,Litware Foods 0515,India,GST,Monthly,20,accounts@litwarefoods05.example.net,ops@litwarefoods05.example.net;finance@litwarefoods05.example.net,Yes,Meera
+CL-0516,Alpine Retail 0516,United Kingdom,PAYE,Monthly,7,accounts@alpineretail05.example.org,,Yes,Ravi
+CL-0517,Tailspin Textiles 0517,United Kingdom,PAYE,Monthly,7,accounts@tailspintextil.example.net,finance@tailspintextil.example.net;director@tailspintextil.example.net,Yes,Meera
+CL-0518,Fabrikam Retail 0518,India,TDS,Monthly,20,accounts@fabrikamretail.example.com,owner@fabrikamretail.example.com,Yes,Karan
+CL-0519,Fabrikam Retail 0519,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamretail.example.com,ops@fabrikamretail.example.com,Yes,Karan
+CL-0520,Adventure Studio 0520,Singapore,GST,Monthly,30,accounts@adventurestudi.example.net,,Yes,Nisha
+CL-0521,Adventure Foods 0521,United Kingdom,PAYE,Monthly,7,accounts@adventurefoods.example.net,,Yes,Karan
+CL-0522,Tailspin Logistics 0522,Singapore,GST,Monthly,30,accounts@tailspinlogist.example.net,,Yes,Asha
+CL-0523,Bellows Studio 0523,Australia,BAS,Quarterly,21,accounts@bellowsstudio0.example.com,owner@bellowsstudio0.example.com,Yes,Nisha
+CL-0524,Coho Exports 0524,Singapore,GST,Monthly,30,accounts@cohoexports052.example.org,owner@cohoexports052.example.org;director@cohoexports052.example.org,Yes,Karan
+CL-0525,Fabrikam Consulting 0525,Australia,BAS,Quarterly,21,accounts@fabrikamconsul.example.com,director@fabrikamconsul.example.com,Yes,Karan
+CL-0526,Woodgrove Foods 0526,India,GST,Monthly,20,accounts@woodgrovefoods.example.com,finance@woodgrovefoods.example.com;ops@woodgrovefoods.example.com;director@woodgrovefoods.example.com,Yes,Meera
+CL-0527,Proseware Farms 0527,Australia,BAS,Quarterly,21,accounts@prosewarefarms.example.net,owner@prosewarefarms.example.net;director@prosewarefarms.example.net,Yes,Asha
+CL-0528,Bellows Pharma 0528,United Arab Emirates,VAT,Monthly,28,accounts@bellowspharma0.example.com,finance@bellowspharma0.example.com,Yes,Nisha
+CL-0529,Northwind Retail 0529,Australia,BAS,Quarterly,21,accounts@northwindretai.example.com,owner@northwindretai.example.com,Yes,Asha
+CL-0530,Wingtip Builders 0530,India,TDS,Monthly,20,accounts@wingtipbuilder.example.net,ops@wingtipbuilder.example.net;owner@wingtipbuilder.example.net,Yes,Nisha
+CL-0531,Bellows Clinic 0531,United Arab Emirates,VAT,Monthly,28,accounts@bellowsclinic0.example.org,owner@bellowsclinic0.example.org;ops@bellowsclinic0.example.org;finance@bellowsclinic0.example.org,Yes,Nisha
+CL-0532,Wingtip Motors 0532,India,GST,Monthly,20,accounts@wingtipmotors0.example.org,,Yes,Nisha
+CL-0533,Margie Retail 0533,United Arab Emirates,VAT,Monthly,28,accounts@margieretail05.example.org,finance@margieretail05.example.org,Yes,Nisha
+CL-0534,Fabrikam Logistics 0534,United Kingdom,PAYE,Monthly,7,accounts@fabrikamlogist.example.org,finance@fabrikamlogist.example.org;director@fabrikamlogist.example.org;ops@fabrikamlogist.example.org,Yes,Asha
+CL-0535,Alpine Retail 0535,Australia,BAS,Quarterly,21,accounts@alpineretail05.example.org,director@alpineretail05.example.org;finance@alpineretail05.example.org,Yes,Ravi
+CL-0536,Tailspin Textiles 0536,India,TDS,Monthly,20,accounts@tailspintextil.example.net,owner@tailspintextil.example.net;ops@tailspintextil.example.net,Yes,Karan
+CL-0537,Contoso Labs 0537,United Arab Emirates,VAT,Monthly,28,accounts@contosolabs053.example.com,owner@contosolabs053.example.com,Yes,Karan
+CL-0538,Trey Consulting 0538,United Kingdom,PAYE,Monthly,7,accounts@treyconsulting.example.com,director@treyconsulting.example.com,Yes,Asha
+CL-0539,Margie Studio 0539,Singapore,GST,Monthly,30,accounts@margiestudio05.example.net,owner@margiestudio05.example.net;director@margiestudio05.example.net;ops@margiestudio05.example.net,Yes,Ravi
+CL-0540,Woodgrove Motors 0540,United Kingdom,PAYE,Monthly,7,accounts@woodgrovemotor.example.org,director@woodgrovemotor.example.org;owner@woodgrovemotor.example.org;ops@woodgrovemotor.example.org,Yes,Asha
+CL-0541,Alpine Builders 0541,United Arab Emirates,VAT,Monthly,28,accounts@alpinebuilders.example.net,,Yes,Meera
+CL-0542,Alpine Clinic 0542,United Arab Emirates,VAT,Monthly,28,accounts@alpineclinic05.example.com,finance@alpineclinic05.example.com,Yes,Karan
+CL-0543,Tailspin Traders 0543,India,GST,Monthly,20,accounts@tailspintrader.example.net,owner@tailspintrader.example.net;director@tailspintrader.example.net,Yes,Karan
+CL-0544,Proseware Traders 0544,Singapore,GST,Monthly,30,accounts@prosewaretrade.example.net,director@prosewaretrade.example.net;finance@prosewaretrade.example.net,Yes,Ravi
+CL-0545,Coho Clinic 0545,Australia,BAS,Quarterly,21,accounts@cohoclinic0545.example.org,finance@cohoclinic0545.example.org;owner@cohoclinic0545.example.org,Yes,Nisha
+CL-0546,Fabrikam Traders 0546,Australia,BAS,Quarterly,21,accounts@fabrikamtrader.example.com,director@fabrikamtrader.example.com;ops@fabrikamtrader.example.com,Yes,Karan
+CL-0547,Tailspin Foods 0547,Australia,BAS,Quarterly,21,accounts@tailspinfoods0.example.com,ops@tailspinfoods0.example.com;director@tailspinfoods0.example.com,Yes,Nisha
+CL-0548,Contoso Consulting 0548,United Arab Emirates,VAT,Monthly,28,accounts@contosoconsult.example.com,finance@contosoconsult.example.com;owner@contosoconsult.example.com;ops@contosoconsult.example.com,No,Meera
+CL-0549,Northwind Clinic 0549,United Arab Emirates,VAT,Monthly,28,accounts@northwindclini.example.org,ops@northwindclini.example.org,Yes,Nisha
+CL-0550,Coho Foods 0550,Australia,BAS,Quarterly,21,accounts@cohofoods0550.example.org,ops@cohofoods0550.example.org,Yes,Meera
+CL-0551,Alpine Pharma 0551,India,GST,Monthly,20,accounts@alpinepharma05.example.com,owner@alpinepharma05.example.com,Yes,Ravi
+CL-0552,Adventure Pharma 0552,Australia,BAS,Quarterly,21,accounts@adventurepharm.example.net,director@adventurepharm.example.net,Yes,Meera
+CL-0553,Trey Studio 0553,United Kingdom,PAYE,Monthly,7,accounts@treystudio0553.example.org,,Yes,Meera
+CL-0554,Fabrikam Builders 0554,Australia,BAS,Quarterly,21,accounts@fabrikambuilde.example.net,,No,Ravi
+CL-0555,Bellows Foods 0555,Australia,BAS,Quarterly,21,accounts@bellowsfoods05.example.com,director@bellowsfoods05.example.com;ops@bellowsfoods05.example.com;owner@bellowsfoods05.example.com,No,Karan
+CL-0556,Lamna Retail 0556,United Kingdom,PAYE,Monthly,7,accounts@lamnaretail055.example.net,finance@lamnaretail055.example.net;director@lamnaretail055.example.net,Yes,Nisha
+CL-0557,Adventure Textiles 0557,Australia,BAS,Quarterly,21,accounts@adventuretexti.example.net,owner@adventuretexti.example.net;finance@adventuretexti.example.net;director@adventuretexti.example.net,Yes,Nisha
+CL-0558,Northwind Builders 0558,Australia,BAS,Quarterly,21,accounts@northwindbuild.example.com,finance@northwindbuild.example.com;ops@northwindbuild.example.com,Yes,Karan
+CL-0559,Bellows Studio 0559,Australia,BAS,Quarterly,21,accounts@bellowsstudio0.example.net,director@bellowsstudio0.example.net,Yes,Nisha
+CL-0560,Lamna Studio 0560,India,TDS,Monthly,20,accounts@lamnastudio056.example.com,finance@lamnastudio056.example.com,Yes,Karan
+CL-0561,Woodgrove Traders 0561,United Kingdom,VAT,Monthly,7,accounts@woodgrovetrade.example.com,owner@woodgrovetrade.example.com,Yes,Asha
+CL-0562,Litware Retail 0562,Singapore,GST,Monthly,30,accounts@litwareretail0.example.com,ops@litwareretail0.example.com;owner@litwareretail0.example.com;director@litwareretail0.example.com,Yes,Nisha
+CL-0563,Adventure Pharma 0563,United Kingdom,VAT,Monthly,7,accounts@adventurepharm.example.net,ops@adventurepharm.example.net;director@adventurepharm.example.net,Yes,Karan
+CL-0564,Coho Clinic 0564,Singapore,GST,Monthly,30,accounts@cohoclinic0564.example.org,director@cohoclinic0564.example.org;ops@cohoclinic0564.example.org;finance@cohoclinic0564.example.org,Yes,Karan
+CL-0565,Proseware Traders 0565,India,GST,Monthly,20,accounts@prosewaretrade.example.com,director@prosewaretrade.example.com;owner@prosewaretrade.example.com;finance@prosewaretrade.example.com,Yes,Asha
+CL-0566,Contoso Studio 0566,United Arab Emirates,VAT,Monthly,28,accounts@contosostudio0.example.net,director@contosostudio0.example.net;owner@contosostudio0.example.net;finance@contosostudio0.example.net,Yes,Asha
+CL-0567,Bellows Exports 0567,Singapore,GST,Monthly,30,accounts@bellowsexports.example.net,director@bellowsexports.example.net;ops@bellowsexports.example.net;finance@bellowsexports.example.net,Yes,Asha
+CL-0568,Wingtip Exports 0568,United Arab Emirates,VAT,Monthly,28,accounts@wingtipexports.example.net,ops@wingtipexports.example.net,Yes,Karan
+CL-0569,Alpine Builders 0569,Singapore,GST,Monthly,30,accounts@alpinebuilders.example.net,ops@alpinebuilders.example.net,Yes,Ravi
+CL-0570,Margie Consulting 0570,United Arab Emirates,VAT,Monthly,28,accounts@margieconsulti.example.com,finance@margieconsulti.example.com,Yes,Asha
+CL-0571,Margie Labs 0571,Australia,BAS,Quarterly,21,accounts@margielabs0571.example.org,ops@margielabs0571.example.org;owner@margielabs0571.example.org;director@margielabs0571.example.org,Yes,Nisha
+CL-0572,Wingtip Retail 0572,United Arab Emirates,VAT,Monthly,28,accounts@wingtipretail0.example.org,director@wingtipretail0.example.org,Yes,Nisha
+CL-0573,Margie Exports 0573,United Arab Emirates,VAT,Monthly,28,accounts@margieexports0.example.org,ops@margieexports0.example.org;finance@margieexports0.example.org;owner@margieexports0.example.org,Yes,Meera
+CL-0574,Alpine Studio 0574,Australia,BAS,Quarterly,21,accounts@alpinestudio05.example.com,,Yes,Karan
+CL-0575,Alpine Retail 0575,United Kingdom,VAT,Monthly,7,accounts@alpineretail05.example.net,owner@alpineretail05.example.net,Yes,Ravi
+CL-0576,Wingtip Retail 0576,Singapore,GST,Monthly,30,accounts@wingtipretail0.example.com,ops@wingtipretail0.example.com,No,Nisha
+CL-0577,Wingtip Farms 0577,Australia,BAS,Quarterly,21,accounts@wingtipfarms05.example.com,director@wingtipfarms05.example.com,Yes,Karan
+CL-0578,Fabrikam Pharma 0578,United Arab Emirates,VAT,Monthly,28,accounts@fabrikampharma.example.com,owner@fabrikampharma.example.com,Yes,Meera
+CL-0579,Wingtip Textiles 0579,India,GST,Monthly,20,accounts@wingtiptextile.example.org,,Yes,Meera
+CL-0580,Alpine Exports 0580,United Kingdom,PAYE,Monthly,7,accounts@alpineexports0.example.com,finance@alpineexports0.example.com;owner@alpineexports0.example.com;ops@alpineexports0.example.com,Yes,Meera
+CL-0581,Proseware Builders 0581,India,GST,Monthly,20,accounts@prosewarebuild.example.net,owner@prosewarebuild.example.net,Yes,Karan
+CL-0582,Proseware Logistics 0582,United Arab Emirates,VAT,Monthly,28,accounts@prosewarelogis.example.org,director@prosewarelogis.example.org;ops@prosewarelogis.example.org,Yes,Meera
+CL-0583,Coho Studio 0583,Singapore,GST,Monthly,30,accounts@cohostudio0583.example.com,owner@cohostudio0583.example.com,Yes,Ravi
+CL-0584,Woodgrove Studio 0584,Singapore,GST,Monthly,30,accounts@woodgrovestudi.example.org,director@woodgrovestudi.example.org,Yes,Nisha
+CL-0585,Adventure Labs 0585,Australia,BAS,Quarterly,21,accounts@adventurelabs0.example.net,ops@adventurelabs0.example.net;finance@adventurelabs0.example.net,Yes,Ravi
+CL-0586,Proseware Labs 0586,Australia,BAS,Quarterly,21,accounts@prosewarelabs0.example.com,finance@prosewarelabs0.example.com,Yes,Karan
+CL-0587,Tailspin Clinic 0587,United Arab Emirates,VAT,Monthly,28,accounts@tailspinclinic.example.org,,Yes,Karan
+CL-0588,Adventure Farms 0588,Singapore,GST,Monthly,30,accounts@adventurefarms.example.com,,Yes,Asha
+CL-0589,Alpine Exports 0589,United Kingdom,VAT,Monthly,7,accounts@alpineexports0.example.com,finance@alpineexports0.example.com,Yes,Meera
+CL-0590,Bellows Clinic 0590,India,TDS,Monthly,20,accounts@bellowsclinic0.example.org,finance@bellowsclinic0.example.org;owner@bellowsclinic0.example.org;director@bellowsclinic0.example.org,Yes,Meera
+CL-0591,Fabrikam Pharma 0591,Singapore,GST,Monthly,30,accounts@fabrikampharma.example.org,director@fabrikampharma.example.org;owner@fabrikampharma.example.org,Yes,Nisha
+CL-0592,Margie Studio 0592,United Kingdom,VAT,Monthly,7,accounts@margiestudio05.example.com,ops@margiestudio05.example.com;owner@margiestudio05.example.com,Yes,Meera
+CL-0593,Contoso Consulting 0593,Australia,BAS,Quarterly,21,accounts@contosoconsult.example.org,ops@contosoconsult.example.org,Yes,Karan
+CL-0594,Wingtip Pharma 0594,Singapore,GST,Monthly,30,accounts@wingtippharma0.example.net,ops@wingtippharma0.example.net;director@wingtippharma0.example.net,Yes,Ravi
+CL-0595,Northwind Retail 0595,United Kingdom,VAT,Monthly,7,accounts@northwindretai.example.net,,Yes,Meera
+CL-0596,Adventure Textiles 0596,India,GST,Monthly,20,accounts@adventuretexti.example.org,finance@adventuretexti.example.org;owner@adventuretexti.example.org,No,Ravi
+CL-0597,Proseware Motors 0597,Singapore,GST,Monthly,30,accounts@prosewaremotor.example.net,ops@prosewaremotor.example.net;owner@prosewaremotor.example.net;finance@prosewaremotor.example.net,Yes,Karan
+CL-0598,Northwind Foods 0598,Australia,BAS,Quarterly,21,accounts@northwindfoods.example.com,director@northwindfoods.example.com;finance@northwindfoods.example.com;owner@northwindfoods.example.com,Yes,Ravi
+CL-0599,Coho Logistics 0599,India,GST,Monthly,20,accounts@cohologistics0.example.org,,Yes,Nisha
+CL-0600,Trey Traders 0600,India,GST,Monthly,20,accounts@treytraders060.example.net,ops@treytraders060.example.net;director@treytraders060.example.net;owner@treytraders060.example.net,Yes,Nisha
+CL-0601,Wingtip Farms 0601,Australia,BAS,Quarterly,21,accounts@wingtipfarms06.example.org,finance@wingtipfarms06.example.org,Yes,Ravi
+CL-0602,Alpine Pharma 0602,Singapore,GST,Monthly,30,accounts@alpinepharma06.example.net,,Yes,Meera
+CL-0603,Wingtip Labs 0603,India,TDS,Monthly,20,accounts@wingtiplabs060.example.com,finance@wingtiplabs060.example.com,Yes,Nisha
+CL-0604,Fabrikam Traders 0604,India,TDS,Monthly,20,accounts@fabrikamtrader.example.com,director@fabrikamtrader.example.com;owner@fabrikamtrader.example.com;ops@fabrikamtrader.example.com,Yes,Asha
+CL-0605,Coho Foods 0605,United Kingdom,VAT,Monthly,7,accounts@cohofoods0605.example.org,director@cohofoods0605.example.org,Yes,Nisha
+CL-0606,Northwind Motors 0606,United Arab Emirates,VAT,Monthly,28,accounts@northwindmotor.example.com,director@northwindmotor.example.com;ops@northwindmotor.example.com;owner@northwindmotor.example.com,Yes,Karan
+CL-0607,Wingtip Pharma 0607,India,TDS,Monthly,20,accounts@wingtippharma0.example.com,finance@wingtippharma0.example.com,Yes,Meera
+CL-0608,Proseware Exports 0608,Singapore,GST,Monthly,30,accounts@prosewareexpor.example.net,director@prosewareexpor.example.net,Yes,Karan
+CL-0609,Bellows Exports 0609,United Arab Emirates,VAT,Monthly,28,accounts@bellowsexports.example.com,,Yes,Meera
+CL-0610,Lamna Motors 0610,Singapore,GST,Monthly,30,accounts@lamnamotors061.example.org,director@lamnamotors061.example.org,Yes,Ravi
+CL-0611,Woodgrove Logistics 0611,Singapore,GST,Monthly,30,accounts@woodgrovelogis.example.com,owner@woodgrovelogis.example.com;director@woodgrovelogis.example.com,Yes,Karan
+CL-0612,Proseware Logistics 0612,India,TDS,Monthly,20,accounts@prosewarelogis.example.org,finance@prosewarelogis.example.org,Yes,Ravi
+CL-0613,Woodgrove Labs 0613,United Kingdom,PAYE,Monthly,7,accounts@woodgrovelabs0.example.com,owner@woodgrovelabs0.example.com;finance@woodgrovelabs0.example.com,Yes,Meera
+CL-0614,Woodgrove Clinic 0614,India,GST,Monthly,20,accounts@woodgroveclini.example.org,owner@woodgroveclini.example.org;finance@woodgroveclini.example.org,Yes,Ravi
+CL-0615,Bellows Retail 0615,United Kingdom,VAT,Monthly,7,accounts@bellowsretail0.example.org,,Yes,Nisha
+CL-0616,Tailspin Foods 0616,Australia,BAS,Quarterly,21,accounts@tailspinfoods0.example.com,director@tailspinfoods0.example.com;finance@tailspinfoods0.example.com,Yes,Asha
+CL-0617,Wingtip Logistics 0617,India,TDS,Monthly,20,accounts@wingtiplogisti.example.net,finance@wingtiplogisti.example.net;director@wingtiplogisti.example.net;owner@wingtiplogisti.example.net,Yes,Karan
+CL-0618,Adventure Labs 0618,United Kingdom,VAT,Monthly,7,accounts@adventurelabs0.example.com,director@adventurelabs0.example.com,Yes,Karan
+CL-0619,Tailspin Motors 0619,India,TDS,Monthly,20,accounts@tailspinmotors.example.org,,Yes,Karan
+CL-0620,Contoso Foods 0620,Australia,BAS,Quarterly,21,accounts@contosofoods06.example.com,owner@contosofoods06.example.com;ops@contosofoods06.example.com,Yes,Karan
+CL-0621,Fabrikam Traders 0621,India,GST,Monthly,20,accounts@fabrikamtrader.example.org,director@fabrikamtrader.example.org;owner@fabrikamtrader.example.org,Yes,Ravi
+CL-0622,Alpine Retail 0622,United Arab Emirates,VAT,Monthly,28,accounts@alpineretail06.example.org,ops@alpineretail06.example.org;owner@alpineretail06.example.org,Yes,Karan
+CL-0623,Wingtip Exports 0623,United Kingdom,PAYE,Monthly,7,accounts@wingtipexports.example.com,ops@wingtipexports.example.com,Yes,Asha
+CL-0624,Lamna Textiles 0624,Singapore,GST,Monthly,30,accounts@lamnatextiles0.example.com,director@lamnatextiles0.example.com,Yes,Ravi
+CL-0625,Alpine Pharma 0625,Australia,BAS,Quarterly,21,accounts@alpinepharma06.example.net,director@alpinepharma06.example.net,Yes,Ravi
+CL-0626,Bellows Foods 0626,United Arab Emirates,VAT,Monthly,28,accounts@bellowsfoods06.example.org,finance@bellowsfoods06.example.org;owner@bellowsfoods06.example.org;director@bellowsfoods06.example.org,Yes,Nisha
+CL-0627,Fabrikam Motors 0627,United Arab Emirates,VAT,Monthly,28,accounts@fabrikammotors.example.com,owner@fabrikammotors.example.com;finance@fabrikammotors.example.com,Yes,Asha
+CL-0628,Adventure Motors 0628,United Kingdom,PAYE,Monthly,7,accounts@adventuremotor.example.org,director@adventuremotor.example.org;owner@adventuremotor.example.org;finance@adventuremotor.example.org,Yes,Nisha
+CL-0629,Lamna Consulting 0629,Australia,BAS,Quarterly,21,accounts@lamnaconsultin.example.org,ops@lamnaconsultin.example.org,Yes,Asha
+CL-0630,Northwind Foods 0630,Australia,BAS,Quarterly,21,accounts@northwindfoods.example.org,owner@northwindfoods.example.org,Yes,Karan
+CL-0631,Margie Systems 0631,Singapore,GST,Monthly,30,accounts@margiesystems0.example.org,,Yes,Karan
+CL-0632,Trey Retail 0632,United Kingdom,VAT,Monthly,7,accounts@treyretail0632.example.net,ops@treyretail0632.example.net;director@treyretail0632.example.net,Yes,Ravi
+CL-0633,Trey Clinic 0633,United Arab Emirates,VAT,Monthly,28,accounts@treyclinic0633.example.net,director@treyclinic0633.example.net;ops@treyclinic0633.example.net,Yes,Asha
+CL-0634,Litware Logistics 0634,United Arab Emirates,VAT,Monthly,28,accounts@litwarelogisti.example.com,owner@litwarelogisti.example.com,No,Meera
+CL-0635,Fabrikam Clinic 0635,Singapore,GST,Monthly,30,accounts@fabrikamclinic.example.net,,Yes,Nisha
+CL-0636,Adventure Systems 0636,United Kingdom,PAYE,Monthly,7,accounts@adventuresyste.example.net,director@adventuresyste.example.net,Yes,Meera
+CL-0637,Coho Systems 0637,United Kingdom,PAYE,Monthly,7,accounts@cohosystems063.example.net,director@cohosystems063.example.net,Yes,Nisha
+CL-0638,Wingtip Systems 0638,United Kingdom,VAT,Monthly,7,accounts@wingtipsystems.example.com,finance@wingtipsystems.example.com;director@wingtipsystems.example.com,Yes,Meera
+CL-0639,Lamna Labs 0639,India,TDS,Monthly,20,accounts@lamnalabs0639.example.net,owner@lamnalabs0639.example.net,Yes,Asha
+CL-0640,Adventure Retail 0640,Singapore,GST,Monthly,30,accounts@adventureretai.example.com,,Yes,Asha
+CL-0641,Woodgrove Builders 0641,India,Excise,Monthly,20,accounts@woodgrovebuild.example.org,owner@woodgrovebuild.example.org,No,Asha
+CL-0642,Woodgrove Consulting 0642,Singapore,GST,Monthly,30,accounts@woodgroveconsu.example.com,owner@woodgroveconsu.example.com,Yes,Nisha
+CL-0643,Contoso Exports 0643,Australia,BAS,Quarterly,21,accounts@contosoexports.example.com,ops@contosoexports.example.com,Yes,Karan
+CL-0644,Tailspin Retail 0644,Australia,BAS,Quarterly,21,accounts@tailspinretail.example.net,,Yes,Nisha
+CL-0645,Tailspin Exports 0645,United Arab Emirates,VAT,Monthly,28,accounts@tailspinexport.example.org,,Yes,Karan
+CL-0646,Alpine Exports 0646,United Arab Emirates,VAT,Monthly,28,accounts@alpineexports0.example.com,,Yes,Meera
+CL-0647,Lamna Logistics 0647,Singapore,GST,Monthly,30,accounts@lamnalogistics.example.com,,Yes,Nisha
+CL-0648,Northwind Logistics 0648,Australia,BAS,Quarterly,21,accounts@northwindlogis.example.com,,Yes,Nisha
+CL-0649,Contoso Studio 0649,India,TDS,Monthly,20,accounts@contosostudio0.example.com,owner@contosostudio0.example.com,Yes,Nisha
+CL-0650,Woodgrove Traders 0650,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovetrade.example.org,ops@woodgrovetrade.example.org;finance@woodgrovetrade.example.org,Yes,Asha
+CL-0651,Proseware Pharma 0651,Australia,BAS,Quarterly,21,accounts@prosewarepharm.example.com,director@prosewarepharm.example.com;ops@prosewarepharm.example.com,Yes,Meera
+CL-0652,Northwind Motors 0652,India,TDS,Monthly,20,accounts@northwindmotor.example.org,director@northwindmotor.example.org;owner@northwindmotor.example.org;ops@northwindmotor.example.org,Yes,Ravi
+CL-0653,Tailspin Studio 0653,Singapore,GST,Monthly,30,accounts@tailspinstudio.example.com,owner@tailspinstudio.example.com;finance@tailspinstudio.example.com,Yes,Nisha
+CL-0654,Trey Traders 0654,Singapore,GST,Monthly,30,accounts@treytraders065.example.org,owner@treytraders065.example.org,Yes,Nisha
+CL-0655,Contoso Motors 0655,India,GST,Monthly,20,accounts@contosomotors0.example.com,director@contosomotors0.example.com,Yes,Ravi
+CL-0656,Wingtip Traders 0656,Australia,BAS,Quarterly,21,accounts@wingtiptraders.example.net,finance@wingtiptraders.example.net,Yes,Nisha
+CL-0657,Litware Clinic 0657,United Arab Emirates,VAT,Monthly,28,accounts@litwareclinic0.example.org,,Yes,Asha
+CL-0658,Adventure Consulting 0658,Singapore,GST,Monthly,30,accounts@adventureconsu.example.com,ops@adventureconsu.example.com;director@adventureconsu.example.com;finance@adventureconsu.example.com,Yes,Nisha
+CL-0659,Coho Farms 0659,Singapore,GST,Monthly,30,accounts@cohofarms0659.example.com,,Yes,Nisha
+CL-0660,Fabrikam Textiles 0660,Australia,BAS,Quarterly,21,accounts@fabrikamtextil.example.org,,Yes,Asha
+CL-0661,Bellows Labs 0661,United Kingdom,PAYE,Monthly,7,accounts@bellowslabs066.example.com,,Yes,Meera
+CL-0662,Tailspin Textiles 0662,India,GST,Monthly,20,accounts@tailspintextil.example.com,owner@tailspintextil.example.com;ops@tailspintextil.example.com,Yes,Ravi
+CL-0663,Coho Exports 0663,Australia,BAS,Quarterly,21,accounts@cohoexports066.example.net,owner@cohoexports066.example.net;director@cohoexports066.example.net,No,Meera
+CL-0664,Proseware Builders 0664,Australia,BAS,Quarterly,21,accounts@prosewarebuild.example.com,,Yes,Asha
+CL-0665,Woodgrove Farms 0665,Australia,BAS,Quarterly,21,accounts@woodgrovefarms.example.com,owner@woodgrovefarms.example.com,Yes,Ravi
+CL-0666,Adventure Retail 0666,United Kingdom,PAYE,Monthly,7,accounts@adventureretai.example.com,finance@adventureretai.example.com,Yes,Meera
+CL-0667,Coho Systems 0667,Singapore,GST,Monthly,30,accounts@cohosystems066.example.org,director@cohosystems066.example.org;ops@cohosystems066.example.org;finance@cohosystems066.example.org,Yes,Karan
+CL-0668,Trey Textiles 0668,Singapore,GST,Monthly,30,accounts@treytextiles06.example.org,owner@treytextiles06.example.org;director@treytextiles06.example.org,Yes,Meera
+CL-0669,Trey Consulting 0669,India,TDS,Monthly,20,accounts@treyconsulting.example.com,finance@treyconsulting.example.com,Yes,Nisha
+CL-0670,Coho Studio 0670,United Kingdom,VAT,Monthly,7,accounts@cohostudio0670.example.org,,Yes,Nisha
+CL-0671,Alpine Traders 0671,India,GST,Monthly,20,accounts@alpinetraders0.example.net,,Yes,Karan
+CL-0672,Bellows Pharma 0672,Singapore,GST,Monthly,30,accounts@bellowspharma0.example.net,finance@bellowspharma0.example.net,Yes,Nisha
+CL-0673,Lamna Labs 0673,India,GST,Monthly,20,accounts@lamnalabs0673.example.org,,Yes,Asha
+CL-0674,Tailspin Logistics 0674,United Kingdom,VAT,Monthly,7,accounts@tailspinlogist.example.com,owner@tailspinlogist.example.com,Yes,Karan
+CL-0675,Margie Builders 0675,United Arab Emirates,VAT,Monthly,28,accounts@margiebuilders.example.net,finance@margiebuilders.example.net;director@margiebuilders.example.net,Yes,Asha
+CL-0676,Bellows Builders 0676,United Arab Emirates,VAT,Monthly,28,accounts@bellowsbuilder.example.org,finance@bellowsbuilder.example.org;director@bellowsbuilder.example.org,Yes,Karan
+CL-0677,Fabrikam Exports 0677,India,TDS,Monthly,20,accounts@fabrikamexport.example.org,,Yes,Ravi
+CL-0678,Northwind Farms 0678,Singapore,GST,Monthly,30,accounts@northwindfarms.example.net,,Yes,Karan
+CL-0679,Litware Clinic 0679,United Arab Emirates,VAT,Monthly,28,accounts@litwareclinic0.example.net,ops@litwareclinic0.example.net;director@litwareclinic0.example.net;finance@litwareclinic0.example.net,No,Karan
+CL-0680,Contoso Textiles 0680,United Arab Emirates,VAT,Monthly,28,accounts@contosotextile.example.org,owner@contosotextile.example.org,Yes,Ravi
+CL-0681,Fabrikam Consulting 0681,Australia,BAS,Quarterly,21,accounts@fabrikamconsul.example.com,director@fabrikamconsul.example.com;ops@fabrikamconsul.example.com;finance@fabrikamconsul.example.com,Yes,Nisha
+CL-0682,Tailspin Farms 0682,Australia,BAS,Quarterly,21,accounts@tailspinfarms0.example.com,,Yes,Karan
+CL-0683,Bellows Exports 0683,Australia,BAS,Quarterly,21,accounts@bellowsexports.example.net,finance@bellowsexports.example.net,Yes,Karan
+CL-0684,Wingtip Foods 0684,India,GST,Monthly,20,accounts@wingtipfoods06.example.com,director@wingtipfoods06.example.com,Yes,Asha
+CL-0685,Northwind Motors 0685,United Arab Emirates,VAT,Monthly,28,accounts@northwindmotor.example.net,director@northwindmotor.example.net,Yes,Ravi
+CL-0686,Bellows Builders 0686,United Arab Emirates,VAT,Monthly,28,accounts@bellowsbuilder.example.net,ops@bellowsbuilder.example.net;finance@bellowsbuilder.example.net;owner@bellowsbuilder.example.net,Yes,Ravi
+CL-0687,Northwind Farms 0687,United Kingdom,VAT,Monthly,7,accounts@northwindfarms.example.net,owner@northwindfarms.example.net;ops@northwindfarms.example.net;finance@northwindfarms.example.net,Yes,Karan
+CL-0688,Woodgrove Exports 0688,Singapore,GST,Monthly,30,accounts@woodgroveexpor.example.net,ops@woodgroveexpor.example.net;finance@woodgroveexpor.example.net,Yes,Karan
+CL-0689,Bellows Farms 0689,United Kingdom,PAYE,Monthly,7,accounts@bellowsfarms06.example.com,,No,Karan
+CL-0690,Lamna Motors 0690,Singapore,GST,Monthly,30,accounts@lamnamotors069.example.com,director@lamnamotors069.example.com;ops@lamnamotors069.example.com,Yes,Meera
+CL-0691,Alpine Motors 0691,United Arab Emirates,VAT,Monthly,28,accounts@alpinemotors06.example.net,,Yes,Nisha
+CL-0692,Tailspin Studio 0692,Singapore,GST,Monthly,30,accounts@tailspinstudio.example.com,finance@tailspinstudio.example.com,Yes,Meera
+CL-0693,Bellows Clinic 0693,United Arab Emirates,VAT,Monthly,28,accounts@bellowsclinic0.example.org,finance@bellowsclinic0.example.org;ops@bellowsclinic0.example.org;director@bellowsclinic0.example.org,Yes,Nisha
+CL-0694,Tailspin Textiles 0694,Singapore,GST,Monthly,30,accounts@tailspintextil.example.org,finance@tailspintextil.example.org;ops@tailspintextil.example.org;director@tailspintextil.example.org,Yes,Meera
+CL-0695,Litware Traders 0695,Australia,BAS,Quarterly,21,accounts@litwaretraders.example.com,owner@litwaretraders.example.com;finance@litwaretraders.example.com,Yes,Karan
+CL-0696,Tailspin Logistics 0696,United Kingdom,PAYE,Monthly,7,accounts@tailspinlogist.example.net,finance@tailspinlogist.example.net;director@tailspinlogist.example.net;owner@tailspinlogist.example.net,Yes,Nisha
+CL-0697,Contoso Exports 0697,United Arab Emirates,VAT,Monthly,28,accounts@contosoexports.example.net,director@contosoexports.example.net;ops@contosoexports.example.net;finance@contosoexports.example.net,Yes,Nisha
+CL-0698,Woodgrove Studio 0698,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovestudi.example.org,director@woodgrovestudi.example.org;owner@woodgrovestudi.example.org;finance@woodgrovestudi.example.org,Yes,Ravi
+CL-0699,Tailspin Motors 0699,Australia,BAS,Quarterly,21,accounts@tailspinmotors.example.org,,Yes,Asha
+CL-0700,Lamna Logistics 0700,United Kingdom,VAT,Monthly,7,accounts@lamnalogistics.example.com,,No,Meera
+CL-0701,Alpine Logistics 0701,Australia,BAS,Quarterly,21,accounts@alpinelogistic.example.net,director@alpinelogistic.example.net,Yes,Asha
+CL-0702,Margie Textiles 0702,United Arab Emirates,VAT,Monthly,28,accounts@margietextiles.example.com,,Yes,Ravi
+CL-0703,Trey Systems 0703,United Arab Emirates,VAT,Monthly,28,accounts@treysystems070.example.org,,Yes,Ravi
+CL-0704,Wingtip Traders 0704,Australia,BAS,Quarterly,21,accounts@wingtiptraders.example.com,ops@wingtiptraders.example.com;owner@wingtiptraders.example.com;finance@wingtiptraders.example.com,Yes,Asha
+CL-0705,Tailspin Foods 0705,India,TDS,Monthly,20,accounts@tailspinfoods0.example.org,director@tailspinfoods0.example.org,Yes,Nisha
+CL-0706,Proseware Motors 0706,United Kingdom,PAYE,Monthly,7,accounts@prosewaremotor.example.net,finance@prosewaremotor.example.net;owner@prosewaremotor.example.net;director@prosewaremotor.example.net,Yes,Meera
+CL-0707,Wingtip Textiles 0707,United Arab Emirates,VAT,Monthly,28,accounts@wingtiptextile.example.net,ops@wingtiptextile.example.net,Yes,Ravi
+CL-0708,Woodgrove Systems 0708,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovesyste.example.net,ops@woodgrovesyste.example.net;director@woodgrovesyste.example.net,Yes,Karan
+CL-0709,Fabrikam Consulting 0709,United Arab Emirates,VAT,Monthly,28,accounts@fabrikamconsul.example.net,ops@fabrikamconsul.example.net;owner@fabrikamconsul.example.net,Yes,Meera
+CL-0710,Proseware Motors 0710,Singapore,GST,Monthly,30,accounts@prosewaremotor.example.org,director@prosewaremotor.example.org;finance@prosewaremotor.example.org;owner@prosewaremotor.example.org,Yes,Nisha
+CL-0711,Fabrikam Logistics 0711,India,GST,Monthly,20,accounts@fabrikamlogist.example.net,director@fabrikamlogist.example.net;ops@fabrikamlogist.example.net,Yes,Nisha
+CL-0712,Alpine Builders 0712,Australia,BAS,Quarterly,21,accounts@alpinebuilders.example.com,finance@alpinebuilders.example.com,Yes,Asha
+CL-0713,Lamna Foods 0713,United Kingdom,PAYE,Monthly,7,accounts@lamnafoods0713.example.net,owner@lamnafoods0713.example.net;finance@lamnafoods0713.example.net;ops@lamnafoods0713.example.net,Yes,Meera
+CL-0714,Bellows Exports 0714,Singapore,GST,Monthly,30,accounts@bellowsexports.example.net,owner@bellowsexports.example.net,Yes,Meera
+CL-0715,Fabrikam Clinic 0715,United Kingdom,VAT,Monthly,7,accounts@fabrikamclinic.example.org,,Yes,Meera
+CL-0716,Trey Systems 0716,Australia,BAS,Quarterly,21,accounts@treysystems071.example.net,ops@treysystems071.example.net;director@treysystems071.example.net,No,Ravi
+CL-0717,Litware Builders 0717,United Kingdom,PAYE,Monthly,7,accounts@litwarebuilder.example.org,director@litwarebuilder.example.org,Yes,Meera
+CL-0718,Adventure Studio 0718,India,TDS,Monthly,20,accounts@adventurestudi.example.org,finance@adventurestudi.example.org;director@adventurestudi.example.org,Yes,Meera
+CL-0719,Adventure Foods 0719,United Kingdom,PAYE,Monthly,7,accounts@adventurefoods.example.org,ops@adventurefoods.example.org,Yes,Karan
+CL-0720,Northwind Builders 0720,United Kingdom,VAT,Monthly,7,accounts@northwindbuild.example.org,owner@northwindbuild.example.org,Yes,Karan
+CL-0721,Proseware Exports 0721,Australia,BAS,Quarterly,21,accounts@prosewareexpor.example.org,director@prosewareexpor.example.org;ops@prosewareexpor.example.org;owner@prosewareexpor.example.org,Yes,Asha
+CL-0722,Margie Textiles 0722,Singapore,GST,Monthly,30,accounts@margietextiles.example.com,finance@margietextiles.example.com;ops@margietextiles.example.com,Yes,Karan
+CL-0723,Litware Textiles 0723,Australia,BAS,Quarterly,21,accounts@litwaretextile.example.net,director@litwaretextile.example.net;owner@litwaretextile.example.net,Yes,Nisha
+CL-0724,Contoso Logistics 0724,United Arab Emirates,VAT,Monthly,28,accounts@contosologisti.example.org,ops@contosologisti.example.org,Yes,Asha
+CL-0725,Wingtip Foods 0725,Singapore,GST,Monthly,30,accounts@wingtipfoods07.example.net,,Yes,Nisha
+CL-0726,Proseware Farms 0726,United Kingdom,VAT,Monthly,7,accounts@prosewarefarms.example.com,owner@prosewarefarms.example.com,Yes,Meera
+CL-0727,Wingtip Pharma 0727,Singapore,GST,Monthly,30,accounts@wingtippharma0.example.com,,Yes,Ravi
+CL-0728,Fabrikam Traders 0728,Singapore,GST,Monthly,30,accounts@fabrikamtrader.example.net,finance@fabrikamtrader.example.net;ops@fabrikamtrader.example.net;director@fabrikamtrader.example.net,Yes,Ravi
+CL-0729,Tailspin Farms 0729,United Kingdom,VAT,Monthly,7,accounts@tailspinfarms0.example.org,owner@tailspinfarms0.example.org;finance@tailspinfarms0.example.org;director@tailspinfarms0.example.org,Yes,Meera
+CL-0730,Lamna Logistics 0730,India,GST,Monthly,20,accounts@lamnalogistics.example.net,,Yes,Meera
+CL-0731,Fabrikam Builders 0731,United Arab Emirates,VAT,Monthly,28,accounts@fabrikambuilde.example.com,director@fabrikambuilde.example.com;ops@fabrikambuilde.example.com,Yes,Ravi
+CL-0732,Lamna Motors 0732,Australia,BAS,Quarterly,21,accounts@lamnamotors073.example.com,,Yes,Asha
+CL-0733,Proseware Motors 0733,United Arab Emirates,VAT,Monthly,28,accounts@prosewaremotor.example.org,director@prosewaremotor.example.org;owner@prosewaremotor.example.org,Yes,Nisha
+CL-0734,Wingtip Builders 0734,United Kingdom,VAT,Monthly,7,accounts@wingtipbuilder.example.com,ops@wingtipbuilder.example.com,Yes,Ravi
+CL-0735,Northwind Logistics 0735,Australia,BAS,Quarterly,21,accounts@northwindlogis.example.org,owner@northwindlogis.example.org,Yes,Karan
+CL-0736,Trey Textiles 0736,India,GST,Monthly,20,accounts@treytextiles07.example.org,,Yes,Karan
+CL-0737,Lamna Foods 0737,United Kingdom,VAT,Monthly,7,accounts@lamnafoods0737.example.org,,Yes,Nisha
+CL-0738,Tailspin Textiles 0738,United Kingdom,VAT,Monthly,7,accounts@tailspintextil.example.com,director@tailspintextil.example.com;owner@tailspintextil.example.com,Yes,Nisha
+CL-0739,Woodgrove Labs 0739,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovelabs0.example.com,,Yes,Nisha
+CL-0740,Trey Logistics 0740,Australia,BAS,Quarterly,21,accounts@treylogistics0.example.org,owner@treylogistics0.example.org;ops@treylogistics0.example.org,Yes,Asha
+CL-0741,Trey Retail 0741,United Kingdom,PAYE,Monthly,7,accounts@treyretail0741.example.net,,Yes,Asha
+CL-0742,Woodgrove Builders 0742,Australia,BAS,Quarterly,21,accounts@woodgrovebuild.example.net,ops@woodgrovebuild.example.net,Yes,Karan
+CL-0743,Proseware Pharma 0743,United Arab Emirates,VAT,Monthly,28,accounts@prosewarepharm.example.com,owner@prosewarepharm.example.com;ops@prosewarepharm.example.com;director@prosewarepharm.example.com,Yes,Nisha
+CL-0744,Litware Logistics 0744,United Arab Emirates,VAT,Monthly,28,accounts@litwarelogisti.example.net,director@litwarelogisti.example.net,Yes,Nisha
+CL-0745,Wingtip Systems 0745,Singapore,GST,Monthly,30,accounts@wingtipsystems.example.net,director@wingtipsystems.example.net,Yes,Asha
+CL-0746,Adventure Systems 0746,Singapore,GST,Monthly,30,accounts@adventuresyste.example.net,owner@adventuresyste.example.net,Yes,Meera
+CL-0747,Wingtip Motors 0747,United Kingdom,VAT,Monthly,7,accounts@wingtipmotors0.example.org,finance@wingtipmotors0.example.org,Yes,Nisha
+CL-0748,Adventure Retail 0748,Singapore,GST,Monthly,30,accounts@adventureretai.example.net,finance@adventureretai.example.net;director@adventureretai.example.net,Yes,Nisha
+CL-0749,Contoso Clinic 0749,United Kingdom,PAYE,Monthly,7,accounts@contosoclinic0.example.net,finance@contosoclinic0.example.net,Yes,Asha
+CL-0750,Coho Foods 0750,Singapore,GST,Monthly,30,accounts@cohofoods0750.example.com,ops@cohofoods0750.example.com,Yes,Ravi
+CL-0751,Tailspin Pharma 0751,Singapore,GST,Monthly,30,accounts@tailspinpharma.example.com,finance@tailspinpharma.example.com;director@tailspinpharma.example.com;ops@tailspinpharma.example.com,Yes,Asha
+CL-0752,Woodgrove Exports 0752,India,GST,Monthly,20,accounts@woodgroveexpor.example.com,,Yes,Meera
+CL-0753,Bellows Systems 0753,United Arab Emirates,VAT,Monthly,28,accounts@bellowssystems.example.com,,Yes,Meera
+CL-0754,Margie Builders 0754,India,GST,Monthly,20,accounts@margiebuilders.example.com,finance@margiebuilders.example.com;director@margiebuilders.example.com,Yes,Nisha
+CL-0755,Proseware Traders 0755,Singapore,GST,Monthly,30,accounts@prosewaretrade.example.org,finance@prosewaretrade.example.org;director@prosewaretrade.example.org,Yes,Asha
+CL-0756,Margie Systems 0756,United Arab Emirates,VAT,Monthly,28,accounts@margiesystems0.example.net,finance@margiesystems0.example.net;ops@margiesystems0.example.net,Yes,Karan
+CL-0757,Coho Traders 0757,Singapore,GST,Monthly,30,accounts@cohotraders075.example.org,ops@cohotraders075.example.org;owner@cohotraders075.example.org,Yes,Nisha
+CL-0758,Alpine Textiles 0758,Singapore,GST,Monthly,30,accounts@alpinetextiles.example.net,director@alpinetextiles.example.net,Yes,Meera
+CL-0759,Alpine Farms 0759,Australia,BAS,Quarterly,21,accounts@alpinefarms075.example.net,owner@alpinefarms075.example.net,Yes,Nisha
+CL-0760,Litware Studio 0760,United Kingdom,VAT,Monthly,7,accounts@litwarestudio0.example.com,,Yes,Nisha
+CL-0761,Contoso Systems 0761,United Arab Emirates,VAT,Monthly,28,accounts@contososystems.example.com,director@contososystems.example.com;finance@contososystems.example.com;owner@contososystems.example.com,Yes,Karan
+CL-0762,Margie Consulting 0762,India,TDS,Monthly,20,accounts@margieconsulti.example.net,director@margieconsulti.example.net;finance@margieconsulti.example.net;owner@margieconsulti.example.net,Yes,Karan
+CL-0763,Tailspin Exports 0763,United Kingdom,PAYE,Monthly,7,accounts@tailspinexport.example.com,director@tailspinexport.example.com,Yes,Asha
+CL-0764,Proseware Clinic 0764,Australia,BAS,Quarterly,21,accounts@prosewareclini.example.net,,Yes,Karan
+CL-0765,Adventure Logistics 0765,United Kingdom,VAT,Monthly,7,accounts@adventurelogis.example.com,ops@adventurelogis.example.com,Yes,Asha
+CL-0766,Trey Builders 0766,Australia,BAS,Quarterly,21,accounts@treybuilders07.example.org,finance@treybuilders07.example.org,Yes,Nisha
+CL-0767,Contoso Traders 0767,United Arab Emirates,VAT,Monthly,28,accounts@contosotraders.example.org,director@contosotraders.example.org;owner@contosotraders.example.org,Yes,Meera
+CL-0768,Margie Textiles 0768,India,GST,Monthly,20,accounts@margietextiles.example.org,ops@margietextiles.example.org;director@margietextiles.example.org,Yes,Ravi
+CL-0769,Tailspin Traders 0769,Australia,BAS,Quarterly,21,accounts@tailspintrader.example.com,finance@tailspintrader.example.com,Yes,Karan
+CL-0770,Northwind Systems 0770,Singapore,GST,Monthly,30,accounts@northwindsyste.example.org,finance@northwindsyste.example.org;director@northwindsyste.example.org,Yes,Meera
+CL-0771,Margie Farms 0771,Australia,BAS,Quarterly,21,accounts@margiefarms077.example.net,,Yes,Ravi
+CL-0772,Tailspin Labs 0772,Australia,BAS,Quarterly,21,accounts@tailspinlabs07.example.net,finance@tailspinlabs07.example.net;ops@tailspinlabs07.example.net,Yes,Ravi
+CL-0773,Tailspin Builders 0773,Australia,BAS,Quarterly,21,accounts@tailspinbuilde.example.net,,Yes,Asha
+CL-0774,Proseware Clinic 0774,India,GST,Monthly,20,accounts@prosewareclini.example.org,ops@prosewareclini.example.org,Yes,Asha
+CL-0775,Contoso Systems 0775,United Arab Emirates,VAT,Monthly,28,accounts@contososystems.example.com,,Yes,Meera
+CL-0776,Litware Systems 0776,United Kingdom,VAT,Monthly,7,accounts@litwaresystems.example.org,ops@litwaresystems.example.org,Yes,Ravi
+CL-0777,Alpine Labs 0777,Australia,BAS,Quarterly,21,accounts@alpinelabs0777.example.org,owner@alpinelabs0777.example.org;ops@alpinelabs0777.example.org;director@alpinelabs0777.example.org,Yes,Nisha
+CL-0778,Wingtip Retail 0778,United Kingdom,PAYE,Monthly,7,accounts@wingtipretail0.example.org,owner@wingtipretail0.example.org,Yes,Karan
+CL-0779,Proseware Textiles 0779,United Arab Emirates,VAT,Monthly,28,accounts@prosewaretexti.example.com,finance@prosewaretexti.example.com,Yes,Ravi
+CL-0780,Coho Systems 0780,Singapore,GST,Monthly,30,accounts@cohosystems078.example.net,,Yes,Meera
+CL-0781,Alpine Textiles 0781,Singapore,GST,Monthly,30,accounts@alpinetextiles.example.net,director@alpinetextiles.example.net;ops@alpinetextiles.example.net,Yes,Asha
+CL-0782,Litware Clinic 0782,Singapore,GST,Monthly,30,accounts@litwareclinic0.example.com,ops@litwareclinic0.example.com;director@litwareclinic0.example.com,Yes,Ravi
+CL-0783,Alpine Labs 0783,United Kingdom,VAT,Monthly,7,accounts@alpinelabs0783.example.net,ops@alpinelabs0783.example.net,Yes,Nisha
+CL-0784,Proseware Exports 0784,Australia,BAS,Quarterly,21,accounts@prosewareexpor.example.com,owner@prosewareexpor.example.com;director@prosewareexpor.example.com,Yes,Ravi
+CL-0785,Tailspin Logistics 0785,India,TDS,Monthly,20,accounts@tailspinlogist.example.com,owner@tailspinlogist.example.com;ops@tailspinlogist.example.com,Yes,Nisha
+CL-0786,Bellows Labs 0786,India,TDS,Monthly,20,accounts@bellowslabs078.example.net,director@bellowslabs078.example.net;finance@bellowslabs078.example.net;ops@bellowslabs078.example.net,Yes,Karan
+CL-0787,Trey Retail 0787,India,TDS,Monthly,20,accounts@treyretail0787.example.net,owner@treyretail0787.example.net;director@treyretail0787.example.net;ops@treyretail0787.example.net,Yes,Ravi
+CL-0788,Proseware Studio 0788,United Kingdom,PAYE,Monthly,7,accounts@prosewarestudi.example.net,ops@prosewarestudi.example.net,Yes,Ravi
+CL-0789,Coho Motors 0789,Singapore,GST,Monthly,30,accounts@cohomotors0789.example.com,finance@cohomotors0789.example.com,Yes,Ravi
+CL-0790,Contoso Farms 0790,Australia,BAS,Quarterly,21,accounts@contosofarms07.example.com,,Yes,Ravi
+CL-0791,Bellows Logistics 0791,Australia,BAS,Quarterly,21,accounts@bellowslogisti.example.net,director@bellowslogisti.example.net,Yes,Meera
+CL-0792,Adventure Studio 0792,United Arab Emirates,VAT,Monthly,28,accounts@adventurestudi.example.net,ops@adventurestudi.example.net;director@adventurestudi.example.net,Yes,Karan
+CL-0793,Lamna Builders 0793,Singapore,GST,Monthly,30,accounts@lamnabuilders0.example.org,owner@lamnabuilders0.example.org,Yes,Asha
+CL-0794,Margie Retail 0794,Australia,BAS,Quarterly,21,accounts@margieretail07.example.net,ops@margieretail07.example.net,Yes,Ravi
+CL-0795,Coho Logistics 0795,United Kingdom,PAYE,Monthly,7,accounts@cohologistics0.example.net,ops@cohologistics0.example.net;finance@cohologistics0.example.net,Yes,Karan
+CL-0796,Tailspin Clinic 0796,Australia,BAS,Quarterly,21,accounts@tailspinclinic.example.org,,No,Asha
+CL-0797,Woodgrove Builders 0797,United Kingdom,VAT,Monthly,7,accounts@woodgrovebuild.example.net,ops@woodgrovebuild.example.net,Yes,Asha
+CL-0798,Trey Textiles 0798,Australia,BAS,Quarterly,21,accounts@treytextiles07.example.net,,Yes,Ravi
+CL-0799,Tailspin Retail 0799,Singapore,GST,Monthly,30,accounts@tailspinretail.example.net,,Yes,Meera
+CL-0800,Fabrikam Labs 0800,India,GST,Monthly,20,accounts@fabrikamlabs08.example.com,ops@fabrikamlabs08.example.com;director@fabrikamlabs08.example.com;owner@fabrikamlabs08.example.com,Yes,Asha
+CL-0801,Wingtip Studio 0801,United Arab Emirates,VAT,Monthly,28,accounts@wingtipstudio0.example.com,owner@wingtipstudio0.example.com,Yes,Nisha
+CL-0802,Litware Retail 0802,Australia,BAS,Quarterly,21,accounts@litwareretail0.example.net,owner@litwareretail0.example.net;director@litwareretail0.example.net,Yes,Asha
+CL-0803,Trey Studio 0803,United Arab Emirates,VAT,Monthly,28,accounts@treystudio0803.example.net,ops@treystudio0803.example.net,Yes,Meera
+CL-0804,Margie Clinic 0804,India,TDS,Monthly,20,accounts@margieclinic08.example.net,director@margieclinic08.example.net;owner@margieclinic08.example.net;finance@margieclinic08.example.net,Yes,Ravi
+CL-0805,Alpine Farms 0805,Australia,BAS,Quarterly,21,accounts@alpinefarms080.example.org,,No,Asha
+CL-0806,Bellows Labs 0806,United Arab Emirates,VAT,Monthly,28,accounts@bellowslabs080.example.net,director@bellowslabs080.example.net,Yes,Asha
+CL-0807,Northwind Pharma 0807,United Arab Emirates,VAT,Monthly,28,accounts@northwindpharm.example.net,ops@northwindpharm.example.net,Yes,Meera
+CL-0808,Fabrikam Motors 0808,Australia,BAS,Quarterly,21,accounts@fabrikammotors.example.com,director@fabrikammotors.example.com,Yes,Meera
+CL-0809,Wingtip Textiles 0809,United Arab Emirates,VAT,Monthly,28,accounts@wingtiptextile.example.com,ops@wingtiptextile.example.com;finance@wingtiptextile.example.com;director@wingtiptextile.example.com,Yes,Nisha
+CL-0810,Litware Builders 0810,Australia,BAS,Quarterly,21,accounts@litwarebuilder.example.org,owner@litwarebuilder.example.org;ops@litwarebuilder.example.org,Yes,Ravi
+CL-0811,Margie Pharma 0811,Singapore,GST,Monthly,30,accounts@margiepharma08.example.org,,Yes,Karan
+CL-0812,Alpine Exports 0812,Singapore,GST,Monthly,30,accounts@alpineexports0.example.org,director@alpineexports0.example.org,Yes,Asha
+CL-0813,Alpine Retail 0813,Australia,BAS,Quarterly,21,accounts@alpineretail08.example.com,,Yes,Nisha
+CL-0814,Trey Builders 0814,United Arab Emirates,VAT,Monthly,28,accounts@treybuilders08.example.org,,Yes,Asha
+CL-0815,Proseware Exports 0815,Australia,BAS,Quarterly,21,accounts@prosewareexpor.example.com,ops@prosewareexpor.example.com;owner@prosewareexpor.example.com;director@prosewareexpor.example.com,Yes,Asha
+CL-0816,Bellows Logistics 0816,Australia,BAS,Quarterly,21,accounts@bellowslogisti.example.net,,Yes,Nisha
+CL-0817,Adventure Traders 0817,India,GST,Monthly,20,accounts@adventuretrade.example.net,ops@adventuretrade.example.net,Yes,Meera
+CL-0818,Trey Builders 0818,Australia,BAS,Quarterly,21,accounts@treybuilders08.example.org,finance@treybuilders08.example.org,Yes,Ravi
+CL-0819,Woodgrove Studio 0819,Singapore,GST,Monthly,30,accounts@woodgrovestudi.example.org,owner@woodgrovestudi.example.org;ops@woodgrovestudi.example.org;director@woodgrovestudi.example.org,Yes,Karan
+CL-0820,Wingtip Textiles 0820,United Arab Emirates,VAT,Monthly,28,accounts@wingtiptextile.example.com,owner@wingtiptextile.example.com;director@wingtiptextile.example.com,Yes,Ravi
+CL-0821,Tailspin Foods 0821,United Kingdom,VAT,Monthly,7,accounts@tailspinfoods0.example.net,,Yes,Meera
+CL-0822,Margie Retail 0822,Singapore,GST,Monthly,30,accounts@margieretail08.example.org,owner@margieretail08.example.org;finance@margieretail08.example.org,Yes,Karan
+CL-0823,Woodgrove Studio 0823,Australia,BAS,Quarterly,21,accounts@woodgrovestudi.example.net,director@woodgrovestudi.example.net,Yes,Karan
+CL-0824,Contoso Builders 0824,India,TDS,Monthly,20,accounts@contosobuilder.example.com,owner@contosobuilder.example.com,Yes,Asha
+CL-0825,Bellows Foods 0825,United Kingdom,PAYE,Monthly,7,accounts@bellowsfoods08.example.net,finance@bellowsfoods08.example.net;ops@bellowsfoods08.example.net,Yes,Karan
+CL-0826,Wingtip Pharma 0826,United Arab Emirates,VAT,Monthly,28,accounts@wingtippharma0.example.com,,Yes,Meera
+CL-0827,Bellows Foods 0827,United Arab Emirates,VAT,Monthly,28,accounts@bellowsfoods08.example.com,ops@bellowsfoods08.example.com,Yes,Nisha
+CL-0828,Proseware Motors 0828,Australia,BAS,Quarterly,21,accounts@prosewaremotor.example.net,,Yes,Karan
+CL-0829,Margie Consulting 0829,India,GST,Monthly,20,accounts@margieconsulti.example.org,ops@margieconsulti.example.org;finance@margieconsulti.example.org;director@margieconsulti.example.org,Yes,Karan
+CL-0830,Northwind Textiles 0830,United Arab Emirates,VAT,Monthly,28,accounts@northwindtexti.example.org,owner@northwindtexti.example.org,Yes,Karan
+CL-0831,Fabrikam Textiles 0831,United Kingdom,VAT,Monthly,7,accounts@fabrikamtextil.example.com,owner@fabrikamtextil.example.com;ops@fabrikamtextil.example.com;director@fabrikamtextil.example.com,Yes,Asha
+CL-0832,Fabrikam Motors 0832,India,GST,Monthly,20,accounts@fabrikammotors.example.org,ops@fabrikammotors.example.org,Yes,Meera
+CL-0833,Lamna Builders 0833,India,TDS,Monthly,20,accounts@lamnabuilders0.example.net,director@lamnabuilders0.example.net,Yes,Meera
+CL-0834,Contoso Logistics 0834,United Arab Emirates,VAT,Monthly,28,accounts@contosologisti.example.com,ops@contosologisti.example.com,Yes,Nisha
+CL-0835,Northwind Labs 0835,Singapore,GST,Monthly,30,accounts@northwindlabs0.example.org,ops@northwindlabs0.example.org;finance@northwindlabs0.example.org;owner@northwindlabs0.example.org,No,Nisha
+CL-0836,Coho Studio 0836,United Kingdom,PAYE,Monthly,7,accounts@cohostudio0836.example.net,,Yes,Asha
+CL-0837,Adventure Retail 0837,India,TDS,Monthly,20,accounts@adventureretai.example.net,director@adventureretai.example.net,Yes,Ravi
+CL-0838,Litware Foods 0838,Singapore,GST,Monthly,30,accounts@litwarefoods08.example.com,director@litwarefoods08.example.com;owner@litwarefoods08.example.com,Yes,Meera
+CL-0839,Coho Studio 0839,India,TDS,Monthly,20,accounts@cohostudio0839.example.org,finance@cohostudio0839.example.org,Yes,Nisha
+CL-0840,Contoso Motors 0840,Australia,BAS,Quarterly,21,accounts@contosomotors0.example.net,owner@contosomotors0.example.net,Yes,Meera
+CL-0841,Wingtip Textiles 0841,India,TDS,Monthly,20,accounts@wingtiptextile.example.net,ops@wingtiptextile.example.net;owner@wingtiptextile.example.net;finance@wingtiptextile.example.net,Yes,Nisha
+CL-0842,Trey Studio 0842,Singapore,GST,Monthly,30,accounts@treystudio0842.example.com,,Yes,Nisha
+CL-0843,Tailspin Foods 0843,India,GST,Monthly,20,accounts@tailspinfoods0.example.org,ops@tailspinfoods0.example.org;finance@tailspinfoods0.example.org,Yes,Meera
+CL-0844,Proseware Exports 0844,India,GST,Monthly,20,accounts@prosewareexpor.example.net,owner@prosewareexpor.example.net;finance@prosewareexpor.example.net,Yes,Karan
+CL-0845,Coho Systems 0845,United Arab Emirates,VAT,Monthly,28,accounts@cohosystems084.example.org,director@cohosystems084.example.org,Yes,Asha
+CL-0846,Northwind Labs 0846,United Kingdom,VAT,Monthly,7,accounts@northwindlabs0.example.org,director@northwindlabs0.example.org,Yes,Asha
+CL-0847,Coho Systems 0847,Australia,BAS,Quarterly,21,accounts@cohosystems084.example.org,finance@cohosystems084.example.org;owner@cohosystems084.example.org;ops@cohosystems084.example.org,Yes,Ravi
+CL-0848,Tailspin Logistics 0848,United Arab Emirates,VAT,Monthly,28,accounts@tailspinlogist.example.net,owner@tailspinlogist.example.net,Yes,Karan
+CL-0849,Wingtip Systems 0849,Singapore,GST,Monthly,30,accounts@wingtipsystems.example.org,owner@wingtipsystems.example.org;finance@wingtipsystems.example.org,Yes,Karan
+CL-0850,Adventure Labs 0850,United Arab Emirates,VAT,Monthly,28,accounts@adventurelabs0.example.com,director@adventurelabs0.example.com,No,Ravi
+CL-0851,Tailspin Consulting 0851,Australia,BAS,Quarterly,21,accounts@tailspinconsul.example.org,,Yes,Meera
+CL-0852,Tailspin Clinic 0852,Australia,BAS,Quarterly,21,accounts@tailspinclinic.example.net,owner@tailspinclinic.example.net,Yes,Meera
+CL-0853,Margie Clinic 0853,Singapore,GST,Monthly,30,accounts@margieclinic08.example.com,finance@margieclinic08.example.com;ops@margieclinic08.example.com;owner@margieclinic08.example.com,Yes,Karan
+CL-0854,Lamna Studio 0854,Australia,BAS,Quarterly,21,accounts@lamnastudio085.example.org,owner@lamnastudio085.example.org;finance@lamnastudio085.example.org;director@lamnastudio085.example.org,Yes,Asha
+CL-0855,Woodgrove Exports 0855,United Arab Emirates,VAT,Monthly,28,accounts@woodgroveexpor.example.net,finance@woodgroveexpor.example.net,Yes,Nisha
+CL-0856,Adventure Pharma 0856,United Kingdom,VAT,Monthly,7,accounts@adventurepharm.example.net,director@adventurepharm.example.net,Yes,Karan
+CL-0857,Proseware Traders 0857,Singapore,GST,Monthly,30,accounts@prosewaretrade.example.org,,Yes,Ravi
+CL-0858,Alpine Exports 0858,Australia,BAS,Quarterly,21,accounts@alpineexports0.example.net,owner@alpineexports0.example.net;director@alpineexports0.example.net,Yes,Nisha
+CL-0859,Coho Textiles 0859,Singapore,GST,Monthly,30,accounts@cohotextiles08.example.org,ops@cohotextiles08.example.org;finance@cohotextiles08.example.org;owner@cohotextiles08.example.org,Yes,Ravi
+CL-0860,Bellows Foods 0860,India,GST,Monthly,20,accounts@bellowsfoods08.example.org,director@bellowsfoods08.example.org;ops@bellowsfoods08.example.org;owner@bellowsfoods08.example.org,Yes,Karan
+CL-0861,Contoso Retail 0861,United Kingdom,VAT,Monthly,7,accounts@contosoretail0.example.org,finance@contosoretail0.example.org;owner@contosoretail0.example.org;director@contosoretail0.example.org,Yes,Meera
+CL-0862,Trey Foods 0862,Australia,BAS,Quarterly,21,accounts@treyfoods0862.example.org,,Yes,Asha
+CL-0863,Wingtip Clinic 0863,United Kingdom,VAT,Monthly,7,accounts@wingtipclinic0.example.net,ops@wingtipclinic0.example.net,Yes,Nisha
+CL-0864,Bellows Clinic 0864,India,GST,Monthly,20,accounts@bellowsclinic0.example.com,,Yes,Meera
+CL-0865,Alpine Labs 0865,Singapore,GST,Monthly,30,accounts@alpinelabs0865.example.org,finance@alpinelabs0865.example.org;director@alpinelabs0865.example.org;owner@alpinelabs0865.example.org,Yes,Nisha
+CL-0866,Margie Systems 0866,United Arab Emirates,VAT,Monthly,28,accounts@margiesystems0.example.net,owner@margiesystems0.example.net;director@margiesystems0.example.net,Yes,Karan
+CL-0867,Bellows Builders 0867,India,GST,Monthly,20,accounts@bellowsbuilder.example.net,ops@bellowsbuilder.example.net,Yes,Nisha
+CL-0868,Lamna Exports 0868,India,GST,Monthly,20,accounts@lamnaexports08.example.net,owner@lamnaexports08.example.net;finance@lamnaexports08.example.net,No,Meera
+CL-0869,Contoso Farms 0869,Australia,BAS,Quarterly,21,accounts@contosofarms08.example.org,,Yes,Asha
+CL-0870,Contoso Retail 0870,Singapore,GST,Monthly,30,accounts@contosoretail0.example.com,owner@contosoretail0.example.com,Yes,Ravi
+CL-0871,Margie Builders 0871,Singapore,GST,Monthly,30,accounts@margiebuilders.example.com,,Yes,Nisha
+CL-0872,Woodgrove Motors 0872,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovemotor.example.org,director@woodgrovemotor.example.org;owner@woodgrovemotor.example.org;ops@woodgrovemotor.example.org,Yes,Asha
+CL-0873,Adventure Retail 0873,India,TDS,Monthly,20,accounts@adventureretai.example.org,owner@adventureretai.example.org;finance@adventureretai.example.org,Yes,Asha
+CL-0874,Lamna Builders 0874,India,GST,Monthly,20,accounts@lamnabuilders0.example.com,finance@lamnabuilders0.example.com,Yes,Meera
+CL-0875,Margie Exports 0875,Australia,BAS,Quarterly,21,accounts@margieexports0.example.net,ops@margieexports0.example.net,Yes,Ravi
+CL-0876,Woodgrove Traders 0876,Australia,BAS,Quarterly,21,accounts@woodgrovetrade.example.net,ops@woodgrovetrade.example.net;finance@woodgrovetrade.example.net;director@woodgrovetrade.example.net,Yes,Meera
+CL-0877,Contoso Foods 0877,United Arab Emirates,VAT,Monthly,28,accounts@contosofoods08.example.com,ops@contosofoods08.example.com;owner@contosofoods08.example.com,Yes,Karan
+CL-0878,Trey Foods 0878,India,GST,Monthly,20,accounts@treyfoods0878.example.org,ops@treyfoods0878.example.org,Yes,Meera
+CL-0879,Adventure Exports 0879,India,GST,Monthly,20,accounts@adventureexpor.example.net,,Yes,Karan
+CL-0880,Proseware Systems 0880,Singapore,GST,Monthly,30,accounts@prosewaresyste.example.net,owner@prosewaresyste.example.net;finance@prosewaresyste.example.net,Yes,Asha
+CL-0881,Wingtip Farms 0881,Australia,BAS,Quarterly,21,accounts@wingtipfarms08.example.net,ops@wingtipfarms08.example.net,Yes,Ravi
+CL-0882,Litware Foods 0882,United Kingdom,VAT,Monthly,7,accounts@litwarefoods08.example.org,owner@litwarefoods08.example.org,Yes,Ravi
+CL-0883,Alpine Textiles 0883,India,TDS,Monthly,20,accounts@alpinetextiles.example.org,finance@alpinetextiles.example.org;ops@alpinetextiles.example.org,Yes,Karan
+CL-0884,Litware Logistics 0884,United Arab Emirates,VAT,Monthly,28,accounts@litwarelogisti.example.org,owner@litwarelogisti.example.org;ops@litwarelogisti.example.org;finance@litwarelogisti.example.org,Yes,Karan
+CL-0885,Coho Systems 0885,Singapore,GST,Monthly,30,accounts@cohosystems088.example.com,director@cohosystems088.example.com;owner@cohosystems088.example.com;ops@cohosystems088.example.com,Yes,Asha
+CL-0886,Alpine Studio 0886,India,TDS,Monthly,20,accounts@alpinestudio08.example.org,,Yes,Meera
+CL-0887,Tailspin Farms 0887,Australia,BAS,Quarterly,21,accounts@tailspinfarms0.example.net,,Yes,Karan
+CL-0888,Alpine Clinic 0888,United Kingdom,PAYE,Monthly,7,accounts@alpineclinic08.example.org,finance@alpineclinic08.example.org,Yes,Asha
+CL-0889,Proseware Clinic 0889,Singapore,GST,Monthly,30,accounts@prosewareclini.example.com,director@prosewareclini.example.com,Yes,Meera
+CL-0890,Bellows Traders 0890,Singapore,GST,Monthly,30,accounts@bellowstraders.example.org,finance@bellowstraders.example.org;owner@bellowstraders.example.org,Yes,Nisha
+CL-0891,Tailspin Exports 0891,United Arab Emirates,VAT,Monthly,28,accounts@tailspinexport.example.org,ops@tailspinexport.example.org,Yes,Asha
+CL-0892,Adventure Studio 0892,United Kingdom,VAT,Monthly,7,accounts@adventurestudi.example.com,director@adventurestudi.example.com;owner@adventurestudi.example.com;finance@adventurestudi.example.com,Yes,Karan
+CL-0893,Alpine Logistics 0893,United Kingdom,VAT,Monthly,7,accounts@alpinelogistic.example.org,,Yes,Meera
+CL-0894,Proseware Consulting 0894,United Kingdom,VAT,Monthly,7,accounts@prosewareconsu.example.net,director@prosewareconsu.example.net;ops@prosewareconsu.example.net;finance@prosewareconsu.example.net,Yes,Ravi
+CL-0895,Woodgrove Retail 0895,Singapore,GST,Monthly,30,accounts@woodgroveretai.example.net,,Yes,Asha
+CL-0896,Coho Systems 0896,Australia,BAS,Quarterly,21,accounts@cohosystems089.example.org,ops@cohosystems089.example.org;owner@cohosystems089.example.org,Yes,Ravi
+CL-0897,Proseware Traders 0897,United Arab Emirates,VAT,Monthly,28,accounts@prosewaretrade.example.net,owner@prosewaretrade.example.net;finance@prosewaretrade.example.net;director@prosewaretrade.example.net,Yes,Nisha
+CL-0898,Tailspin Textiles 0898,United Kingdom,PAYE,Monthly,7,accounts@tailspintextil.example.org,director@tailspintextil.example.org;owner@tailspintextil.example.org,No,Nisha
+CL-0899,Proseware Builders 0899,Australia,BAS,Quarterly,21,accounts@prosewarebuild.example.com,director@prosewarebuild.example.com;ops@prosewarebuild.example.com,Yes,Karan
+CL-0900,Tailspin Farms 0900,United Arab Emirates,VAT,Monthly,28,accounts@tailspinfarms0.example.net,,Yes,Nisha
+CL-0901,Margie Builders 0901,Singapore,GST,Monthly,30,accounts@margiebuilders.example.com,owner@margiebuilders.example.com,Yes,Meera
+CL-0902,Margie Farms 0902,United Kingdom,VAT,Monthly,7,accounts@margiefarms090.example.com,ops@margiefarms090.example.com,Yes,Meera
+CL-0903,Bellows Motors 0903,United Arab Emirates,VAT,Monthly,28,accounts@bellowsmotors0.example.org,director@bellowsmotors0.example.org,Yes,Karan
+CL-0904,Contoso Studio 0904,United Arab Emirates,VAT,Monthly,28,accounts@contosostudio0.example.com,,Yes,Asha
+CL-0905,Contoso Foods 0905,United Arab Emirates,VAT,Monthly,28,accounts@contosofoods09.example.net,ops@contosofoods09.example.net;finance@contosofoods09.example.net;director@contosofoods09.example.net,Yes,Asha
+CL-0906,Alpine Pharma 0906,United Kingdom,PAYE,Monthly,7,accounts@alpinepharma09.example.org,,Yes,Ravi
+CL-0907,Contoso Clinic 0907,Australia,BAS,Quarterly,21,accounts@contosoclinic0.example.com,director@contosoclinic0.example.com;ops@contosoclinic0.example.com;finance@contosoclinic0.example.com,Yes,Ravi
+CL-0908,Coho Farms 0908,United Kingdom,PAYE,Monthly,7,accounts@cohofarms0908.example.net,finance@cohofarms0908.example.net;ops@cohofarms0908.example.net;owner@cohofarms0908.example.net,Yes,Ravi
+CL-0909,Tailspin Builders 0909,United Kingdom,VAT,Monthly,7,accounts@tailspinbuilde.example.org,director@tailspinbuilde.example.org,Yes,Karan
+CL-0910,Fabrikam Clinic 0910,Singapore,GST,Monthly,30,accounts@fabrikamclinic.example.net,director@fabrikamclinic.example.net;owner@fabrikamclinic.example.net,Yes,Meera
+CL-0911,Alpine Traders 0911,United Kingdom,PAYE,Monthly,7,accounts@alpinetraders0.example.net,director@alpinetraders0.example.net;ops@alpinetraders0.example.net,Yes,Nisha
+CL-0912,Trey Studio 0912,Singapore,GST,Monthly,30,accounts@treystudio0912.example.net,ops@treystudio0912.example.net;finance@treystudio0912.example.net,Yes,Nisha
+CL-0913,Lamna Labs 0913,Australia,BAS,Quarterly,21,accounts@lamnalabs0913.example.net,director@lamnalabs0913.example.net,Yes,Ravi
+CL-0914,Proseware Exports 0914,United Kingdom,PAYE,Monthly,7,accounts@prosewareexpor.example.org,,Yes,Karan
+CL-0915,Lamna Traders 0915,India,TDS,Monthly,20,accounts@lamnatraders09.example.com,director@lamnatraders09.example.com;owner@lamnatraders09.example.com,Yes,Ravi
+CL-0916,Bellows Textiles 0916,United Kingdom,VAT,Monthly,7,accounts@bellowstextile.example.net,owner@bellowstextile.example.net,Yes,Meera
+CL-0917,Contoso Exports 0917,Singapore,GST,Monthly,30,accounts@contosoexports.example.com,,Yes,Meera
+CL-0918,Litware Builders 0918,India,TDS,Monthly,20,accounts@litwarebuilder.example.org,owner@litwarebuilder.example.org;finance@litwarebuilder.example.org;ops@litwarebuilder.example.org,Yes,Meera
+CL-0919,Lamna Labs 0919,Australia,BAS,Quarterly,21,accounts@lamnalabs0919.example.org,finance@lamnalabs0919.example.org;owner@lamnalabs0919.example.org;director@lamnalabs0919.example.org,Yes,Asha
+CL-0920,Litware Foods 0920,United Arab Emirates,VAT,Monthly,28,accounts@litwarefoods09.example.com,ops@litwarefoods09.example.com,Yes,Asha
+CL-0921,Litware Textiles 0921,Australia,BAS,Quarterly,21,accounts@litwaretextile.example.org,director@litwaretextile.example.org,Yes,Ravi
+CL-0922,Fabrikam Consulting 0922,Singapore,GST,Monthly,30,accounts@fabrikamconsul.example.net,director@fabrikamconsul.example.net;finance@fabrikamconsul.example.net,Yes,Nisha
+CL-0923,Lamna Studio 0923,Australia,BAS,Quarterly,21,accounts@lamnastudio092.example.org,,Yes,Meera
+CL-0924,Wingtip Builders 0924,Singapore,GST,Monthly,30,accounts@wingtipbuilder.example.org,owner@wingtipbuilder.example.org;finance@wingtipbuilder.example.org,Yes,Ravi
+CL-0925,Adventure Labs 0925,Singapore,GST,Monthly,30,accounts@adventurelabs0.example.com,finance@adventurelabs0.example.com,Yes,Nisha
+CL-0926,Trey Consulting 0926,United Arab Emirates,VAT,Monthly,28,accounts@treyconsulting.example.com,owner@treyconsulting.example.com,Yes,Karan
+CL-0927,Contoso Systems 0927,Singapore,GST,Monthly,30,accounts@contososystems.example.net,finance@contososystems.example.net;owner@contososystems.example.net,Yes,Meera
+CL-0928,Northwind Exports 0928,United Arab Emirates,VAT,Monthly,28,accounts@northwindexpor.example.net,director@northwindexpor.example.net;owner@northwindexpor.example.net;ops@northwindexpor.example.net,Yes,Asha
+CL-0929,Contoso Foods 0929,Australia,BAS,Quarterly,21,accounts@contosofoods09.example.net,,Yes,Ravi
+CL-0930,Adventure Systems 0930,India,TDS,Monthly,20,accounts@adventuresyste.example.net,ops@adventuresyste.example.net;owner@adventuresyste.example.net;director@adventuresyste.example.net,Yes,Meera
+CL-0931,Margie Retail 0931,Australia,BAS,Quarterly,21,accounts@margieretail09.example.org,,Yes,Ravi
+CL-0932,Wingtip Labs 0932,United Kingdom,VAT,Monthly,7,accounts@wingtiplabs093.example.net,director@wingtiplabs093.example.net;owner@wingtiplabs093.example.net,Yes,Meera
+CL-0933,Contoso Clinic 0933,Australia,BAS,Quarterly,21,accounts@contosoclinic0.example.com,ops@contosoclinic0.example.com,No,Meera
+CL-0934,Coho Labs 0934,United Arab Emirates,VAT,Monthly,28,accounts@coholabs0934.example.net,finance@coholabs0934.example.net;owner@coholabs0934.example.net;director@coholabs0934.example.net,Yes,Karan
+CL-0935,Woodgrove Labs 0935,United Kingdom,VAT,Monthly,7,accounts@woodgrovelabs0.example.org,owner@woodgrovelabs0.example.org;ops@woodgrovelabs0.example.org,Yes,Ravi
+CL-0936,Coho Studio 0936,India,TDS,Monthly,20,accounts@cohostudio0936.example.org,,Yes,Asha
+CL-0937,Contoso Textiles 0937,Australia,BAS,Quarterly,21,accounts@contosotextile.example.com,finance@contosotextile.example.com,Yes,Karan
+CL-0938,Adventure Consulting 0938,Australia,BAS,Quarterly,21,accounts@adventureconsu.example.net,finance@adventureconsu.example.net,Yes,Karan
+CL-0939,Trey Traders 0939,India,TDS,Monthly,20,accounts@treytraders093.example.org,director@treytraders093.example.org;ops@treytraders093.example.org;finance@treytraders093.example.org,Yes,Meera
+CL-0940,Bellows Labs 0940,Singapore,GST,Monthly,30,accounts@bellowslabs094.example.org,finance@bellowslabs094.example.org;director@bellowslabs094.example.org;owner@bellowslabs094.example.org,Yes,Nisha
+CL-0941,Litware Systems 0941,Singapore,GST,Monthly,30,accounts@litwaresystems.example.org,owner@litwaresystems.example.org,Yes,Nisha
+CL-0942,Trey Pharma 0942,United Arab Emirates,VAT,Monthly,28,accounts@treypharma0942.example.org,owner@treypharma0942.example.org;finance@treypharma0942.example.org;ops@treypharma0942.example.org,Yes,Ravi
+CL-0943,Proseware Retail 0943,India,TDS,Monthly,20,accounts@prosewareretai.example.org,finance@prosewareretai.example.org,Yes,Ravi
+CL-0944,Woodgrove Foods 0944,United Arab Emirates,VAT,Monthly,28,accounts@woodgrovefoods.example.com,finance@woodgrovefoods.example.com;ops@woodgrovefoods.example.com,Yes,Meera
+CL-0945,Fabrikam Traders 0945,Singapore,GST,Monthly,30,accounts@fabrikamtrader.example.com,,Yes,Meera
+CL-0946,Alpine Farms 0946,Singapore,GST,Monthly,30,accounts@alpinefarms094.example.org,,Yes,Meera
+CL-0947,Woodgrove Textiles 0947,United Kingdom,PAYE,Monthly,7,accounts@woodgrovetexti.example.org,director@woodgrovetexti.example.org,Yes,Ravi
+CL-0948,Lamna Logistics 0948,Singapore,GST,Monthly,30,accounts@lamnalogistics.example.com,owner@lamnalogistics.example.com,Yes,Karan
+CL-0949,Litware Traders 0949,Singapore,GST,Monthly,30,accounts@litwaretraders.example.org,finance@litwaretraders.example.org,Yes,Karan
+CL-0950,Margie Clinic 0950,India,GST,Monthly,20,accounts@margieclinic09.example.com,finance@margieclinic09.example.com;owner@margieclinic09.example.com;ops@margieclinic09.example.com,Yes,Asha
+CL-0951,Coho Clinic 0951,Singapore,GST,Monthly,30,accounts@cohoclinic0951.example.org,director@cohoclinic0951.example.org;finance@cohoclinic0951.example.org;owner@cohoclinic0951.example.org,Yes,Karan
+CL-0952,Northwind Clinic 0952,United Kingdom,PAYE,Monthly,7,accounts@northwindclini.example.com,owner@northwindclini.example.com,No,Meera
+CL-0953,Margie Exports 0953,India,GST,Monthly,20,accounts@margieexports0.example.net,director@margieexports0.example.net,Yes,Nisha
+CL-0954,Litware Retail 0954,Singapore,GST,Monthly,30,accounts@litwareretail0.example.com,director@litwareretail0.example.com;ops@litwareretail0.example.com,Yes,Karan
+CL-0955,Bellows Foods 0955,India,GST,Monthly,20,accounts@bellowsfoods09.example.org,ops@bellowsfoods09.example.org;owner@bellowsfoods09.example.org,Yes,Asha
+CL-0956,Margie Textiles 0956,Singapore,GST,Monthly,30,accounts@margietextiles.example.net,ops@margietextiles.example.net,Yes,Ravi
+CL-0957,Margie Retail 0957,Australia,BAS,Quarterly,21,accounts@margieretail09.example.net,finance@margieretail09.example.net,Yes,Meera
+CL-0958,Northwind Labs 0958,India,GST,Monthly,20,accounts@northwindlabs0.example.net,,Yes,Asha
+CL-0959,Northwind Motors 0959,India,TDS,Monthly,20,accounts@northwindmotor.example.com,director@northwindmotor.example.com,Yes,Nisha
+CL-0960,Contoso Builders 0960,United Arab Emirates,VAT,Monthly,28,accounts@contosobuilder.example.org,director@contosobuilder.example.org,Yes,Karan
+CL-0961,Tailspin Consulting 0961,India,GST,Monthly,20,accounts@tailspinconsul.example.net,director@tailspinconsul.example.net;ops@tailspinconsul.example.net;owner@tailspinconsul.example.net,Yes,Meera
+CL-0962,Alpine Consulting 0962,Australia,BAS,Quarterly,21,accounts@alpineconsulti.example.com,owner@alpineconsulti.example.com;director@alpineconsulti.example.com;ops@alpineconsulti.example.com,Yes,Ravi
+CL-0963,Coho Farms 0963,India,GST,Monthly,20,accounts@cohofarms0963.example.org,director@cohofarms0963.example.org;finance@cohofarms0963.example.org;ops@cohofarms0963.example.org,Yes,Nisha
+CL-0964,Lamna Systems 0964,India,GST,Monthly,20,accounts@lamnasystems09.example.net,ops@lamnasystems09.example.net;finance@lamnasystems09.example.net;owner@lamnasystems09.example.net,Yes,Karan
+CL-0965,Bellows Clinic 0965,India,GST,Monthly,20,accounts@bellowsclinic0.example.com,director@bellowsclinic0.example.com,Yes,Nisha
+CL-0966,Fabrikam Consulting 0966,United Kingdom,VAT,Monthly,7,accounts@fabrikamconsul.example.org,ops@fabrikamconsul.example.org,No,Karan
+CL-0967,Adventure Logistics 0967,United Kingdom,PAYE,Monthly,7,accounts@adventurelogis.example.org,director@adventurelogis.example.org,Yes,Ravi
+CL-0968,Fabrikam Motors 0968,United Arab Emirates,VAT,Monthly,28,accounts@fabrikammotors.example.net,finance@fabrikammotors.example.net;director@fabrikammotors.example.net;owner@fabrikammotors.example.net,Yes,Ravi
+CL-0969,Litware Motors 0969,United Arab Emirates,VAT,Monthly,28,accounts@litwaremotors0.example.org,director@litwaremotors0.example.org,Yes,Asha
+CL-0970,Proseware Consulting 0970,India,GST,Monthly,20,accounts@prosewareconsu.example.net,,Yes,Asha
+CL-0971,Proseware Textiles 0971,United Kingdom,PAYE,Monthly,7,accounts@prosewaretexti.example.com,,Yes,Ravi
+CL-0972,Alpine Farms 0972,United Arab Emirates,VAT,Monthly,28,accounts@alpinefarms097.example.net,finance@alpinefarms097.example.net;ops@alpinefarms097.example.net,Yes,Meera
+CL-0973,Litware Exports 0973,Australia,BAS,Quarterly,21,accounts@litwareexports.example.net,ops@litwareexports.example.net,Yes,Asha
+CL-0974,Proseware Pharma 0974,India,TDS,Monthly,20,accounts@prosewarepharm.example.org,finance@prosewarepharm.example.org,Yes,Karan
+CL-0975,Adventure Retail 0975,India,GST,Monthly,20,accounts@adventureretai.example.org,finance@adventureretai.example.org,Yes,Karan
+CL-0976,Proseware Pharma 0976,Singapore,GST,Monthly,30,accounts@prosewarepharm.example.net,ops@prosewarepharm.example.net,Yes,Karan
+CL-0977,Alpine Foods 0977,United Kingdom,PAYE,Monthly,7,accounts@alpinefoods097.example.com,finance@alpinefoods097.example.com;ops@alpinefoods097.example.com,Yes,Meera
+CL-0978,Contoso Clinic 0978,Singapore,GST,Monthly,30,accounts@contosoclinic0.example.com,director@contosoclinic0.example.com,Yes,Meera
+CL-0979,Contoso Textiles 0979,Singapore,GST,Monthly,30,accounts@contosotextile.example.org,ops@contosotextile.example.org;owner@contosotextile.example.org,Yes,Meera
+CL-0980,Tailspin Systems 0980,Singapore,GST,Monthly,30,accounts@tailspinsystem.example.org,director@tailspinsystem.example.org,Yes,Meera
+CL-0981,Tailspin Motors 0981,Singapore,GST,Monthly,30,accounts@tailspinmotors.example.net,finance@tailspinmotors.example.net;ops@tailspinmotors.example.net;owner@tailspinmotors.example.net,Yes,Meera
+CL-0982,Trey Pharma 0982,India,GST,Monthly,20,accounts@treypharma0982.example.com,finance@treypharma0982.example.com,Yes,Ravi
+CL-0983,Trey Textiles 0983,Singapore,GST,Monthly,30,accounts@treytextiles09.example.com,owner@treytextiles09.example.com,Yes,Karan
+CL-0984,Lamna Foods 0984,Australia,BAS,Quarterly,21,accounts@lamnafoods0984.example.com,owner@lamnafoods0984.example.com,Yes,Ravi
+CL-0985,Northwind Pharma 0985,Australia,BAS,Quarterly,21,accounts@northwindpharm.example.com,director@northwindpharm.example.com;ops@northwindpharm.example.com;owner@northwindpharm.example.com,Yes,Karan
+CL-0986,Coho Systems 0986,Australia,BAS,Quarterly,21,accounts@cohosystems098.example.com,director@cohosystems098.example.com;finance@cohosystems098.example.com,Yes,Nisha
+CL-0987,Bellows Farms 0987,Australia,BAS,Quarterly,21,accounts@bellowsfarms09.example.org,ops@bellowsfarms09.example.org,Yes,Karan
+CL-0988,Alpine Retail 0988,United Arab Emirates,VAT,Monthly,28,accounts@alpineretail09.example.net,finance@alpineretail09.example.net,Yes,Ravi
+CL-0989,Alpine Consulting 0989,India,GST,Monthly,20,accounts@alpineconsulti.example.com,finance@alpineconsulti.example.com;director@alpineconsulti.example.com,Yes,Ravi
+CL-0990,Bellows Logistics 0990,United Kingdom,PAYE,Monthly,7,accounts@bellowslogisti.example.net,ops@bellowslogisti.example.net,Yes,Ravi
+CL-0991,Woodgrove Labs 0991,India,GST,Monthly,20,accounts@woodgrovelabs0.example.org,director@woodgrovelabs0.example.org,Yes,Karan
+CL-0992,Margie Logistics 0992,India,GST,Monthly,20,accounts@margielogistic.example.org,,Yes,Meera
+CL-0993,Proseware Textiles 0993,Singapore,GST,Monthly,30,accounts@prosewaretexti.example.com,ops@prosewaretexti.example.com,Yes,Karan
+CL-0994,Trey Retail 0994,United Kingdom,VAT,Monthly,7,accounts@treyretail0994.example.net,director@treyretail0994.example.net;ops@treyretail0994.example.net;owner@treyretail0994.example.net,Yes,Meera
+CL-0995,Litware Exports 0995,United Arab Emirates,VAT,Monthly,28,accounts@litwareexports.example.com,director@litwareexports.example.com,Yes,Karan
+CL-0996,Woodgrove Traders 0996,Australia,BAS,Quarterly,21,accounts@woodgrovetrade.example.net,,Yes,Meera
+CL-0997,Tailspin Logistics 0997,Singapore,GST,Monthly,30,accounts@tailspinlogist.example.net,,Yes,Asha
+CL-0998,Adventure Consulting 0998,Australia,BAS,Quarterly,21,accounts@adventureconsu.example.net,ops@adventureconsu.example.net,Yes,Ravi
+CL-0999,Wingtip Builders 0999,Singapore,GST,Monthly,30,accounts@wingtipbuilder.example.com,finance@wingtipbuilder.example.com,Yes,Meera
+CL-1000,Tailspin Motors 1000,United Arab Emirates,VAT,Monthly,28,accounts@tailspinmotors.example.net,owner@tailspinmotors.example.net;finance@tailspinmotors.example.net,Yes,Ravi
+CL-0401,Wingtip Studio 0401,Australia,BAS,Quarterly,21,accounts@wingtipstudio0.example.com,finance@wingtipstudio0.example.com;director@wingtipstudio0.example.com;ops@wingtipstudio0.example.com,Yes,Meera
