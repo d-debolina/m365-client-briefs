@@ -1,0 +1,28 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 50 · SETTLE — Switch, Email auth, Tighten sign-in, Take in laptops, Library, Extension</b><br/><font point-size="13" color="#6B7280">A 3-person firm's Microsoft 365 done properly: new domain, secure sign-in, managed laptops, one site, one phone line<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  staff [label=<<b>3 staff</b><br/><font point-size="10">partner · accountant · office manager</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  caller [label=<<b>Clients calling</b><br/><font point-size="10">office number</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  dns [label=<<b>DNS host</b><br/><font point-size="10">MX · SPF · DKIM · DMARC</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  carrier [label=<<b>Current carrier</b><br/><font point-size="10">number port</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 tenant (Business Premium)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  exo [label=<<b>Exchange Online</b><br/><font point-size="10">new primary domain · old aliases</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  entra [label=<<b>Entra ID</b><br/><font point-size="10">MFA · Conditional Access · 2 emergency accounts</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  intune [label=<<b>Intune</b><br/><font point-size="10">auto-enrollment · compliance · BitLocker</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  spo [label=<<b>SharePoint site 'Clients'</b><br/><font point-size="10">folders · sharing: existing guests</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  tp [label=<<b>Teams Phone</b><br/><font point-size="10">Calling Plan · auto attendant · shared voicemail</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  lap [label=<<b>3 Windows laptops</b><br/><font point-size="10">Entra join from Settings, no reset</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_kit { label=<<b>SETTLE kit (repo)</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  py [label=<<b>settle.py</b><br/><font point-size="10">preflight · dns · checklist · handover</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  ps [label=<<b>check-mail.ps1</b><br/><font point-size="10">aliases · DKIM</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  staff -> entra [label="sign in + MFA"]; staff -> exo; staff -> spo;
+  lap -> entra [label="join"]; entra -> intune [label="enroll"];
+  dns -> exo [label="mail flow + auth", style=dashed];
+  carrier -> tp [label="port", style=dashed]; caller -> tp; tp -> exo [label="voicemail", style=dotted];
+  py -> dns [label="records", style=dotted]; ps -> exo [label="verify", style=dotted];
+  py -> staff [label="handover", style=dotted];
+}

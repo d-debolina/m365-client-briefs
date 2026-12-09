@@ -1,0 +1,23 @@
+{
+  "firm": "Fabrikam Tax & Advisory (fictional)",
+  "tenant_initial_domain": "fabrikamtax.onmicrosoft.com",
+  "old_domain": "fabrikamtax.example",
+  "new_domain": "fabrikam-cpa.example",
+  "licence": "Microsoft 365 Business Standard",
+  "planned_licence": "Microsoft 365 Business Premium",
+  "users": [
+    {"name": "Alex Rivera", "alias": "alex", "role": "Partner", "admin_roles": ["Global Administrator"], "laptop": "FT-LT-01"},
+    {"name": "Sam Okafor", "alias": "sam", "role": "Accountant", "admin_roles": [], "laptop": "FT-LT-02"},
+    {"name": "Jordan Lee", "alias": "jordan", "role": "Office manager", "admin_roles": ["Global Administrator"], "laptop": "FT-LT-03"}
+  ],
+  "emergency_accounts": [],
+  "laptops": [
+    {"id": "FT-LT-01", "os": "Windows 11 Pro 24H2", "joined": "local account", "local_admin_known": true},
+    {"id": "FT-LT-02", "os": "Windows 11 Pro 24H2", "joined": "local account", "local_admin_known": true},
+    {"id": "FT-LT-03", "os": "Windows 10 Pro 22H2", "joined": "local account", "local_admin_known": false}
+  ],
+  "dns": {"host": "Example DNS host", "access": true, "existing_spf": "v=spf1 include:spf.protection.outlook.com include:mail.example-crm.example -all"},
+  "sharepoint": {"site": "Clients", "folders": ["Clients A-M", "Clients N-Z", "Tax returns", "Admin (partners only)"], "external_sharing": "Existing guests"},
+  "phone": {"office_number": "+1 555 010 0199", "mode": "port", "carrier_account_docs": false, "calling_plan_users": ["jordan"], "auto_attendant": true, "shared_voicemail_group": "Front desk"},
+  "send_as_others": ["mail.example-crm.example"]
+}

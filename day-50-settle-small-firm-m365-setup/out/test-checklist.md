@@ -1,0 +1,22 @@
+# SETTLE test checklist – Fabrikam Tax & Advisory (fictional)
+
+- [ ] Alex Rivera: signs in as alex@fabrikam-cpa.example with MFA
+- [ ] Alex Rivera: mail to alex@fabrikamtax.example still arrives (alias)
+- [ ] Alex Rivera: new mail goes out from alex@fabrikam-cpa.example; old mail history visible
+- [ ] Sam Okafor: signs in as sam@fabrikam-cpa.example with MFA
+- [ ] Sam Okafor: mail to sam@fabrikamtax.example still arrives (alias)
+- [ ] Sam Okafor: new mail goes out from sam@fabrikam-cpa.example; old mail history visible
+- [ ] Jordan Lee: signs in as jordan@fabrikam-cpa.example with MFA
+- [ ] Jordan Lee: mail to jordan@fabrikamtax.example still arrives (alias)
+- [ ] Jordan Lee: new mail goes out from jordan@fabrikam-cpa.example; old mail history visible
+- [ ] Message header from an external mailbox shows spf=pass, dkim=pass, dmarc=pass
+- [ ] Legacy authentication sign-in is blocked (CA report-only results reviewed, then On)
+- [ ] Emergency access accounts sign in and trigger an alert
+- [ ] FT-LT-01 shows in Intune as compliant, BitLocker on
+- [ ] FT-LT-02 shows in Intune as compliant, BitLocker on
+- [ ] FT-LT-03 shows in Intune as compliant, BitLocker on
+- [ ] SharePoint site 'Clients': each folder opens for the right people only
+- [ ] External sharing is 'Existing guests'; an 'Anyone' link cannot be created
+- [ ] Call +1 555 010 0199: auto attendant answers, options route correctly
+- [ ] After hours: caller reaches shared voicemail; message arrives in the group mailbox
+- [ ] OneDrive links shared before the UPN change re-shared (they break when the UPN changes)
