@@ -1,0 +1,14 @@
+alfresco_authority,sharepoint_principal,kind
+GROUP_site_finance_SiteManager,Finance Owners,Full Control
+GROUP_site_finance_SiteCollaborator,Finance Members,Edit
+GROUP_site_finance_SiteConsumer,Finance Visitors,Read
+GROUP_site_hr_SiteManager,HR Owners,Full Control
+GROUP_site_hr_SiteCollaborator,HR Members,Edit
+GROUP_site_projects_SiteCollaborator,Projects Members,Edit
+GROUP_site_quality_SiteCollaborator,Quality Members,Edit
+avery.fabrikam,avery@contoso.example,user
+blake.contoso,blake@contoso.example,user
+casey.northwind,casey@contoso.example,user
+devon.tailspin,devon@contoso.example,user
+emery.litware,emery@contoso.example,user
+frankie.adatum,frankie@contoso.example,user

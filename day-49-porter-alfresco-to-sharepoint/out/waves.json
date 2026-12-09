@@ -1,0 +1,42 @@
+[
+  {
+    "wave": 1,
+    "site": "quality",
+    "items": 270,
+    "ready": 270,
+    "held_back": 0,
+    "gb": 1.02,
+    "versions": 894,
+    "unique_permission_items": 0
+  },
+  {
+    "wave": 2,
+    "site": "projects",
+    "items": 240,
+    "ready": 239,
+    "held_back": 1,
+    "gb": 0.85,
+    "versions": 838,
+    "unique_permission_items": 0
+  },
+  {
+    "wave": 3,
+    "site": "finance",
+    "items": 270,
+    "ready": 267,
+    "held_back": 3,
+    "gb": 1.01,
+    "versions": 923,
+    "unique_permission_items": 0
+  },
+  {
+    "wave": 4,
+    "site": "hr",
+    "items": 270,
+    "ready": 269,
+    "held_back": 1,
+    "gb": 1.08,
+    "versions": 2231,
+    "unique_permission_items": 31
+  }
+]

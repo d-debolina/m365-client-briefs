@@ -1,0 +1,42 @@
+node_id,site,name,level,code,hint
+wks-1006,finance,"Q3 ""final"" forecast?.xlsx",BLOCK,invalid-characters,rename before transfer
+wks-1041,finance,Invoices-041.pdf,BLOCK,path-too-long,452 chars > 400; flatten folders
+wks-1121,finance,Audit-video-2019.mp4,BLOCK,file-too-large,> 250 GB; archive elsewhere or split
+wks-1301,hr,Policies-031.pptx,WARN,deep-versions,740 versions > 500 library limit; decide: raise limit or keep last 500
+wks-1302,hr,Policies-032.pdf,WARN,deep-versions,620 versions > 500 library limit; decide: raise limit or keep last 500
+wks-1401,hr,Contracts-041.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1402,hr,Contracts-042.pptx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1403,hr,Contracts-043.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1404,hr,Contracts-044.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1405,hr,Contracts-045.xlsx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1406,hr,Contracts-046.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1407,hr,Contracts-047.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1408,hr,Contracts-048.xlsx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1409,hr,Contracts-049.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1410,hr,Contracts-050.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1411,hr,Contracts-051.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1412,hr,Contracts-052.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1413,hr,Contracts-053.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1414,hr,Contracts-054.pptx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1415,hr,Contracts-055.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1416,hr,Contracts-056.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1417,hr,Contracts-057.pptx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1418,hr,Contracts-058.xlsx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1419,hr,Contracts-059.xlsx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1420,hr,Contracts-060.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1421,hr,Contracts-061.xlsx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1422,hr,Contracts-062.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1423,hr,Contracts-063.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1424,hr,Contracts-064.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1425,hr,Contracts-065.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1426,hr,Contracts-066.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1427,hr,Contracts-067.pptx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1428,hr,Contracts-068.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1429,hr,Contracts-069.docx,WARN,unique-permissions,broken inheritance; map ACL
+wks-1430,hr,Contracts-070.pdf,WARN,unique-permissions,broken inheritance; map ACL
+wks-1432,hr,Contracts-072.msg,WARN,unique-permissions,broken inheritance; map ACL
+wks-1432,hr,Contracts-072.msg,BLOCK,unmapped-authority,gale.retired has no SharePoint principal
+wks-1501,hr,Training-051.xlsx,WARN,leaver-author,gale.retired -> map to a 'former employee' account or System Account
+wks-1701,projects,~$lock-file.docx,SKIP,lock-file,"Office lock file, do not migrate"
+wks-1706,projects,Charlie-046.pdf,WARN,missing-required-value,ctso:projectCode empty; default or ask owner
+wks-1811,quality,Deviation 12 .pdf,WARN,trailing-space,trim the name

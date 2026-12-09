@@ -1,0 +1,11 @@
+alfresco_type_or_aspect,alfresco_property,sp_content_type,sp_column,sp_type,required
+ctso:financeDoc,,Finance Document,,,
+ctso:hrDoc,,HR Document,,,
+ctso:projectDoc,,Project Document,,,
+ctso:qualityDoc,,Quality Document,,,
+cm:titled,cm:title,*,Title,Text,no
+ctso:costCentre,ctso:costCentre,Finance Document,CostCentre,Managed metadata (Cost centres),yes
+ctso:reviewable,ctso:reviewDate,Quality Document,ReviewDate,Date,yes
+ctso:hrDoc,ctso:confidentiality,HR Document,Confidentiality,"Choice (Internal, Confidential)",yes
+ctso:projectDoc,ctso:projectCode,Project Document,ProjectCode,"Choice (ALPHA, BRAVO, CHARLIE, DELTA)",yes
+cm:versionable,,*,(version history),Library versioning,
