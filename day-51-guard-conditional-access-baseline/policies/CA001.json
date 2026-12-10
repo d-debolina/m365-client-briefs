@@ -1,0 +1,29 @@
+{
+  "displayName": "CA001-Global-BaseProtection-AllApps-AnyPlatform-RequireMFA",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "group:GRP-CA-Exclude-BreakGlass",
+        "group:GRP-CA-Exclude-ServiceAccounts"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "authenticationStrength": {
+      "id": "00000000-0000-0000-0000-000000000002"
+    }
+  }
+}

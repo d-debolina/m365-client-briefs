@@ -1,0 +1,31 @@
+{
+  "displayName": "CA005-Guests-BaseProtection-AllApps-AnyPlatform-RequireMFA",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGuestsOrExternalUsers": {
+        "guestOrExternalUserTypes": "b2bCollaborationGuest,b2bCollaborationMember,otherExternalUser",
+        "externalTenants": {
+          "membershipKind": "all"
+        }
+      },
+      "excludeGroups": [
+        "group:GRP-CA-Exclude-BreakGlass"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "authenticationStrength": {
+      "id": "00000000-0000-0000-0000-000000000002"
+    }
+  }
+}

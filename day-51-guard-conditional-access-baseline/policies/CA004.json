@@ -1,0 +1,29 @@
+{
+  "displayName": "CA004-Global-IdentityProtection-RegisterSecurityInfo-RequireMFA",
+  "state": "disabled",
+  "conditions": {
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "group:GRP-CA-Exclude-BreakGlass"
+      ]
+    },
+    "applications": {
+      "includeUserActions": [
+        "urn:user:registersecurityinfo"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "authenticationStrength": {
+      "id": "00000000-0000-0000-0000-000000000002"
+    }
+  },
+  "_guardNote": "User actions can't be tested in report-only mode: pilot with GRP-CA-Pilot, then switch on."
+}

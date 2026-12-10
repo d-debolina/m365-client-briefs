@@ -1,0 +1,32 @@
+{
+  "displayName": "CA006-Global-IdentityProtection-AllApps-AnyPlatform-HighRiskSignInRequireMFA",
+  "state": "disabled",
+  "conditions": {
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "group:GRP-CA-Exclude-BreakGlass"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ],
+    "signInRiskLevels": [
+      "high"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "authenticationStrength": {
+      "id": "00000000-0000-0000-0000-000000000002"
+    }
+  },
+  "_guardNote": "Needs Microsoft Entra ID P2. Leave disabled on Business Premium."
+}

@@ -1,0 +1,17 @@
+id,upn,app,client_app,auth_flow,action,signin_risk,country
+S01,it.lead@contoso-guard.example,Azure portal,browser,none,signin,none,DE
+S02,it.lead@contoso-guard.example,Office 365,mobileAppsAndDesktopClients,none,signin,none,DE
+S03,helpdesk@contoso-guard.example,Microsoft 365 admin center,browser,none,signin,none,DE
+S04,finance.mgr@contoso-guard.example,Office 365,browser,none,signin,none,DE
+S05,finance.mgr@contoso-guard.example,Office 365,mobileAppsAndDesktopClients,none,signin,high,BR
+S06,sales.rep@contoso-guard.example,Office 365,mobileAppsAndDesktopClients,none,signin,none,FR
+S07,sales.rep@contoso-guard.example,Exchange Online,exchangeActiveSync,none,signin,none,FR
+S08,new.starter@contoso-guard.example,Office 365,browser,none,signin,none,DE
+S09,new.starter@contoso-guard.example,My Security Info,browser,none,registersecurityinfo,none,DE
+S10,scanner@contoso-guard.example,Exchange Online,other,none,signin,none,DE
+S11,sync.svc@contoso-guard.example,Microsoft Entra Connect,mobileAppsAndDesktopClients,none,signin,none,DE
+S12,room.boardroom@contoso-guard.example,Microsoft Teams,mobileAppsAndDesktopClients,deviceCodeFlow,signin,none,DE
+S13,finance.mgr@contoso-guard.example,Microsoft Azure CLI,mobileAppsAndDesktopClients,deviceCodeFlow,signin,none,DE
+S14,partner@fabrikam.example,SharePoint Online,browser,none,signin,none,NL
+S15,auditor@northwind.example,SharePoint Online,browser,none,signin,none,US
+S16,bg-01@contoso-guard.example,Azure portal,browser,none,signin,none,DE

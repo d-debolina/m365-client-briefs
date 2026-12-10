@@ -1,0 +1,30 @@
+{
+  "displayName": "CA000-Global-BaseProtection-AllApps-AnyPlatform-BlockLegacyAuth",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "group:GRP-CA-Exclude-BreakGlass",
+        "group:GRP-CA-Exclude-LegacyAuth-Temp"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "exchangeActiveSync",
+      "other"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "block"
+    ]
+  }
+}

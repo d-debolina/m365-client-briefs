@@ -1,0 +1,13 @@
+upn,display_name,groups,roles,user_type,strongest_method,notes
+bg-01@contoso-guard.example,Break-glass 01,GRP-CA-Exclude-BreakGlass,Global Administrator,member,fido2,"Emergency access, cloud-only"
+bg-02@contoso-guard.example,Break-glass 02,GRP-CA-Exclude-BreakGlass,Global Administrator,member,fido2,"Emergency access, cloud-only"
+it.lead@contoso-guard.example,Megan Bowen (IT lead),GRP-CA-Pilot,Global Administrator,member,authenticator,Daily account is Global Admin
+helpdesk@contoso-guard.example,Alex Wilber (helpdesk),GRP-CA-Pilot,Helpdesk Administrator,member,fido2,
+finance.mgr@contoso-guard.example,Diego Siciliani,,,member,authenticator,
+sales.rep@contoso-guard.example,Lidia Holloway,,,member,sms,
+new.starter@contoso-guard.example,Isaiah Langer,,,member,none,"Joined last week, no MFA method yet"
+scanner@contoso-guard.example,Copier scan-to-email,,,member,none,SMTP AUTH from the office copier
+sync.svc@contoso-guard.example,Directory sync account,GRP-CA-Exclude-ServiceAccounts,,member,none,Entra Connect Sync
+room.boardroom@contoso-guard.example,Boardroom Teams Room,GRP-CA-Exclude-TeamsRooms,,member,none,Signs in with device code
+partner@fabrikam.example,Fabrikam partner (guest),,,guest,authenticator,B2B guest
+auditor@northwind.example,Northwind auditor (guest),,,guest,none,"B2B guest, never registered MFA"
