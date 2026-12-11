@@ -1,0 +1,176 @@
+{
+  "commitments": [
+    {
+      "type": "commitment",
+      "owner_id": "P03",
+      "owner": "Mateo Ruiz",
+      "owner_email": "mateo.ruiz@contoso-group.example",
+      "summary": "Send the revised Q1 forecast",
+      "due": "2027-02-05",
+      "source": "M01",
+      "needs_date": false,
+      "id": "C-0104"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P04",
+      "owner": "Lena Okafor",
+      "owner_email": "lena.okafor@contoso-group.example",
+      "summary": "Review the Fabrikam supplier contract and send comments",
+      "due": "2027-02-04",
+      "source": "M02",
+      "needs_date": false,
+      "id": "C-0105"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P07",
+      "owner": "Omar Farouk",
+      "owner_email": "omar.farouk@contoso-group.example",
+      "summary": "Draft the annual day speech and share it with Noor first",
+      "due": "2027-02-08",
+      "source": "M03",
+      "needs_date": false,
+      "id": "C-0106"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P05",
+      "owner": "Kenji Watanabe",
+      "owner_email": "kenji.watanabe@contoso-group.example",
+      "summary": "Get three quotes for the warehouse racking",
+      "due": "2027-02-12",
+      "source": "M05",
+      "needs_date": false,
+      "id": "C-0107"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P02",
+      "owner": "Noor Haddad",
+      "owner_email": "noor.haddad@contoso-group.example",
+      "summary": "Circulate the board agenda",
+      "due": "2027-02-03",
+      "source": "M07",
+      "needs_date": false,
+      "id": "C-0108"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P08",
+      "owner": "Priya Nair",
+      "owner_email": "priya.nair@contoso-group.example",
+      "summary": "Start the Copilot pilot for the Chairman's Office once the security review is signed off",
+      "due": null,
+      "source": "M08",
+      "needs_date": true,
+      "id": "C-0109"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P06",
+      "owner": "Sara Bianchi",
+      "owner_email": "sara.bianchi@contoso-group.example",
+      "summary": "Share the shortlist for the operations manager role",
+      "due": "2027-02-09",
+      "source": "meeting:2027-02-02-weekly-leadership",
+      "needs_date": false,
+      "id": "C-0110"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P08",
+      "owner": "Priya Nair",
+      "owner_email": "priya.nair@contoso-group.example",
+      "summary": "Complete the security review for the Copilot pilot",
+      "due": "2027-02-10",
+      "source": "meeting:2027-02-02-weekly-leadership",
+      "needs_date": false,
+      "id": "C-0111"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P02",
+      "owner": "Noor Haddad",
+      "owner_email": "noor.haddad@contoso-group.example",
+      "summary": "Confirm the tracker is complete",
+      "due": "2027-02-02",
+      "source": "meeting:2027-02-02-weekly-leadership",
+      "needs_date": false,
+      "id": "C-0112"
+    }
+  ],
+  "decisions": [
+    {
+      "type": "decision",
+      "owner_id": null,
+      "owner": null,
+      "owner_email": null,
+      "summary": "We will not sign before the review is complete",
+      "due": null,
+      "source": "M02",
+      "needs_date": false
+    },
+    {
+      "type": "decision",
+      "owner_id": null,
+      "owner": null,
+      "owner_email": null,
+      "summary": "The expansion stays within the approved budget",
+      "due": null,
+      "source": "M05",
+      "needs_date": false
+    },
+    {
+      "type": "decision",
+      "owner_id": null,
+      "owner": null,
+      "owner_email": null,
+      "summary": "We freeze new external hiring in support functions until the forecast is approved",
+      "due": null,
+      "source": "meeting:2027-02-02-weekly-leadership",
+      "needs_date": false
+    }
+  ],
+  "duplicates": [
+    {
+      "type": "commitment",
+      "owner_id": "P03",
+      "owner": "Mateo Ruiz",
+      "owner_email": "mateo.ruiz@contoso-group.example",
+      "summary": "Prepare the cash position summary for the board pack",
+      "due": null,
+      "source": "M01",
+      "needs_date": true,
+      "duplicate_of": "C-0101"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P03",
+      "owner": "Mateo Ruiz",
+      "owner_email": "mateo.ruiz@contoso-group.example",
+      "summary": "Send the revised Q1 forecast",
+      "due": "2027-02-05",
+      "source": "M06",
+      "needs_date": false,
+      "duplicate_of": "C-0104"
+    },
+    {
+      "type": "commitment",
+      "owner_id": "P05",
+      "owner": "Kenji Watanabe",
+      "owner_email": "kenji.watanabe@contoso-group.example",
+      "summary": "Get three quotes for the warehouse racking",
+      "due": "2027-02-12",
+      "source": "meeting:2027-02-02-weekly-leadership",
+      "needs_date": false,
+      "duplicate_of": "C-0107"
+    }
+  ],
+  "ignored": [
+    {
+      "source": "M04",
+      "reason": "sender not in the responsibility map"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+person_id,name,role,department,email,topics,escalate_to
+P01,Avery Lindqvist,Chairman,Chairman's Office,avery.lindqvist@contoso-group.example,,
+P02,Noor Haddad,Chief of Staff,Chairman's Office,noor.haddad@contoso-group.example,agenda;board;briefing,P01
+P03,Mateo Ruiz,Chief Financial Officer,Finance,mateo.ruiz@contoso-group.example,budget;forecast;audit;cash;invoice,P02
+P04,Lena Okafor,Head of Legal,Legal,lena.okafor@contoso-group.example,contract;legal;compliance;nda;regulator,P02
+P05,Kenji Watanabe,Head of Operations,Operations,kenji.watanabe@contoso-group.example,site;operations;logistics;supplier;warehouse,P02
+P06,Sara Bianchi,Head of People,People,sara.bianchi@contoso-group.example,hiring;people;onboarding;policy;training,P02
+P07,Omar Farouk,Head of Communications,Communications,omar.farouk@contoso-group.example,press;announcement;media;speech;website,P02
+P08,Priya Nair,Head of Technology,Technology,priya.nair@contoso-group.example,it;security;system;copilot;data,P02

@@ -1,0 +1,57 @@
+# Minimal custom connector for the monday.com GraphQL API (one operation).
+# Import in Power Automate / Copilot Studio: Custom connectors > Import an OpenAPI file.
+# Auth: API key in the "Authorization" header (store the token in the connection, never in the flow).
+# Sample only – check monday.com's API docs and rate limits before you use it.
+swagger: "2.0"
+info:
+  title: BRIEF monday.com (sample)
+  version: "1.0"
+host: api.monday.com
+basePath: /v2
+schemes: [https]
+consumes: [application/json]
+produces: [application/json]
+securityDefinitions:
+  apiKey:
+    type: apiKey
+    in: header
+    name: Authorization
+security:
+  - apiKey: []
+paths:
+  /:
+    post:
+      operationId: CreateItem
+      summary: Create monday item
+      description: Creates an item on a board from a BRIEF commitment.
+      parameters:
+        - in: body
+          name: body
+          required: true
+          schema:
+            type: object
+            required: [query, variables]
+            properties:
+              query:
+                type: string
+                x-ms-visibility: internal
+                default: "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }"
+              variables:
+                type: object
+                properties:
+                  board: {type: string, description: Board ID}
+                  name: {type: string, description: Item name (commitment summary)}
+                  cols: {type: string, description: Column values as a JSON string}
+      responses:
+        "200":
+          description: OK
+          schema:
+            type: object
+            properties:
+              data:
+                type: object
+                properties:
+                  create_item:
+                    type: object
+                    properties:
+                      id: {type: string}

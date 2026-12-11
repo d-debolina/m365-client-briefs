@@ -1,0 +1,36 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 52 · BRIEF — Briefings, Responsibilities, Intake, Escalations, Follow-ups</b><br/><font point-size="13" color="#6B7280">Emails and meeting transcripts in, approved commitments out: Dataverse tracker, monday.com tasks, daily briefing<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  chair [label=<<b>Chairman</b><br/><font point-size="10">Teams · Copilot app (voice input)</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  cos [label=<<b>Chief of Staff</b><br/><font point-size="10">approves new commitments</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  owners [label=<<b>Department heads</b><br/><font point-size="10">own the tasks</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mail [label=<<b>Office shared mailbox</b><br/><font point-size="10">new email</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  meet [label=<<b>Teams meetings</b><br/><font point-size="10">transcript (.vtt)</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams</b><br/><font point-size="10">approval card · daily briefing</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_az { label=<<b>Azure</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  gnotify [label=<<b>Graph change notification</b><br/><font point-size="10">onlineMeetings/getAllTranscripts</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  fn [label=<<b>Azure Function</b><br/><font point-size="10">download transcript</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_cs { label=<<b>Copilot Studio</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  agent [label=<<b>BRIEF agent</b><br/><font point-size="10">event trigger · generative orchestration</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  prompt [label=<<b>Prompt tool</b><br/><font point-size="10">extract commitments → JSON</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  phone [label=<<b>BRIEF by phone (optional)</b><br/><font point-size="10">basic voice · Teams Phone Agent</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flows [label=<<b>Agent flows</b><br/><font point-size="10">map owner · dedupe · approval · escalate</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  dv [label=<<b>Dataverse</b><br/><font point-size="10">commitments · decisions · sources<br/>auditing on</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  brief [label=<<b>Daily briefing flow</b><br/><font point-size="10">recurrence 07:30</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  monday [label=<<b>monday.com board</b><br/><font point-size="10">custom connector</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  mail -> agent [label="trigger"]; meet -> gnotify -> fn -> agent [label="text"];
+  agent -> prompt; agent -> flows [label="tools"];
+  flows -> teams [label="approve?"]; teams -> cos [style=dashed]; cos -> flows [label="approved", style=dashed];
+  flows -> dv; flows -> monday [label="create item"]; monday -> owners [style=dashed];
+  brief -> dv [dir=back, label="read"]; brief -> teams [label="briefing"];
+  chair -> agent [label="what's overdue?"]; agent -> dv [label="answers from tables", style=dotted];
+  phone -> dv [style=dotted];
+}

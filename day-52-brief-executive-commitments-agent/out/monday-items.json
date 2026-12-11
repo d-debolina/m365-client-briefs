@@ -1,0 +1,74 @@
+[
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Send the revised Q1 forecast",
+      "cols": "{\"person_email\": \"mateo.ruiz@contoso-group.example\", \"date4\": {\"date\": \"2027-02-05\"}, \"text_source\": \"M01\", \"text_brief_id\": \"C-0104\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Review the Fabrikam supplier contract and send comments",
+      "cols": "{\"person_email\": \"lena.okafor@contoso-group.example\", \"date4\": {\"date\": \"2027-02-04\"}, \"text_source\": \"M02\", \"text_brief_id\": \"C-0105\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Draft the annual day speech and share it with Noor first",
+      "cols": "{\"person_email\": \"omar.farouk@contoso-group.example\", \"date4\": {\"date\": \"2027-02-08\"}, \"text_source\": \"M03\", \"text_brief_id\": \"C-0106\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Get three quotes for the warehouse racking",
+      "cols": "{\"person_email\": \"kenji.watanabe@contoso-group.example\", \"date4\": {\"date\": \"2027-02-12\"}, \"text_source\": \"M05\", \"text_brief_id\": \"C-0107\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Circulate the board agenda",
+      "cols": "{\"person_email\": \"noor.haddad@contoso-group.example\", \"date4\": {\"date\": \"2027-02-03\"}, \"text_source\": \"M07\", \"text_brief_id\": \"C-0108\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Start the Copilot pilot for the Chairman's Office once the security review is signed off",
+      "cols": "{\"person_email\": \"priya.nair@contoso-group.example\", \"date4\": null, \"text_source\": \"M08\", \"text_brief_id\": \"C-0109\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Share the shortlist for the operations manager role",
+      "cols": "{\"person_email\": \"sara.bianchi@contoso-group.example\", \"date4\": {\"date\": \"2027-02-09\"}, \"text_source\": \"meeting:2027-02-02-weekly-leadership\", \"text_brief_id\": \"C-0110\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Complete the security review for the Copilot pilot",
+      "cols": "{\"person_email\": \"priya.nair@contoso-group.example\", \"date4\": {\"date\": \"2027-02-10\"}, \"text_source\": \"meeting:2027-02-02-weekly-leadership\", \"text_brief_id\": \"C-0111\"}"
+    }
+  },
+  {
+    "query": "mutation ($board: ID!, $name: String!, $cols: JSON!) { create_item (board_id: $board, item_name: $name, column_values: $cols) { id } }",
+    "variables": {
+      "board": "1234567890",
+      "name": "Confirm the tracker is complete",
+      "cols": "{\"person_email\": \"noor.haddad@contoso-group.example\", \"date4\": {\"date\": \"2027-02-02\"}, \"text_source\": \"meeting:2027-02-02-weekly-leadership\", \"text_brief_id\": \"C-0112\"}"
+    }
+  }
+]
