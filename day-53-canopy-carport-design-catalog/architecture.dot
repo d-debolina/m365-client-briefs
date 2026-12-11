@@ -1,0 +1,32 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 53 · CANOPY — Catalogue, Approvals, Notifications, Originals internal, Previews, Your requests</b><br/><font point-size="13" color="#6B7280">A searchable SharePoint catalog customers can browse safely: previews outside, originals and sealed drawings inside<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  eng [label=<<b>Engineering team</b><br/><font point-size="10">collects and tags drawings</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  cust [label=<<b>Customer (guest)</b><br/><font point-size="10">browses, filters, requests</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_kit { label=<<b>CANOPY kit (repo)</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  csv [label=<<b>designs.csv</b><br/><font point-size="10">metadata per drawing</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  py [label=<<b>canopy.py</b><br/><font point-size="10">check · watermark · flatten</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  ps [label=<<b>provision.ps1</b><br/><font point-size="10">PnP: libraries · columns · views</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  subgraph cluster_int { label=<<b>Internal site (sharing off)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  orig [label=<<b>Carport Designs library</b><br/><font point-size="10">originals · sealed · client · job no.</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  req [label=<<b>Design Requests list</b><br/><font point-size="10">status: New → Sealed</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_ext { label=<<b>Customer catalog site (guests, Read)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  cat [label=<<b>Design Catalog library</b><br/><font point-size="10">watermarked previews only</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  views [label=<<b>Filtered views</b><br/><font point-size="10">type · size · wind · snow · region</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Microsoft Forms + Power Automate (standard)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  form [label=<<b>Request form</b><br/><font point-size="10">Anyone can respond · no file upload</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  flow [label=<<b>Request flow</b><br/><font point-size="10">find original · log · notify</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  teams [label=<<b>Teams channel</b><br/><font point-size="10">new request card</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  af [label=<<b>Autofill columns (optional)</b><br/><font point-size="10">AI tags the back catalogue</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  eng -> orig [label="upload"]; eng -> csv; csv -> py; orig -> py [label="originals", style=dashed];
+  py -> cat [label="previews + safe columns"]; ps -> orig [style=dotted]; ps -> cat [style=dotted];
+  cust -> views -> cat; cat -> form [label="Request this design"]; cust -> form [style=dashed];
+  form -> flow; flow -> orig [label="look up"]; flow -> req; flow -> teams; teams -> eng [style=dashed];
+  af -> orig [style=dotted, label="pay-as-you-go"];
+}
