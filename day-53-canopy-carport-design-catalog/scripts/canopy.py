@@ -12,7 +12,7 @@ import argparse, csv, io, pathlib, random, re, shutil, subprocess, tempfile
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data", ROOT / "out"
 TYPES = ["Single post", "Double post", "Four post", "Cantilever"]
-REGIONS = ["Texas", "Oklahoma", "Louisiana", "New Mexico", "Arkansas", "Tennessee"]
+REGIONS = ["Coastal", "Inland", "Plains", "Highlands", "Valley", "Northern"]
 FIELDS = ["design_id", "file_name", "type", "width_ft", "length_ft", "wind_mph", "ground_snow_psf",
           "region", "client", "job_number", "sealed"]
 PUBLIC = ["design_id", "preview_file", "type", "size", "wind_mph", "ground_snow_psf", "region"]
@@ -38,7 +38,7 @@ def samples(n=30, pdfs=6, seed=52):
     rows[3]["type"] = "Cantilevered"
     rows[7]["wind_mph"] = ""
     rows[11]["job_number"] = "2027/115"
-    rows[15]["region"] = "TX"
+    rows[15]["region"] = "coast"
     rows[19]["file_name"] = rows[18]["file_name"]
     DATA.mkdir(exist_ok=True)
     with open(DATA / "designs.csv", "w", newline="", encoding="utf-8") as f:
@@ -78,7 +78,7 @@ def check(rows):
         if r["wind_mph"].isdigit() and not 85 <= int(r["wind_mph"]) <= 200:
             issues.append((rid, "wind_mph", "outside 85–200 mph, check the drawing"))
         if r["region"] not in REGIONS:
-            issues.append((rid, "region", f"'{r['region']}' – use the full state name from the choice list"))
+            issues.append((rid, "region", f"'{r['region']}' – use a value from the region choice list"))
         if not re.fullmatch(r"J-\d{2}-\d{4}", r["job_number"]):
             issues.append((rid, "job_number", f"'{r['job_number']}' doesn't match J-YY-NNNN"))
         if r["file_name"] in seen:

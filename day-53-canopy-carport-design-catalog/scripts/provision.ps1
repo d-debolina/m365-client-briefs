@@ -11,7 +11,7 @@ param(
 )
 
 $types   = "Single post","Double post","Four post","Cantilever"
-$regions = "Texas","Oklahoma","Louisiana","New Mexico","Arkansas","Tennessee"
+$regions = "Coastal","Inland","Plains","Highlands","Valley","Northern"
 
 function Add-CommonColumns($list) {
   Add-PnPField -List $list -DisplayName "Design ID" -InternalName "DesignID" -Type Text -AddToDefaultView | Out-Null

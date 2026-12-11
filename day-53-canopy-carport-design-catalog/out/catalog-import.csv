@@ -1,26 +1,26 @@
 design_id,preview_file,type,size,wind_mph,ground_snow_psf,region
-CP-001,CP-001-preview.pdf,Four post,24 x 40 ft,140,10,New Mexico
-CP-002,CP-002-preview.pdf,Double post,24 x 21 ft,130,15,Tennessee
-CP-003,CP-003-preview.pdf,Cantilever,24 x 20 ft,115,0,Oklahoma
-CP-005,CP-005-preview.pdf,Cantilever,12 x 40 ft,140,10,Arkansas
-CP-006,CP-006-preview.pdf,Cantilever,30 x 40 ft,115,10,Texas
-CP-007,CP-007-preview.pdf,Cantilever,30 x 31 ft,150,0,Oklahoma
-CP-009,CP-009-preview.pdf,Double post,20 x 21 ft,150,20,New Mexico
-CP-010,CP-010-preview.pdf,Double post,18 x 21 ft,150,5,Arkansas
-CP-011,CP-011-preview.pdf,Double post,18 x 40 ft,140,20,Tennessee
-CP-013,CP-013-preview.pdf,Single post,18 x 40 ft,115,0,Tennessee
-CP-014,CP-014-preview.pdf,Single post,18 x 26 ft,140,0,Oklahoma
-CP-015,CP-015-preview.pdf,Double post,12 x 21 ft,130,5,Louisiana
-CP-017,CP-017-preview.pdf,Four post,40 x 26 ft,130,10,Texas
-CP-018,CP-018-preview.pdf,Cantilever,20 x 20 ft,140,5,Tennessee
-CP-019,CP-019-preview.pdf,Double post,20 x 26 ft,130,15,Tennessee
-CP-021,CP-021-preview.pdf,Single post,12 x 31 ft,140,5,Texas
-CP-022,CP-022-preview.pdf,Single post,20 x 26 ft,150,5,Texas
-CP-023,CP-023-preview.pdf,Double post,18 x 20 ft,130,15,Texas
-CP-024,CP-024-preview.pdf,Four post,36 x 20 ft,105,20,Oklahoma
-CP-025,CP-025-preview.pdf,Four post,60 x 26 ft,140,0,New Mexico
-CP-026,CP-026-preview.pdf,Single post,20 x 40 ft,150,5,Louisiana
-CP-027,CP-027-preview.pdf,Double post,12 x 21 ft,105,15,New Mexico
-CP-028,CP-028-preview.pdf,Cantilever,20 x 21 ft,105,15,Arkansas
-CP-029,CP-029-preview.pdf,Cantilever,12 x 31 ft,140,15,Oklahoma
-CP-030,CP-030-preview.pdf,Cantilever,12 x 26 ft,150,10,Tennessee
+CP-001,CP-001-preview.pdf,Four post,24 x 40 ft,140,10,Highlands
+CP-002,CP-002-preview.pdf,Double post,24 x 21 ft,130,15,Northern
+CP-003,CP-003-preview.pdf,Cantilever,24 x 20 ft,115,0,Inland
+CP-005,CP-005-preview.pdf,Cantilever,12 x 40 ft,140,10,Valley
+CP-006,CP-006-preview.pdf,Cantilever,30 x 40 ft,115,10,Coastal
+CP-007,CP-007-preview.pdf,Cantilever,30 x 31 ft,150,0,Inland
+CP-009,CP-009-preview.pdf,Double post,20 x 21 ft,150,20,Highlands
+CP-010,CP-010-preview.pdf,Double post,18 x 21 ft,150,5,Valley
+CP-011,CP-011-preview.pdf,Double post,18 x 40 ft,140,20,Northern
+CP-013,CP-013-preview.pdf,Single post,18 x 40 ft,115,0,Northern
+CP-014,CP-014-preview.pdf,Single post,18 x 26 ft,140,0,Inland
+CP-015,CP-015-preview.pdf,Double post,12 x 21 ft,130,5,Plains
+CP-017,CP-017-preview.pdf,Four post,40 x 26 ft,130,10,Coastal
+CP-018,CP-018-preview.pdf,Cantilever,20 x 20 ft,140,5,Northern
+CP-019,CP-019-preview.pdf,Double post,20 x 26 ft,130,15,Northern
+CP-021,CP-021-preview.pdf,Single post,12 x 31 ft,140,5,Coastal
+CP-022,CP-022-preview.pdf,Single post,20 x 26 ft,150,5,Coastal
+CP-023,CP-023-preview.pdf,Double post,18 x 20 ft,130,15,Coastal
+CP-024,CP-024-preview.pdf,Four post,36 x 20 ft,105,20,Inland
+CP-025,CP-025-preview.pdf,Four post,60 x 26 ft,140,0,Highlands
+CP-026,CP-026-preview.pdf,Single post,20 x 40 ft,150,5,Plains
+CP-027,CP-027-preview.pdf,Double post,12 x 21 ft,105,15,Highlands
+CP-028,CP-028-preview.pdf,Cantilever,20 x 21 ft,105,15,Valley
+CP-029,CP-029-preview.pdf,Cantilever,12 x 31 ft,140,15,Inland
+CP-030,CP-030-preview.pdf,Cantilever,12 x 26 ft,150,10,Northern
