@@ -1,0 +1,30 @@
+{
+  "_about": "Graph-shaped Conditional Access policy (POST /identity/conditionalAccess/policies). Replace the <...> placeholders with object IDs from your tenant. Start in report-only.",
+  "displayName": "HAVEN-CA01 Remote staff - Office 365 only from a Cloud PC",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGroups": ["<GRP-HAVEN-Remote object ID>"],
+      "excludeGroups": ["<GRP-HAVEN-BreakGlass object ID>"]
+    },
+    "applications": {
+      "includeApplications": ["Office365"],
+      "excludeApplications": [
+        "<Windows 365 app ID - look up in Enterprise applications>",
+        "<Azure Virtual Desktop app ID - look up in Enterprise applications>",
+        "<Microsoft Remote Desktop app ID - needed when Entra single sign-on is on>"
+      ]
+    },
+    "clientAppTypes": ["all"],
+    "devices": {
+      "deviceFilter": {
+        "mode": "exclude",
+        "rule": "device.model -startsWith \"Cloud PC\""
+      }
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": ["block"]
+  }
+}

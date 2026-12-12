@@ -1,0 +1,6 @@
+location,kind,size_gb,protect
+Clients (SharePoint site),sharepoint,38,yes
+Admin (SharePoint site),sharepoint,6,yes
+Accounting files (SharePoint library),sharepoint,12,yes
+OneDrive - 5 users,onedrive,25,yes
+Mailboxes - 5 users,exchange,30,yes

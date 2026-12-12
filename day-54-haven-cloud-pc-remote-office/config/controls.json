@@ -1,0 +1,67 @@
+{
+  "_about": "HAVEN target configuration for a fictional 5-person accounting office (contoso-haven.example). Read by scripts/haven.py check. Not a Graph payload: see config/ca-*.json for the Graph-shaped policy.",
+  "intune_enrol_new_cloud_pcs": true,
+  "cloud_pc_redirection": {
+    "_how": "Intune settings catalog > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Device and Resource Redirection / Printer Redirection. 'Do not allow ...' = Enabled means blocked.",
+    "clipboard": "blocked",
+    "drive": "blocked",
+    "printer": "blocked",
+    "usb": "blocked"
+  },
+  "screen_capture_protection": true,
+  "watermarking": true,
+  "ca_policies": [
+    {
+      "name": "HAVEN-CA01 Remote staff - Office 365 only from a Cloud PC",
+      "state": "enabled",
+      "include_groups": ["GRP-HAVEN-Remote"],
+      "exclude_groups": ["GRP-HAVEN-BreakGlass"],
+      "apps_include": ["Office 365"],
+      "apps_exclude": ["Windows 365", "Azure Virtual Desktop", "Microsoft Remote Desktop"],
+      "device_filter": {"mode": "exclude", "rule": "device.model -startsWith \"Cloud PC\""},
+      "grant": "block"
+    },
+    {
+      "name": "HAVEN-CA02 Office staff - compliant device for Office 365",
+      "state": "enabled",
+      "include_groups": ["GRP-HAVEN-Office"],
+      "exclude_groups": ["GRP-HAVEN-BreakGlass"],
+      "apps_include": ["Office 365"],
+      "apps_exclude": [],
+      "grant": "compliantDevice"
+    },
+    {
+      "name": "HAVEN-CA03 Everyone - MFA",
+      "state": "enabled",
+      "include_groups": ["All users"],
+      "exclude_groups": ["GRP-HAVEN-BreakGlass"],
+      "apps_include": ["All resources"],
+      "apps_exclude": [],
+      "grant": "mfa"
+    },
+    {
+      "name": "HAVEN-CA04 Everyone - block legacy authentication",
+      "state": "enabled",
+      "include_groups": ["All users"],
+      "exclude_groups": ["GRP-HAVEN-BreakGlass"],
+      "apps_include": ["All resources"],
+      "apps_exclude": [],
+      "grant": "block",
+      "client_apps": ["exchangeActiveSync", "other"]
+    }
+  ],
+  "sharepoint_unmanaged_devices": "AllowLimitedAccess",
+  "sharepoint_external_sharing": "ExistingExternalUserSharingOnly",
+  "outbound_auto_forwarding": "Off",
+  "dlp_policies": [
+    {
+      "name": "HAVEN-DLP01 Client financial data",
+      "locations": ["Exchange", "SharePoint", "OneDrive"],
+      "detects": ["U.S. Social Security Number (SSN)", "U.S. Individual Taxpayer Identification Number (ITIN)", "U.S. Bank Account Number"],
+      "action": "Block sharing outside the organisation, policy tip, alert the owner"
+    }
+  ],
+  "sensitivity_labels": ["Public", "Internal", "Confidential - Clients"],
+  "files_location": "SharePoint",
+  "backup": {"microsoft_365_backup": true, "cloud_pc_restore_points": true}
+}

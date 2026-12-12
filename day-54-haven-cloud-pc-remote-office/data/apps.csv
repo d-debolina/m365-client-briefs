@@ -1,0 +1,5 @@
+app,min_ram_gb,recommended_ram_gb,disk_gb,notes
+Microsoft 365 Apps,4,8,10,Included with Business Premium; installed on the Cloud PC image
+Ledgerly Desktop (fictional accounting app),4,8,20,Single-user company files; check the vendor's terms for running it on a Cloud PC
+Taxwise Pro (fictional tax app),4,8,15,Yearly install; keep installers in the IT library
+Edge + PDF tools,2,4,2,Built in

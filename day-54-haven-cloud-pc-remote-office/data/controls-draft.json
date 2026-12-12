@@ -1,0 +1,35 @@
+{
+  "_about": "A first draft with five typical mistakes, for: python scripts/haven.py check --config data/controls-draft.json",
+  "intune_enrol_new_cloud_pcs": true,
+  "cloud_pc_redirection": {"clipboard": "allowed", "drive": "blocked", "printer": "blocked", "usb": "blocked"},
+  "screen_capture_protection": false,
+  "watermarking": false,
+  "ca_policies": [
+    {
+      "name": "HAVEN-CA01 Remote staff - Office 365 only from a Cloud PC",
+      "state": "enabled",
+      "include_groups": ["GRP-HAVEN-Remote"],
+      "exclude_groups": [],
+      "apps_include": ["Office 365"],
+      "apps_exclude": ["Azure Virtual Desktop"],
+      "device_filter": {"mode": "exclude", "rule": "device.model -startsWith \"Cloud PC\""},
+      "grant": "block"
+    },
+    {
+      "name": "HAVEN-CA03 Everyone - MFA",
+      "state": "enabled",
+      "include_groups": ["All users"],
+      "exclude_groups": ["GRP-HAVEN-BreakGlass"],
+      "apps_include": ["All resources"],
+      "apps_exclude": [],
+      "grant": "mfa"
+    }
+  ],
+  "sharepoint_unmanaged_devices": "AllowFullAccess",
+  "sharepoint_external_sharing": "ExternalUserAndGuestSharing",
+  "outbound_auto_forwarding": "Automatic",
+  "dlp_policies": [],
+  "sensitivity_labels": [],
+  "files_location": "Cloud PC disk",
+  "backup": {"microsoft_365_backup": false, "cloud_pc_restore_points": true}
+}

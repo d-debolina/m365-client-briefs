@@ -1,0 +1,32 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 54 · HAVEN — Hosted desktops, Access rules, Vaulted files, Exits closed, No-surprise costs</b><br/><font point-size="13" color="#6B7280">Windows 365 Cloud PCs for remote staff, existing PCs for the office, one set of files, and no way to walk off with them<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  remote [label=<<b>Remote staff (3)</b><br/><font point-size="10">own laptops · Windows App</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  office [label=<<b>Office staff (2)</b><br/><font point-size="10">existing PCs · Intune</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_entra { label=<<b>Microsoft Entra ID (P1, in Business Premium)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  ca01 [label=<<b>HAVEN-CA01</b><br/><font point-size="10">remote: Office 365 only from a Cloud PC<br/>(device filter · W365/AVD apps excluded)</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  ca02 [label=<<b>HAVEN-CA02 · CA03 · CA04</b><br/><font point-size="10">office: compliant PC · MFA · no legacy auth</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_w365 { label=<<b>Windows 365 Business + Intune</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  cpc [label=<<b>Cloud PCs</b><br/><font point-size="10">2 × 8 GB · 1 × 4 GB<br/>Office · accounting · tax apps</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  pol [label=<<b>Intune policy</b><br/><font point-size="10">no clipboard / drive / printer / USB redirection<br/>screen capture protection · watermark</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  rp [label=<<b>Restore points</b><br/><font point-size="10">every 12 h + weekly</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  sp [label=<<b>SharePoint</b><br/><font point-size="10">Clients · Admin · Accounting files<br/>unmanaged devices: web-only</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  purview [label=<<b>Purview</b><br/><font point-size="10">labels · DLP (Exchange, SharePoint, OneDrive)</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  exo [label=<<b>Exchange Online</b><br/><font point-size="10">auto-forwarding off</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  bk [label=<<b>Microsoft 365 Backup</b><br/><font point-size="10">pay-as-you-go</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  kit [label=<<b>HAVEN kit (repo)</b><br/><font point-size="10">size · check · handover</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  remote -> ca01 [label="sign in"]; ca01 -> cpc [label="only way in"];
+  office -> ca02 [label="sign in"]; ca02 -> sp [label="OneDrive sync"];
+  cpc -> sp [label="same files"]; cpc -> exo;
+  pol -> cpc [style=dashed, label="locks"]; rp -> cpc [style=dotted];
+  purview -> sp [style=dashed]; purview -> exo [style=dashed];
+  bk -> sp [style=dotted]; bk -> exo [style=dotted];
+  remote -> sp [label="personal browser: view only", style=dotted];
+  kit -> ca01 [style=dotted, label="check config"];
+}

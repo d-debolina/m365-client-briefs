@@ -1,0 +1,8 @@
+upn,display_name,role,location,works_on,accounting_app,heavy_excel,group
+amara.okafor@contoso-haven.example,Amara Okafor,Senior bookkeeper,Remote,Cloud PC,yes,yes,GRP-HAVEN-Remote
+lukas.berg@contoso-haven.example,Lukas Berg,Tax preparer,Remote,Cloud PC,yes,no,GRP-HAVEN-Remote
+priya.nair@contoso-haven.example,Priya Nair,Client assistant,Remote,Cloud PC,no,no,GRP-HAVEN-Remote
+tomas.reyes@contoso-haven.example,Tomas Reyes,Owner,Office,Office laptop (Intune),yes,yes,GRP-HAVEN-Office
+hana.sato@contoso-haven.example,Hana Sato,Office manager,Office,Office desktop (Intune),no,no,GRP-HAVEN-Office
+bg-admin-01@contoso-haven.example,Emergency access 1,Break-glass,Vault,None,no,no,GRP-HAVEN-BreakGlass
+bg-admin-02@contoso-haven.example,Emergency access 2,Break-glass,Vault,None,no,no,GRP-HAVEN-BreakGlass

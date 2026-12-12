@@ -1,0 +1,13 @@
+{
+  "_checked": "2026-12-12",
+  "_source": "Microsoft US list prices (microsoft.com Windows 365 Business and Microsoft 365 Business pricing pages, Microsoft Learn for Microsoft 365 Backup). Check before you quote.",
+  "m365_business_premium_yearly": 22.00,
+  "m365_business_premium_monthly": 26.40,
+  "w365_business": {
+    "2vCPU/4GB/128GB": 28.00,
+    "2vCPU/8GB/128GB": 36.00,
+    "2vCPU/8GB/256GB": 43.20,
+    "4vCPU/16GB/128GB": 56.00
+  },
+  "m365_backup_per_gb_month": 0.15
+}
