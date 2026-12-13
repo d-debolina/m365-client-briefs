@@ -1,0 +1,31 @@
+From: bookings@aerobook.example
+To: air-ops@contoso-freight.example
+Received: 2027-03-02T11:05:00Z
+Message-Id: <03-6292@aerobook.example>
+Subject: Booking confirmed 618-33001721
+Attachments: 61833001721_booking.pdf
+
+Dear customer,
+
+Your air booking is confirmed. Details below.
+
+MAWB No: 618-33001721
+HAWB No: HCT-24019
+Carrier: SQ
+Flight: SQ 503
+Origin: BLR
+Destination: SIN
+ETD: 05 Mar 2027 23:40
+ETA: 06 Mar 2027 06:30
+Pieces: 30
+Gross Weight (kg): 1,204.00
+Chargeable Weight (kg): 1,204.00
+Volume (cbm): 5.880
+Commodity: Garments
+Customer Reference: NWND-55120
+Incoterm: FOB
+Currency: USD
+Rate per kg: 1.10
+
+Kind regards,
+AeroBook (fictional)

@@ -1,0 +1,3 @@
+platform,sender_domain,layout,notes
+AeroBook,aerobook.example,colon,"Label: value, one per line"
+FreightGrid,freightgrid.example,pipe,"| Label | value | table rows"

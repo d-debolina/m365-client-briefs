@@ -1,0 +1,35 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 55 · TARMAC — Trigger, Archive, Read, Map, Append, CSV</b><br/><font point-size="13" color="#6B7280">Booking emails to an ERP upload CSV with plain Power Automate expressions, checks before every row<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  plat [label=<<b>Booking platforms</b><br/><font point-size="10">2 senders · 2 email layouts</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  ops [label=<<b>Ops operator</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  erp [label=<<b>ERP bulk upload</b><br/><font point-size="10">25-column CSV</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mbx [label=<<b>Shared mailbox</b><br/><font point-size="10">air-ops@</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  pdf [label=<<b>Booking PDFs library</b><br/><font point-size="10">date-stamped names</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  xl [label=<<b>Excel table tblErpJobs</b><br/><font point-size="10">one workbook per day · Text columns</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  log [label=<<b>TARMAC Log list</b><br/><font point-size="10">MAWB unique · Queued / Exception</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lk [label=<<b>IATA Lookup + Senders lists</b>>, fillcolor="#E0F2FE", color="#0369A1"];
+  csv [label=<<b>ERP-Upload-date.csv</b><br/><font point-size="10">ERP Upload Queue library</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams ops channel</b><br/><font point-size="10">exceptions + PDF link</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Automate (standard connectors)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  f1 [label=<<b>Cloud flow: TARMAC</b><br/><font point-size="10">trigger · archive · Html to text<br/>split/trim · check digit · dedupe</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f2 [label=<<b>Scheduled flow 17:00</b><br/><font point-size="10">List rows → Create CSV table</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  pad [label=<<b>Desktop flow (optional)</b><br/><font point-size="10">attended upload clicks · Premium</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  twin [label=<<b>tarmac.py</b><br/><font point-size="10">offline twin + expression generator</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  plat -> mbx [label="confirmation + PDF"];
+  mbx -> f1 [label="concurrency 1"];
+  f1 -> pdf [label="1 archive first"];
+  lk -> f1 [style=dotted, label="LOCODE · layout"];
+  f1 -> log [label="duplicate?"];
+  f1 -> xl [label="row if all checks pass"];
+  f1 -> teams [style=dashed, label="exception"];
+  teams -> ops [style=dashed];
+  xl -> f2; f2 -> csv; csv -> ops [label="upload"];
+  ops -> erp; csv -> pad [style=dashed]; pad -> erp [style=dashed];
+  twin -> f1 [style=dotted, label="expressions"];
+}

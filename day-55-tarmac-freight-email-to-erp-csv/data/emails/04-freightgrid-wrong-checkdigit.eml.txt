@@ -1,0 +1,30 @@
+From: bookings@freightgrid.example
+To: air-ops@contoso-freight.example
+Received: 2027-03-02T12:30:00Z
+Message-Id: <04-59111@freightgrid.example>
+Subject: Booking confirmed 784-55501238
+Attachments: 78455501238_booking.pdf
+
+BOOKING CONFIRMATION
+
+| Field | Value |
+|---|---|
+| MAWB No | 784-55501238 |
+| HAWB No |  |
+| Carrier | CZ |
+| Flight | CZ 3082 |
+| Origin | SZX |
+| Destination | BLR |
+| ETD | 06-03-2027 10:15 |
+| ETA | 06-03-2027 15:50 |
+| Pieces | 8 |
+| Gross Weight (kg) | 96.4 |
+| Chargeable Weight (kg) | 120 |
+| Volume (cbm) | 0.720 |
+| Commodity | Electronic components |
+| Customer Reference | CTSO-88430 |
+| Incoterm | DAP |
+| Currency | USD |
+| Rate per kg | 3.05 |
+
+This is an automated message from FreightGrid (fictional).

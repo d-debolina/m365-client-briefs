@@ -1,0 +1,30 @@
+From: bookings@freightgrid.example
+To: air-ops@contoso-freight.example
+Received: 2027-03-02T09:41:00Z
+Message-Id: <02-8630@freightgrid.example>
+Subject: Booking confirmed 020-88123405
+Attachments: 02088123405_booking.pdf
+
+BOOKING CONFIRMATION
+
+| Field | Value |
+|---|---|
+| MAWB No | 020-88123405 |
+| HAWB No |  |
+| Carrier | LH |
+| Flight | LH 755 |
+| Origin | BLR |
+| Destination | FRA |
+| ETD | 04-03-2027 02:55 |
+| ETA | 04-03-2027 08:35 |
+| Pieces | 4 |
+| Gross Weight (kg) | 210 |
+| Chargeable Weight (kg) | 245.5 |
+| Volume (cbm) | 1.473 |
+| Commodity | Pharmaceutical samples (non-hazardous) |
+| Customer Reference | FBRK-10233 |
+| Incoterm | EXW |
+| Currency | EUR |
+| Rate per kg | 2.40 |
+
+This is an automated message from FreightGrid (fictional).

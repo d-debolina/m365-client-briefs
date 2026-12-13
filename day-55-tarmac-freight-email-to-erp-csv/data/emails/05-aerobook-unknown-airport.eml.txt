@@ -1,0 +1,31 @@
+From: bookings@aerobook.example
+To: air-ops@contoso-freight.example
+Received: 2027-03-02T14:02:00Z
+Message-Id: <05-77451@aerobook.example>
+Subject: Booking confirmed 157-77120050
+Attachments: 15777120050_booking.pdf
+
+Dear customer,
+
+Your air booking is confirmed. Details below.
+
+MAWB No: 157-77120050
+HAWB No: HCT-24022
+Carrier: QR
+Flight: QR 573
+Origin: BLR
+Destination: XYZ
+ETD: 07 Mar 2027 03:30
+ETA: 07 Mar 2027 05:45
+Pieces: 2
+Gross Weight (kg): 44
+Chargeable Weight (kg): 60
+Volume (cbm): 0.360
+Commodity: Documents
+Customer Reference: FBRK-10240
+Incoterm: CPT
+Currency: USD
+Rate per kg: 4.20
+
+Kind regards,
+AeroBook (fictional)

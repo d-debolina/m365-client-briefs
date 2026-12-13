@@ -1,0 +1,16 @@
+iata,locode,city,note
+BLR,INBLR,Bengaluru,
+BOM,INBOM,Mumbai,
+DEL,INDEL,Delhi,
+MAA,INMAA,Chennai,
+FRA,DEFRA,Frankfurt,
+DXB,AEDXB,Dubai,
+SZX,CNSZX,Shenzhen,
+PVG,CNPVG,Shanghai Pudong,"check: many ERPs expect city code CNSHA instead"
+HKG,HKHKG,Hong Kong,
+SIN,SGSIN,Singapore,
+AMS,NLAMS,Amsterdam,
+LHR,GBLHR,London Heathrow,"check: city code GBLON is also common"
+ORD,USORD,Chicago O'Hare,"check: city code USCHI is also common"
+JFK,USJFK,New York JFK,"check: city code USNYC is also common"
+DOH,QADOH,Doha,

@@ -1,0 +1,26 @@
+position,column,source,format,required
+1,JOB_DATE,email received date,DD-MMM-YY,Y
+2,JOB_TYPE,constant,AIR-IMP or AIR-EXP,Y
+3,MAWB_NO,email,NNN-NNNNNNNN (check digit),Y
+4,HAWB_NO,email,text,N
+5,CARRIER_CODE,email,2 letters,Y
+6,FLIGHT_NO,email,text,Y
+7,ORIGIN,email (IATA) -> lookup,UN/LOCODE (5),Y
+8,DESTINATION,email (IATA) -> lookup,UN/LOCODE (5),Y
+9,ETD,email,DD-MMM-YY,Y
+10,ETA,email,DD-MMM-YY,Y
+11,PIECES,email,integer,Y
+12,GROSS_WT_KG,email,decimal(2),Y
+13,CHARGE_WT_KG,email,decimal(2),Y
+14,VOLUME_CBM,email,decimal(3),N
+15,COMMODITY,email,text,Y
+16,CLIENT_REF,email,text,Y
+17,SHIPPER_CODE,client ref lookup,text,N
+18,CONSIGNEE_CODE,client ref lookup,text,N
+19,INCOTERM,email,3 letters,N
+20,CURRENCY,email,ISO 4217,Y
+21,BUY_RATE,email,decimal(2) per kg,Y
+22,BUY_AMOUNT,BUY_RATE x CHARGE_WT_KG,decimal(2),Y
+23,SOURCE_PLATFORM,sender domain,text,Y
+24,SOURCE_MSG_ID,email message id,text,Y
+25,REMARKS,flow,text,N
