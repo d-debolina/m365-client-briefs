@@ -1,0 +1,111 @@
+[
+  {
+    "email": "M-001",
+    "received": "2027-03-08T07:42:00Z",
+    "from": "docs@fabrikam-agri.example",
+    "subject": "T-2041 MV Contoso Star - B/L copy and invoice",
+    "action": "log-documents",
+    "trade": "T-2041",
+    "matched_by": "trade id",
+    "documents": [
+      "BL",
+      "INV"
+    ],
+    "duplicates": []
+  },
+  {
+    "email": "M-002",
+    "received": "2027-03-08T09:15:00Z",
+    "from": "ops@litware-grain.example",
+    "subject": "Wheat 30kt MV Blue Yonder - certificate of origin",
+    "action": "log-documents",
+    "trade": "T-2042",
+    "matched_by": "vessel name",
+    "documents": [
+      "COO"
+    ],
+    "duplicates": []
+  },
+  {
+    "email": "M-003",
+    "received": "2027-03-08T10:02:00Z",
+    "from": "newsletter@freight-weekly.example",
+    "subject": "Freight Weekly: Panamax rates edge higher",
+    "action": "ignore",
+    "reason": "no trade and not a known counterparty"
+  },
+  {
+    "email": "M-004",
+    "received": "2027-03-08T11:30:00Z",
+    "from": "docs@fabrikam-agri.example",
+    "subject": "FW: T-2041 MV Contoso Star - B/L copy and invoice",
+    "action": "duplicate",
+    "trade": "T-2041",
+    "matched_by": "trade id",
+    "documents": [],
+    "duplicates": [
+      "BL",
+      "INV"
+    ]
+  },
+  {
+    "email": "M-005",
+    "received": "2027-03-09T06:55:00Z",
+    "from": "trade@proseware-oil.example",
+    "subject": "T-2044 soybean meal - Q&Q certificate and phyto",
+    "action": "log-documents",
+    "trade": "T-2044",
+    "matched_by": "trade id",
+    "documents": [
+      "PHY",
+      "QQC"
+    ],
+    "duplicates": []
+  },
+  {
+    "email": "M-006",
+    "received": "2027-03-09T08:20:00Z",
+    "from": "shipping@adatum-fert.example",
+    "subject": "T-2043 urea - laycan amendment request",
+    "action": "route-amendment",
+    "trade": "T-2043",
+    "matched_by": "trade id",
+    "reason": "contract change: post to the ops channel for a person to accept or reject"
+  },
+  {
+    "email": "M-007",
+    "received": "2027-03-09T13:40:00Z",
+    "from": "ops@litware-grain.example",
+    "subject": "MV Margie Bay corn - documents",
+    "action": "log-documents",
+    "trade": "T-2046",
+    "matched_by": "vessel name",
+    "documents": [
+      "BL",
+      "INS",
+      "INV"
+    ],
+    "duplicates": []
+  },
+  {
+    "email": "M-008",
+    "received": "2027-03-09T15:05:00Z",
+    "from": "unknown-sender@outlook.example",
+    "subject": "Urgent: update bank details for payment",
+    "action": "hold-for-human",
+    "reason": "payment or instruction change: never automated, route to finance with a call-back check"
+  },
+  {
+    "email": "M-009",
+    "received": "2027-03-10T07:10:00Z",
+    "from": "trade@proseware-oil.example",
+    "subject": "T-2044 insurance certificate",
+    "action": "log-documents",
+    "trade": "T-2044",
+    "matched_by": "trade id",
+    "documents": [
+      "INS"
+    ],
+    "duplicates": []
+  }
+]

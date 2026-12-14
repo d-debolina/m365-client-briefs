@@ -1,0 +1,7 @@
+trade_id,commodity,quantity_mt,incoterm,payment,seller,buyer,counterparty_email,laycan_start,laycan_end,vessel,status
+T-2041,Raw cane sugar,25000,CIF,LC,Fabrikam Agri Trading,Northwind Foods,docs@fabrikam-agri.example,2027-03-01,2027-03-07,MV Contoso Star,Loaded
+T-2042,Milling wheat,30000,FOB,CAD,Litware Grain,Tailspin Mills,ops@litware-grain.example,2027-03-05,2027-03-12,MV Blue Yonder,Loaded
+T-2043,Granular urea,15000,CFR,LC,Adatum Fertilisers,Wingtip Farms Coop,shipping@adatum-fert.example,2027-03-15,2027-03-22,TBN,Nominated
+T-2044,Soybean meal,20000,CIF,TT,Proseware Oilseeds,Woodgrove Feeds,trade@proseware-oil.example,2027-02-20,2027-02-26,MV Alpine Ski,Discharged
+T-2045,White sugar,12000,FOB,LC,Fabrikam Agri Trading,Coho Confectionery,docs@fabrikam-agri.example,2027-03-20,2027-03-27,TBN,Open
+T-2046,Yellow corn,40000,CIF,CAD,Litware Grain,Fourth Coffee Feeds,ops@litware-grain.example,2027-02-25,2027-03-03,MV Margie Bay,Loaded

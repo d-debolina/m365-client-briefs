@@ -1,0 +1,8 @@
+doc_type,label,applies_incoterms,applies_payment,due_from,due_days,chase_to
+BL,Bill of lading (copy),CIF|CFR|FOB,LC|CAD|TT,laycan_end,5,seller
+INV,Commercial invoice,CIF|CFR|FOB,LC|CAD|TT,laycan_end,5,seller
+COO,Certificate of origin,CIF|CFR|FOB,LC|CAD,laycan_end,7,seller
+QQC,Quality and quantity certificate,CIF|CFR|FOB,LC|CAD|TT,laycan_end,7,seller
+INS,Insurance certificate,CIF,LC|CAD|TT,laycan_end,5,seller
+PHY,Phytosanitary certificate,CIF|CFR|FOB,LC|CAD|TT,laycan_end,10,seller
+NOM,Vessel nomination,CFR|FOB,LC|CAD|TT,laycan_start,-7,buyer

@@ -1,0 +1,36 @@
+trade_id,doc_type,document,due,state,received,chase_to,counterparty_email
+T-2041,BL,Bill of lading (copy),2027-03-12,Received,2027-03-08,seller,docs@fabrikam-agri.example
+T-2041,INV,Commercial invoice,2027-03-12,Received,2027-03-08,seller,docs@fabrikam-agri.example
+T-2041,COO,Certificate of origin,2027-03-14,Overdue,,seller,docs@fabrikam-agri.example
+T-2041,QQC,Quality and quantity certificate,2027-03-14,Overdue,,seller,docs@fabrikam-agri.example
+T-2041,INS,Insurance certificate,2027-03-12,Overdue,,seller,docs@fabrikam-agri.example
+T-2041,PHY,Phytosanitary certificate,2027-03-17,Due soon,,seller,docs@fabrikam-agri.example
+T-2042,BL,Bill of lading (copy),2027-03-17,Due soon,,seller,ops@litware-grain.example
+T-2042,INV,Commercial invoice,2027-03-17,Due soon,,seller,ops@litware-grain.example
+T-2042,COO,Certificate of origin,2027-03-19,Received,2027-03-08,seller,ops@litware-grain.example
+T-2042,QQC,Quality and quantity certificate,2027-03-19,Not due,,seller,ops@litware-grain.example
+T-2042,PHY,Phytosanitary certificate,2027-03-22,Not due,,seller,ops@litware-grain.example
+T-2042,NOM,Vessel nomination,2027-02-26,Received,(vessel named),buyer,(buyer desk)
+T-2043,BL,Bill of lading (copy),2027-03-27,Not due,,seller,shipping@adatum-fert.example
+T-2043,INV,Commercial invoice,2027-03-27,Not due,,seller,shipping@adatum-fert.example
+T-2043,COO,Certificate of origin,2027-03-29,Not due,,seller,shipping@adatum-fert.example
+T-2043,QQC,Quality and quantity certificate,2027-03-29,Not due,,seller,shipping@adatum-fert.example
+T-2043,PHY,Phytosanitary certificate,2027-04-01,Not due,,seller,shipping@adatum-fert.example
+T-2043,NOM,Vessel nomination,2027-03-08,Received,(vessel named),buyer,(buyer desk)
+T-2044,BL,Bill of lading (copy),2027-03-03,Overdue,,seller,trade@proseware-oil.example
+T-2044,INV,Commercial invoice,2027-03-03,Overdue,,seller,trade@proseware-oil.example
+T-2044,QQC,Quality and quantity certificate,2027-03-05,Received,2027-03-09,seller,trade@proseware-oil.example
+T-2044,INS,Insurance certificate,2027-03-03,Received,2027-03-10,seller,trade@proseware-oil.example
+T-2044,PHY,Phytosanitary certificate,2027-03-08,Received,2027-03-09,seller,trade@proseware-oil.example
+T-2045,BL,Bill of lading (copy),2027-04-01,Not due,,seller,docs@fabrikam-agri.example
+T-2045,INV,Commercial invoice,2027-04-01,Not due,,seller,docs@fabrikam-agri.example
+T-2045,COO,Certificate of origin,2027-04-03,Not due,,seller,docs@fabrikam-agri.example
+T-2045,QQC,Quality and quantity certificate,2027-04-03,Not due,,seller,docs@fabrikam-agri.example
+T-2045,PHY,Phytosanitary certificate,2027-04-06,Not due,,seller,docs@fabrikam-agri.example
+T-2045,NOM,Vessel nomination,2027-03-13,Overdue,,buyer,(buyer desk)
+T-2046,BL,Bill of lading (copy),2027-03-08,Received,2027-03-09,seller,ops@litware-grain.example
+T-2046,INV,Commercial invoice,2027-03-08,Received,2027-03-09,seller,ops@litware-grain.example
+T-2046,COO,Certificate of origin,2027-03-10,Overdue,,seller,ops@litware-grain.example
+T-2046,QQC,Quality and quantity certificate,2027-03-10,Overdue,,seller,ops@litware-grain.example
+T-2046,INS,Insurance certificate,2027-03-08,Received,2027-03-09,seller,ops@litware-grain.example
+T-2046,PHY,Phytosanitary certificate,2027-03-13,Overdue,,seller,ops@litware-grain.example

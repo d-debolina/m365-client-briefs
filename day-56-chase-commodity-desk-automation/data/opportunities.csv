@@ -1,0 +1,9 @@
+id,process,owner_role,runs_per_week,minutes_per_run,error_impact,data_sensitivity,needs_judgement,systems
+OP-01,Log incoming trade documents against the right trade,Operations,40,6,3,2,1,Outlook|SharePoint
+OP-02,Chase missing documents from counterparties,Operations,25,10,3,2,2,Outlook
+OP-03,Draft trade confirmation from agreed terms,Trader,10,25,3,3,2,Outlook|Word
+OP-04,Trade recap after a call (already built),Trader,30,8,2,3,2,Outlook|Copilot
+OP-05,Laycan and amendment requests to the right person,Operations,8,12,3,2,3,Outlook|Teams
+OP-06,Weekly open-positions summary for management,Management,1,90,2,3,1,Excel
+OP-07,Bank detail change requests,Finance,1,20,5,5,3,Outlook
+OP-08,Demurrage claim pack assembly,Operations,2,120,4,3,3,Outlook|Excel|Word
