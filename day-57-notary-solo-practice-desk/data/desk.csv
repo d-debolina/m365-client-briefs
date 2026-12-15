@@ -1,0 +1,13 @@
+item_id,title,type,channel,client_ref,created,due,status,waiting_on,last_contact,done_date,invoiced
+D-0101,Opinion on franchise termination clause,Matter task,email,C-1004,2027-02-22,2027-03-05,Open,,2027-02-26,,
+D-0102,Missing ID copy for lease file,Missing documents,email,C-1001,2027-02-25,2027-03-04,Waiting,Client,2027-02-25,,
+D-0103,Fixed-fee offer: website terms,Offer sent,email,C-1005,2027-02-24,2027-03-10,Waiting,Client,2027-02-24,,
+D-0104,Call back about deposit dispute,Call back,phone,,2027-03-05,2027-03-05,Open,,2027-03-05,,
+D-0105,Draft shareholder agreement v1,Matter task,email,C-1002,2027-02-15,2027-03-12,Open,,2027-03-01,,
+D-0106,Employment contract review,Matter task,marketplace,C-1003,2027-02-10,2027-02-20,Done,,2027-02-20,2027-02-20,No
+D-0107,Trademark search memo,Matter task,email,C-1005,2027-01-28,2027-02-05,Done,,2027-02-05,2027-02-05,Yes
+D-0108,Reply to supplier's counter-proposal,Client reply,email,C-1004,2027-03-03,2027-03-04,Waiting,Counterparty,2027-03-03,,
+D-0109,Signed engagement letter,Missing documents,email,C-1003,2027-03-01,2027-03-08,Waiting,Client,2027-03-01,,
+D-0110,Court deadline: statement of defence,Deadline,dictation,C-1001,2027-02-20,2027-03-15,Open,,2027-02-28,,
+D-0111,Lease addendum review,Matter task,email,C-1001,2027-02-26,2027-03-02,Done,,2027-03-02,2027-03-02,No
+D-0112,Follow up on unpaid invoice INV-0042,Follow-up,dictation,C-1004,2027-03-01,2027-03-08,Open,,2027-03-01,,

@@ -1,0 +1,11 @@
+item_id,title,type,channel,client_ref,created,due,status,source_message_id,mailbox,rule_id
+N-001,New enquiry: tenancy deposit dispute,New request,marketplace,,2027-03-08,2027-03-09,Open,m-001,office@contoso-law.example,R02
+N-002,Missed call from +00 555 0101,Call back,phone,,2027-03-08,2027-03-08,Open,m-002,office@contoso-law.example,R05
+N-003,Contact form: question about employment contract,New request,web,,2027-03-08,2027-03-09,Open,m-003,office@contoso-law.example,R07
+N-004,Re: lease review - documents attached,Documents received,email,C-1001,2027-03-08,2027-03-09,Open,m-004,advice@contoso-law.example,R08
+N-005,You have a new assignment offer,New request,marketplace,,2027-03-08,2027-03-09,Open,m-006,office@contoso-law.example,R03
+N-006,Offer accepted,To invoice,email,C-1002,2027-03-08,2027-03-11,Open,m-008,advice@contoso-law.example,R09
+N-007,Voicemail from +00 555 0144 (0:42),Call back,phone,,2027-03-08,2027-03-08,Open,m-010,office@contoso-law.example,R06
+N-008,Quick question on the draft,Client reply,email,C-1003,2027-03-08,2027-03-09,Open,m-011,advice@contoso-law.example,R10
+N-009,New message from a client,New request,marketplace,,2027-03-08,2027-03-09,Open,m-012,office@contoso-law.example,R04
+N-010,Hello,Review,email,,2027-03-08,2027-03-09,Open,m-013,office@contoso-law.example,R12

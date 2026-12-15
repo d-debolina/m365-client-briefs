@@ -1,0 +1,13 @@
+rule_id,priority,channel,field,match,type,due_days,action,note
+R01,10,any,from_domain,protected-client.example,,0,ignore,Protected corporate client accounts are never connected. This rule is a safety net if one is forwarded by mistake.
+R02,20,marketplace,from_address,notifications@legalmarket.example,New request,1,create,Marketplace A: new enquiry notification
+R03,21,marketplace,from_address,no-reply@expertboard.example,New request,1,create,Marketplace B: new assignment offer
+R04,22,marketplace,from_address,alerts@freelancehub.example,New request,1,create,Marketplace C: message or job invite
+R05,30,phone,subject_contains,Missed call,Call back,0,create,Missed-call email from the phone provider
+R06,31,phone,subject_contains,Voicemail,Call back,0,create,Voicemail-to-email from the phone provider
+R07,40,web,from_address,forms@practice-site.example,New request,1,create,Website contact form
+R08,50,email,subject_contains,documents attached,Documents received,1,create,Client sent the documents we asked for
+R09,51,email,subject_contains,offer accepted,To invoice,3,create,Client accepted an offer: work can start; track until invoiced
+R10,60,email,known_client,yes,Client reply,1,create,Any other email from a known client address
+R11,90,any,subject_contains,newsletter,,0,ignore,Newsletters and marketing
+R12,99,any,default,,Review,1,create,Anything else from an authorised mailbox: one review task so nothing is silently dropped

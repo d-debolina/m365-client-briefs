@@ -1,0 +1,11 @@
+note,type,due,client_ref,needs_review,expected_type,expected_due,pass
+call back Fabrikam about the handover protocol tomorrow,Call back,2027-03-09,C-1001,no,Call back,2027-03-09,yes
+remind me in 3 days to chase Tailspin for the signed agreement,Follow-up,2027-03-11,C-1002,no,Follow-up,2027-03-11,yes
+Northwind still owes us the engagement letter follow up next week,Missing documents,2027-03-15,C-1003,no,Missing documents,2027-03-15,yes
+send the fixed fee offer to Wingtip by friday,Offer sent,2027-03-12,C-1005,no,Offer sent,2027-03-12,yes
+deadline statement of defence for Fabrikam on 2027-03-15,Deadline,2027-03-15,C-1001,no,Deadline,2027-03-15,yes
+invoice Contoso Pharmacy for the franchise opinion,To invoice,2027-03-08,C-1004,no,To invoice,2027-03-08,yes
+call the new caller from this morning back today,Call back,2027-03-08,,no,Call back,2027-03-08,yes
+check whether the court replied in two weeks,Follow-up,2027-03-22,,yes,Follow-up,2027-03-22,yes
+ask Northwind for the payslips,Missing documents,2027-03-09,C-1003,no,Missing documents,2027-03-09,yes
+prepare notes for the Tailspin meeting tomorrow,Matter task,2027-03-09,C-1002,no,Matter task,2027-03-09,yes

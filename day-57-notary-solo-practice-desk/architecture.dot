@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 57 · NOTARY — Notice, One list, Talk, Alert, Review, Yet-to-invoice</b><br/><font point-size="13" color="#6B7280">One desk for a solo practice: every channel becomes a task, dictation after calls, a daily digest<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  src [label=<<b>Incoming channels</b><br/><font point-size="10">2 mailboxes · 3 marketplaces<br/>website form · missed-call emails</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  law [label=<<b>Lawyer (after a call)</b><br/><font point-size="10">iPhone</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  mbx [label=<<b>Outlook mailboxes</b><br/><font point-size="10">own + shared (no licence)<br/>protected client accounts: never connected</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  subgraph cluster_pp { label=<<b>Power Platform (standard connectors · data policy)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  f1 [label=<<b>Intake flow per mailbox</b><br/><font point-size="10">rules first · duplicate guard</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  app [label=<<b>Dictate app</b><br/><font point-size="10">Power Apps mobile<br/>keyboard dictation · 1-tap due</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f2 [label=<<b>Reminders flow</b><br/><font point-size="10">07:30 weekdays</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365 (one private site)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  rules [label=<<b>Intake rules list</b><br/><font point-size="10">sender / subject → type + due</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  desk [label=<<b>Desk list</b><br/><font point-size="10">unique SourceMessageId<br/>views = dashboard</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  ai [label=<<b>Optional: prompt</b><br/><font point-size="10">free-form note → fields<br/>premium + credits</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  out [label=<<b>Digest + calendar</b><br/><font point-size="10">Teams · email · deadline events</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  me [label=<<b>Lawyer</b><br/><font point-size="10">Windows + iPhone</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  twin [label=<<b>notary.py + test sets</b><br/><font point-size="10">triage · dictate · digest</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  src -> mbx -> f1 [label="new email"];
+  f1 -> rules [style=dotted, dir=back, label="rules"];
+  f1 -> desk [label="create / skip"];
+  law -> app; app -> desk [label="Patch"];
+  app -> ai [style=dashed, label="optional"]; ai -> desk [style=dashed];
+  desk -> f2 [label="read"]; f2 -> out; out -> me; desk -> me [label="Lists app / Teams tab"];
+  twin -> f1 [style=dotted, label="expected results"];
+}

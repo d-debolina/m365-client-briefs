@@ -1,0 +1,11 @@
+note,expected_type,expected_due_offset_days,expected_client_ref
+call back Fabrikam about the handover protocol tomorrow,Call back,1,C-1001
+remind me in 3 days to chase Tailspin for the signed agreement,Follow-up,3,C-1002
+Northwind still owes us the engagement letter follow up next week,Missing documents,7,C-1003
+send the fixed fee offer to Wingtip by friday,Offer sent,4,C-1005
+deadline statement of defence for Fabrikam on 2027-03-15,Deadline,7,C-1001
+invoice Contoso Pharmacy for the franchise opinion,To invoice,0,C-1004
+call the new caller from this morning back today,Call back,0,
+check whether the court replied in two weeks,Follow-up,14,
+ask Northwind for the payslips,Missing documents,1,C-1003
+prepare notes for the Tailspin meeting tomorrow,Matter task,1,C-1002
