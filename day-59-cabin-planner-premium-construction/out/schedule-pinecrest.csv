@@ -1,0 +1,27 @@
+id,phase,task,duration_days,start,finish,float_days,critical,milestone,predecessors,assignee_role
+T01,Pre-construction,Building permit approved,0,2027-05-03,2027-05-03,2,,Y,,PM
+T02,Pre-construction,Site survey and layout,3,2027-05-03,2027-05-05,0,Y,,,Surveyor
+T03,Pre-construction,Final drawings signed off,0,2027-05-05,2027-05-05,17,,Y,T02,Owner
+T04,Site and foundation,Clearing and excavation,5,2027-05-06,2027-05-12,0,Y,,T01;T02,Excavation crew
+T05,Site and foundation,Footings,4,2027-05-13,2027-05-18,0,Y,,T04,Concrete crew
+T06,Site and foundation,Footing inspection,1,2027-05-19,2027-05-19,0,Y,,T05,Inspector
+T07,Site and foundation,Foundation walls,7,2027-05-20,2027-05-28,0,Y,,T06,Concrete crew
+T08,Site and foundation,Backfill and grading,2,2027-06-01,2027-06-02,0,Y,,T07,Excavation crew
+T09,Framing,Floor framing,4,2027-06-03,2027-06-08,0,Y,,T08,Framing crew
+T10,Framing,Wall framing,9,2027-06-09,2027-06-21,0,Y,,T09,Framing crew
+T11,Framing,Roof truss delivery,15,2027-05-06,2027-05-26,17,,,T03,Supplier
+T12,Framing,Roof trusses and sheathing,5,2027-06-22,2027-06-28,0,Y,,T10;T11,Framing crew
+T13,Framing,Roofing,5,2027-06-29,2027-07-06,0,Y,,T12,Roofer
+T14,Framing,Window and door delivery,25,2027-05-06,2027-06-10,20,,,T03,Supplier
+T15,Framing,Windows and doors installed,4,2027-07-07,2027-07-12,3,,,T13;T14,Framing crew
+T16,Rough-ins,Plumbing rough-in,5,2027-07-07,2027-07-13,1,,,T13,Plumber
+T17,Rough-ins,Electrical rough-in,6,2027-07-07,2027-07-14,0,Y,,T13,Electrician
+T18,Rough-ins,Heating and ventilation rough-in,4,2027-07-07,2027-07-12,2,,,T13,HVAC
+T19,Rough-ins,Rough-in inspection,1,2027-07-15,2027-07-15,0,Y,,T16;T17;T18,Inspector
+T20,Close-in,Insulation and vapour barrier,3,2027-07-16,2027-07-20,0,Y,,T19;T15,Insulation crew
+T21,Close-in,Drywall,8,2027-07-21,2027-07-30,0,Y,,T20,Drywall crew
+T22,Finishes,Kitchen cabinets installed,5,2027-08-09,2027-08-13,0,Y,,T21,Cabinet maker
+T23,Finishes,Flooring,5,2027-08-09,2027-08-13,0,Y,,T21,Flooring crew
+T24,Finishes,Paint and trim,6,2027-08-16,2027-08-23,0,Y,,T22;T23,Finisher
+T25,Finishes,Final inspection,1,2027-08-24,2027-08-24,0,Y,,T24,Inspector
+T26,Finishes,Handover to owner,0,2027-08-24,2027-08-24,0,Y,Y,T25,PM

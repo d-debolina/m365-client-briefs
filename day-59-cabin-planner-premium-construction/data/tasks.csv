@@ -1,0 +1,53 @@
+project,id,phase,task,duration_days,predecessors,milestone,assignee_role
+Lakeview,T01,Pre-construction,Building permit approved,0,,Y,PM
+Lakeview,T02,Pre-construction,Site survey and layout,3,,,Surveyor
+Lakeview,T03,Pre-construction,Final drawings signed off,0,T02,Y,Owner
+Lakeview,T04,Site and foundation,Clearing and excavation,5,T01;T02,,Excavation crew
+Lakeview,T05,Site and foundation,Footings,4,T04,,Concrete crew
+Lakeview,T06,Site and foundation,Footing inspection,1,T05,,Inspector
+Lakeview,T07,Site and foundation,Foundation walls,6,T06,,Concrete crew
+Lakeview,T08,Site and foundation,Backfill and grading,2,T07,,Excavation crew
+Lakeview,T09,Framing,Floor framing,4,T08,,Framing crew
+Lakeview,T10,Framing,Wall framing,8,T09,,Framing crew
+Lakeview,T11,Framing,Roof truss delivery,15,T03,,Supplier
+Lakeview,T12,Framing,Roof trusses and sheathing,5,T10;T11,,Framing crew
+Lakeview,T13,Framing,Roofing,5,T12,,Roofer
+Lakeview,T14,Framing,Window and door delivery,30,T03,,Supplier
+Lakeview,T15,Framing,Windows and doors installed,4,T13;T14,,Framing crew
+Lakeview,T16,Rough-ins,Plumbing rough-in,5,T13,,Plumber
+Lakeview,T17,Rough-ins,Electrical rough-in,6,T13,,Electrician
+Lakeview,T18,Rough-ins,Heating and ventilation rough-in,4,T13,,HVAC
+Lakeview,T19,Rough-ins,Rough-in inspection,1,T16;T17;T18,,Inspector
+Lakeview,T20,Close-in,Insulation and vapour barrier,3,T19;T15,,Insulation crew
+Lakeview,T21,Close-in,Drywall,8,T20,,Drywall crew
+Lakeview,T22,Finishes,Kitchen cabinets installed,4,T21,,Cabinet maker
+Lakeview,T23,Finishes,Flooring,5,T21,,Flooring crew
+Lakeview,T24,Finishes,Paint and trim,6,T22;T23,,Finisher
+Lakeview,T25,Finishes,Final inspection,1,T24,,Inspector
+Lakeview,T26,Finishes,Handover to owner,0,T25,Y,PM
+Pinecrest,T01,Pre-construction,Building permit approved,0,,Y,PM
+Pinecrest,T02,Pre-construction,Site survey and layout,3,,,Surveyor
+Pinecrest,T03,Pre-construction,Final drawings signed off,0,T02,Y,Owner
+Pinecrest,T04,Site and foundation,Clearing and excavation,5,T01;T02,,Excavation crew
+Pinecrest,T05,Site and foundation,Footings,4,T04,,Concrete crew
+Pinecrest,T06,Site and foundation,Footing inspection,1,T05,,Inspector
+Pinecrest,T07,Site and foundation,Foundation walls,7,T06,,Concrete crew
+Pinecrest,T08,Site and foundation,Backfill and grading,2,T07,,Excavation crew
+Pinecrest,T09,Framing,Floor framing,4,T08,,Framing crew
+Pinecrest,T10,Framing,Wall framing,9,T09,,Framing crew
+Pinecrest,T11,Framing,Roof truss delivery,15,T03,,Supplier
+Pinecrest,T12,Framing,Roof trusses and sheathing,5,T10;T11,,Framing crew
+Pinecrest,T13,Framing,Roofing,5,T12,,Roofer
+Pinecrest,T14,Framing,Window and door delivery,25,T03,,Supplier
+Pinecrest,T15,Framing,Windows and doors installed,4,T13;T14,,Framing crew
+Pinecrest,T16,Rough-ins,Plumbing rough-in,5,T13,,Plumber
+Pinecrest,T17,Rough-ins,Electrical rough-in,6,T13,,Electrician
+Pinecrest,T18,Rough-ins,Heating and ventilation rough-in,4,T13,,HVAC
+Pinecrest,T19,Rough-ins,Rough-in inspection,1,T16;T17;T18,,Inspector
+Pinecrest,T20,Close-in,Insulation and vapour barrier,3,T19;T15,,Insulation crew
+Pinecrest,T21,Close-in,Drywall,8,T20,,Drywall crew
+Pinecrest,T22,Finishes,Kitchen cabinets installed,5,T21,,Cabinet maker
+Pinecrest,T23,Finishes,Flooring,5,T21,,Flooring crew
+Pinecrest,T24,Finishes,Paint and trim,6,T22;T23,,Finisher
+Pinecrest,T25,Finishes,Final inspection,1,T24,,Inspector
+Pinecrest,T26,Finishes,Handover to owner,0,T25,Y,PM

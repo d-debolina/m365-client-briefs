@@ -1,0 +1,10 @@
+name,role,email,type,gets
+Sam Rivera,Project manager (maintains both schedules),sam.rivera@northwind-cottages.example,Internal,Teams + Planner
+Alex Moreau,Site lead,alex.moreau@northwind-cottages.example,Internal,Teams + Planner
+Jordan Blake,Office and purchasing,jordan.blake@northwind-cottages.example,Internal,Teams
+Lakeview owner,Owner,lakeview.owner@gmail.example,External,Weekly email + decision reminders
+Pinecrest owner,Owner,pinecrest.owner@gmail.example,External,Weekly email + decision reminders
+Roofer,Trade,roofing@trade-one.example,External,Task reminders by email
+Electrician,Trade,office@spark-electric.example,External,Task reminders by email
+Plumber,Trade,jobs@flow-plumbing.example,External,Task reminders by email
+Architect,Designer,studio@pine-architects.example,External,Weekly email + shared drawings folder

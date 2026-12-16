@@ -1,0 +1,6 @@
+id,project,decision,owner,needed_by,blocks_task,status
+D01,Lakeview,Kitchen cabinet finish and hardware,Owner (Lakeview),2027-06-18,T22,Open
+D02,Lakeview,Exterior paint colour,Owner (Lakeview),2027-07-09,T24,Open
+D03,Pinecrest,Window grille pattern,Owner (Pinecrest),2027-05-10,T14,Decided
+D04,Pinecrest,Flooring material for main floor,Owner (Pinecrest),2027-07-02,T23,Open
+D05,Lakeview,Add a second bathroom fan circuit (change order),PM,2027-06-04,T17,Open
