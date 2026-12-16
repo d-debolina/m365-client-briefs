@@ -1,0 +1,13 @@
+upn,display_name,department,job_title,status
+avery.lin@fabrikam-health.example,Avery Lin,Management,Operations Director,Active
+blake.ortiz@fabrikam-health.example,Blake Ortiz,Intake,Intake Coordinator,Active
+casey.ng@fabrikam-health.example,Casey Ng,Intake,Intake Coordinator,Active
+dana.reyes@fabrikam-health.example,Dana Reyes,Intake,Intake Lead,Active
+eli.park@fabrikam-health.example,Eli Park,Billing,Billing Specialist,Active
+fern.adams@fabrikam-health.example,Fern Adams,Billing,Billing Lead,Active
+gray.okafor@fabrikam-health.example,Gray Okafor,Clinical Ops,Care Coordinator,Active
+hana.silva@fabrikam-health.example,Hana Silva,Clinical Ops,Clinical Ops Manager,Active
+ira.chen@fabrikam-health.example,Ira Chen,HR,HR Generalist,Active
+jo.malik@fabrikam-health.example,Jo Malik,IT,IT Administrator,Active
+kai.berg@fabrikam-health.example,Kai Berg,Clinical Ops,Care Coordinator,Leaver
+lee.santos@fabrikam-health.example,Lee Santos,Billing,Billing Specialist,Leaver

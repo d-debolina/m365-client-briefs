@@ -1,0 +1,15 @@
+site,entra_group,level
+Home,ROSTER-All-Staff,Read
+Home,ROSTER-Management-Members,Edit
+Policies,ROSTER-All-Staff,Read
+Policies,ROSTER-HR-Members,Edit
+Intake,ROSTER-Intake-Members,Edit
+Intake,ROSTER-Intake-Owners,Full Control
+Intake,ROSTER-Billing-Members,Read
+Billing,ROSTER-Billing-Members,Edit
+Billing,ROSTER-Billing-Owners,Full Control
+Billing,ROSTER-Management-Members,Read
+ClinicalOps,ROSTER-Clinical-Members,Edit
+ClinicalOps,ROSTER-Clinical-Owners,Full Control
+HR,ROSTER-HR-Members,Full Control
+Management,ROSTER-Management-Members,Full Control

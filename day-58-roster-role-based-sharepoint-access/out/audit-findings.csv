@@ -1,0 +1,46 @@
+rule,severity,location,principal,finding,target_site
+F01,High,Shared/Shared Documents,Everyone except external users,Everyone except external users has Edit,Home
+F08,Low,Shared/Shared Documents,Everyone except external users,Unique permissions below site level (broken inheritance),Home
+F04,Medium,Shared/Shared Documents/Intake,blake.ortiz@fabrikam-health.example,Direct user grant instead of a role group,Intake
+F08,Low,Shared/Shared Documents/Intake,blake.ortiz@fabrikam-health.example,Unique permissions below site level (broken inheritance),Intake
+F04,Medium,Shared/Shared Documents/Intake,casey.ng@fabrikam-health.example,Direct user grant instead of a role group,Intake
+F08,Low,Shared/Shared Documents/Intake,casey.ng@fabrikam-health.example,Unique permissions below site level (broken inheritance),Intake
+F02,High,Shared/Shared Documents/Intake/Referrals 2026.xlsx,link-0001,Anyone link (no sign-in) on Edit,Intake
+F08,Low,Shared/Shared Documents/Intake/Referrals 2026.xlsx,link-0001,Unique permissions below site level (broken inheritance),Intake
+F04,Medium,Shared/Shared Documents/Billing,eli.park@fabrikam-health.example,Direct user grant instead of a role group,Billing
+F08,Low,Shared/Shared Documents/Billing,eli.park@fabrikam-health.example,Unique permissions below site level (broken inheritance),Billing
+F05,High,Shared/Shared Documents/Billing,lee.santos@fabrikam-health.example,Leaver still has Edit,Billing
+F08,Low,Shared/Shared Documents/Billing,lee.santos@fabrikam-health.example,Unique permissions below site level (broken inheritance),Billing
+F03,High,Shared/Shared Documents/Billing/Claims Tracker.xlsx,link-0002,Organization-wide link on sensitive content,Billing
+F08,Low,Shared/Shared Documents/Billing/Claims Tracker.xlsx,link-0002,Unique permissions below site level (broken inheritance),Billing
+F04,Medium,Shared/Shared Documents/Clinical,gray.okafor@fabrikam-health.example,Direct user grant instead of a role group,ClinicalOps
+F08,Low,Shared/Shared Documents/Clinical,gray.okafor@fabrikam-health.example,Unique permissions below site level (broken inheritance),ClinicalOps
+F05,High,Shared/Shared Documents/Clinical,kai.berg@fabrikam-health.example,Leaver still has Edit,ClinicalOps
+F08,Low,Shared/Shared Documents/Clinical,kai.berg@fabrikam-health.example,Unique permissions below site level (broken inheritance),ClinicalOps
+F03,High,Shared/Shared Documents/Clinical/Care Plans,link-0003,Organization-wide link on sensitive content,ClinicalOps
+F08,Low,Shared/Shared Documents/Clinical/Care Plans,link-0003,Unique permissions below site level (broken inheritance),ClinicalOps
+F06,High,Shared/Shared Documents/Clinical/Care Plans/Discharge checklist.docx,partner@contoso-clinic.example,External guest on PHI,ClinicalOps
+F08,Low,Shared/Shared Documents/Clinical/Care Plans/Discharge checklist.docx,partner@contoso-clinic.example,Unique permissions below site level (broken inheritance),ClinicalOps
+F04,Medium,Shared/Shared Documents/HR,ira.chen@fabrikam-health.example,Direct user grant instead of a role group,HR
+F07,Medium,Shared/Shared Documents/HR,ira.chen@fabrikam-health.example,"Full Control given to a person, not an owners group",HR
+F08,Low,Shared/Shared Documents/HR,ira.chen@fabrikam-health.example,Unique permissions below site level (broken inheritance),HR
+F04,Medium,Shared/Shared Documents/HR,avery.lin@fabrikam-health.example,Direct user grant instead of a role group,HR
+F08,Low,Shared/Shared Documents/HR,avery.lin@fabrikam-health.example,Unique permissions below site level (broken inheritance),HR
+F03,High,Shared/Shared Documents/HR/Salaries 2026.xlsx,link-0004,Organization-wide link on sensitive content,HR
+F08,Low,Shared/Shared Documents/HR/Salaries 2026.xlsx,link-0004,Unique permissions below site level (broken inheritance),HR
+F04,Medium,Operations/Lists/Intake Tracker,dana.reyes@fabrikam-health.example,Direct user grant instead of a role group,Intake
+F07,Medium,Operations/Lists/Intake Tracker,dana.reyes@fabrikam-health.example,"Full Control given to a person, not an owners group",Intake
+F08,Low,Operations/Lists/Intake Tracker,dana.reyes@fabrikam-health.example,Unique permissions below site level (broken inheritance),Intake
+F04,Medium,Operations/Lists/Billing Follow-ups,fern.adams@fabrikam-health.example,Direct user grant instead of a role group,Billing
+F08,Low,Operations/Lists/Billing Follow-ups,fern.adams@fabrikam-health.example,Unique permissions below site level (broken inheritance),Billing
+F05,High,Operations/Lists/Billing Follow-ups,lee.santos@fabrikam-health.example,Leaver still has Edit,Billing
+F08,Low,Operations/Lists/Billing Follow-ups,lee.santos@fabrikam-health.example,Unique permissions below site level (broken inheritance),Billing
+F04,Medium,Operations/Lists/Staff Onboarding,ira.chen@fabrikam-health.example,Direct user grant instead of a role group,HR
+F08,Low,Operations/Lists/Staff Onboarding,ira.chen@fabrikam-health.example,Unique permissions below site level (broken inheritance),HR
+F04,Medium,Management/,avery.lin@fabrikam-health.example,Direct user grant instead of a role group,Management
+F07,Medium,Management/,avery.lin@fabrikam-health.example,"Full Control given to a person, not an owners group",Management
+F04,Medium,Management/,jo.malik@fabrikam-health.example,Direct user grant instead of a role group,Management
+F02,High,Management/Board,link-0005,Anyone link (no sign-in) on View,Management
+F08,Low,Management/Board,link-0005,Unique permissions below site level (broken inheritance),Management
+F05,High,Operations (Operations Members),kai.berg@fabrikam-health.example,Leaver still in a SharePoint group,Intake
+F05,High,Operations (Operations Members),lee.santos@fabrikam-health.example,Leaver still in a SharePoint group,Intake

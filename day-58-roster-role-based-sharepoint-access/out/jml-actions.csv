@@ -1,0 +1,16 @@
+effective_date,upn,event,action,group
+2027-02-01,mo.davies@fabrikam-health.example,Joiner,Add to group,ROSTER-All-Staff
+2027-02-01,mo.davies@fabrikam-health.example,Joiner,Add to group,ROSTER-Intake-Members
+2027-02-01,casey.ng@fabrikam-health.example,Mover,Add to group,ROSTER-Billing-Members
+2027-02-01,casey.ng@fabrikam-health.example,Mover,Remove from group,ROSTER-Intake-Members
+2027-02-01,kai.berg@fabrikam-health.example,Leaver,Block sign-in and revoke sessions,-
+2027-02-01,kai.berg@fabrikam-health.example,Leaver,Remove sharing links the person created,-
+2027-02-01,kai.berg@fabrikam-health.example,Leaver,Transfer OneDrive to manager,-
+2027-02-01,kai.berg@fabrikam-health.example,Leaver,Remove from any SharePoint groups (audit F05),-
+2027-02-01,lee.santos@fabrikam-health.example,Leaver,Block sign-in and revoke sessions,-
+2027-02-01,lee.santos@fabrikam-health.example,Leaver,Remove sharing links the person created,-
+2027-02-01,lee.santos@fabrikam-health.example,Leaver,Transfer OneDrive to manager,-
+2027-02-01,lee.santos@fabrikam-health.example,Leaver,Remove from any SharePoint groups (audit F05),-
+2027-02-03,nia.ross@fabrikam-health.example,Joiner,Add to group,ROSTER-All-Staff
+2027-02-03,nia.ross@fabrikam-health.example,Joiner,Add to group,ROSTER-Clinical-Members
+2027-02-03,nia.ross@fabrikam-health.example,Joiner,Add to group,ROSTER-Clinical-Owners

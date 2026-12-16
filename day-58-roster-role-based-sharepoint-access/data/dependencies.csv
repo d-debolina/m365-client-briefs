@@ -1,0 +1,7 @@
+item,type,current_location,target_location,owner,action
+Intake Tracker,SharePoint list,Operations/Lists/Intake Tracker,Intake/Lists/Intake Tracker,dana.reyes,Move list with ShareGate or re-create + copy; repoint flow
+New referral alert,Power Automate flow,Operations/Lists/Intake Tracker,Intake/Lists/Intake Tracker,dana.reyes,Update site URL in trigger (environment variable)
+Billing Follow-ups,SharePoint list,Operations/Lists/Billing Follow-ups,Billing/Lists/Billing Follow-ups,fern.adams,Move list; keep item IDs if flows use them
+Claims Tracker.xlsx,Excel file,Shared/Billing,Billing/Documents,fern.adams,Move file; update Power BI dataset source
+Weekly billing report,Power BI dataset,Shared/Billing/Claims Tracker.xlsx,Billing/Documents/Claims Tracker.xlsx,fern.adams,Change data source path; refresh
+Staff Onboarding,SharePoint list,Operations/Lists/Staff Onboarding,HR/Lists/Staff Onboarding,ira.chen,Becomes the joiner/leaver trigger list

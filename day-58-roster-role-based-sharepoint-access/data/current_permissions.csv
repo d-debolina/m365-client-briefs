@@ -1,0 +1,25 @@
+site,path,principal,principal_type,level,granted_via,link_scope
+Shared,/Shared Documents,Everyone except external users,EEEU,Edit,Direct,
+Shared,/Shared Documents/Intake,blake.ortiz@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Intake,casey.ng@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Intake/Referrals 2026.xlsx,link-0001,Link,Edit,SharingLink,Anyone
+Shared,/Shared Documents/Billing,eli.park@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Billing,lee.santos@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Billing/Claims Tracker.xlsx,link-0002,Link,Edit,SharingLink,Organization
+Shared,/Shared Documents/Clinical,gray.okafor@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Clinical,kai.berg@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/Clinical/Care Plans,link-0003,Link,View,SharingLink,Organization
+Shared,/Shared Documents/Clinical/Care Plans/Discharge checklist.docx,partner@contoso-clinic.example,Guest,View,SharingLink,Specific
+Shared,/Shared Documents/HR,ira.chen@fabrikam-health.example,User,Full Control,Direct,
+Shared,/Shared Documents/HR,avery.lin@fabrikam-health.example,User,Edit,Direct,
+Shared,/Shared Documents/HR/Salaries 2026.xlsx,link-0004,Link,View,SharingLink,Organization
+Operations,/Lists/Intake Tracker,Operations Members,SharePointGroup,Edit,Inherited,
+Operations,/Lists/Intake Tracker,dana.reyes@fabrikam-health.example,User,Full Control,Direct,
+Operations,/Lists/Billing Follow-ups,fern.adams@fabrikam-health.example,User,Edit,Direct,
+Operations,/Lists/Billing Follow-ups,lee.santos@fabrikam-health.example,User,Edit,Direct,
+Operations,/Lists/Staff Onboarding,ira.chen@fabrikam-health.example,User,Edit,Direct,
+Operations,/,Operations Members,SharePointGroup,Edit,Direct,
+Operations,/,Operations Visitors,SharePointGroup,Read,Direct,
+Management,/,avery.lin@fabrikam-health.example,User,Full Control,Direct,
+Management,/,jo.malik@fabrikam-health.example,User,Full Control,Direct,
+Management,/Board,link-0005,Link,View,SharingLink,Anyone

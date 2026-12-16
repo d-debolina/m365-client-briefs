@@ -1,0 +1,70 @@
+id,wave,action,target,detail,approver
+C001,0,Create Entra security group,ROSTER-All-Staff,10 members from role matrix,IT
+C002,0,Create Entra security group,ROSTER-Billing-Members,2 members from role matrix,IT
+C003,0,Create Entra security group,ROSTER-Billing-Owners,1 members from role matrix,IT
+C004,0,Create Entra security group,ROSTER-Clinical-Members,2 members from role matrix,IT
+C005,0,Create Entra security group,ROSTER-Clinical-Owners,1 members from role matrix,IT
+C006,0,Create Entra security group,ROSTER-HR-Members,1 members from role matrix,IT
+C007,0,Create Entra security group,ROSTER-IT-Admins,1 members from role matrix,IT
+C008,0,Create Entra security group,ROSTER-Intake-Members,3 members from role matrix,IT
+C009,0,Create Entra security group,ROSTER-Intake-Owners,1 members from role matrix,IT
+C010,0,Create Entra security group,ROSTER-Management-Members,1 members from role matrix,IT
+C011,0,Create site,Home,"Hub: news, quick links, navigation · label: General",Operations Director
+C012,0,Create site,Policies,Policies and procedures (read for everyone) · label: General,Operations Director
+C013,0,Create site,Intake,"Referrals, intake trackers · label: Confidential - PHI",Operations Director
+C014,0,Create site,Billing,"Claims, payer correspondence · label: Confidential - PHI",Operations Director
+C015,0,Create site,ClinicalOps,Care coordination documents · label: Highly confidential - PHI,Operations Director
+C016,0,Create site,HR,Personnel files · label: Highly confidential,Operations Director
+C017,0,Create site,Management,"Board packs, finance · label: Confidential",Operations Director
+C018,1,Remove access now,Shared/Shared Documents,Everyone except external users: Everyone except external users has Edit,Operations Director
+C019,1,Remove access now,Shared/Shared Documents/Intake/Referrals 2026.xlsx,link-0001: Anyone link (no sign-in) on Edit,Operations Director
+C020,1,Remove access now,Shared/Shared Documents/Billing,lee.santos@fabrikam-health.example: Leaver still has Edit,Operations Director
+C021,1,Remove access now,Shared/Shared Documents/Clinical,kai.berg@fabrikam-health.example: Leaver still has Edit,Operations Director
+C022,1,Remove access now,Operations/Lists/Billing Follow-ups,lee.santos@fabrikam-health.example: Leaver still has Edit,Operations Director
+C023,1,Remove access now,Management/Board,link-0005: Anyone link (no sign-in) on View,Operations Director
+C024,1,Remove access now,Operations (Operations Members),kai.berg@fabrikam-health.example: Leaver still in a SharePoint group,Operations Director
+C025,1,Remove access now,Operations (Operations Members),lee.santos@fabrikam-health.example: Leaver still in a SharePoint group,Operations Director
+C026,2,Move + repoint,Intake Tracker,Operations/Lists/Intake Tracker -> Intake/Lists/Intake Tracker: Move list with ShareGate or re-create + copy; repoint flow,dana.reyes
+C027,2,Move + repoint,New referral alert,Operations/Lists/Intake Tracker -> Intake/Lists/Intake Tracker: Update site URL in trigger (environment variable),dana.reyes
+C028,2,Move + repoint,Billing Follow-ups,Operations/Lists/Billing Follow-ups -> Billing/Lists/Billing Follow-ups: Move list; keep item IDs if flows use them,fern.adams
+C029,2,Move + repoint,Claims Tracker.xlsx,Shared/Billing -> Billing/Documents: Move file; update Power BI dataset source,fern.adams
+C030,2,Move + repoint,Weekly billing report,Shared/Billing/Claims Tracker.xlsx -> Billing/Documents/Claims Tracker.xlsx: Change data source path; refresh,fern.adams
+C031,2,Move + repoint,Staff Onboarding,Operations/Lists/Staff Onboarding -> HR/Lists/Staff Onboarding: Becomes the joiner/leaver trigger list,ira.chen
+C032,2,Grant group,Home,ROSTER-All-Staff = Read,Site owner
+C033,2,Grant group,Home,ROSTER-Management-Members = Edit,Site owner
+C034,2,Grant group,Policies,ROSTER-All-Staff = Read,Site owner
+C035,2,Grant group,Policies,ROSTER-HR-Members = Edit,Site owner
+C036,2,Grant group,Intake,ROSTER-Intake-Members = Edit,Site owner
+C037,2,Grant group,Intake,ROSTER-Intake-Owners = Full Control,Site owner
+C038,2,Grant group,Intake,ROSTER-Billing-Members = Read,Site owner
+C039,2,Grant group,Billing,ROSTER-Billing-Members = Edit,Site owner
+C040,2,Grant group,Billing,ROSTER-Billing-Owners = Full Control,Site owner
+C041,2,Grant group,Billing,ROSTER-Management-Members = Read,Site owner
+C042,2,Grant group,ClinicalOps,ROSTER-Clinical-Members = Edit,Site owner
+C043,2,Grant group,ClinicalOps,ROSTER-Clinical-Owners = Full Control,Site owner
+C044,2,Grant group,HR,ROSTER-HR-Members = Full Control,Site owner
+C045,2,Grant group,Management,ROSTER-Management-Members = Full Control,Site owner
+C046,3,Remove after move,Shared/Shared Documents/Intake,blake.ortiz@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C047,3,Remove after move,Shared/Shared Documents/Intake,casey.ng@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C048,3,Remove after move,Shared/Shared Documents/Billing,eli.park@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C049,3,Remove after move,Shared/Shared Documents/Billing/Claims Tracker.xlsx,link-0002: Organization-wide link on sensitive content,Site owner
+C050,3,Remove after move,Shared/Shared Documents/Clinical,gray.okafor@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C051,3,Remove after move,Shared/Shared Documents/Clinical/Care Plans,link-0003: Organization-wide link on sensitive content,Site owner
+C052,3,Remove after move,Shared/Shared Documents/Clinical/Care Plans/Discharge checklist.docx,partner@contoso-clinic.example: External guest on PHI,Site owner
+C053,3,Remove after move,Shared/Shared Documents/HR,ira.chen@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C054,3,Remove after move,Shared/Shared Documents/HR,"ira.chen@fabrikam-health.example: Full Control given to a person, not an owners group",Site owner
+C055,3,Remove after move,Shared/Shared Documents/HR,avery.lin@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C056,3,Remove after move,Shared/Shared Documents/HR/Salaries 2026.xlsx,link-0004: Organization-wide link on sensitive content,Site owner
+C057,3,Remove after move,Operations/Lists/Intake Tracker,dana.reyes@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C058,3,Remove after move,Operations/Lists/Intake Tracker,"dana.reyes@fabrikam-health.example: Full Control given to a person, not an owners group",Site owner
+C059,3,Remove after move,Operations/Lists/Billing Follow-ups,fern.adams@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C060,3,Remove after move,Operations/Lists/Staff Onboarding,ira.chen@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C061,3,Remove after move,Management/,avery.lin@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C062,3,Remove after move,Management/,"avery.lin@fabrikam-health.example: Full Control given to a person, not an owners group",Site owner
+C063,3,Remove after move,Management/,jo.malik@fabrikam-health.example: Direct user grant instead of a role group,Site owner
+C064,3,Restricted access control,Intake,Only ROSTER-Intake-Members (needs SharePoint Advanced Management),IT
+C065,3,Restricted access control,Billing,Only ROSTER-Billing-Members (needs SharePoint Advanced Management),IT
+C066,3,Restricted access control,ClinicalOps,Only ROSTER-Clinical-Members (needs SharePoint Advanced Management),IT
+C067,3,Restricted access control,HR,Only ROSTER-HR-Members (needs SharePoint Advanced Management),IT
+C068,3,Restricted access control,Management,Only ROSTER-Management-Members (needs SharePoint Advanced Management),IT
+C069,4,Site access review,All PHI sites,Owners confirm members every quarter,Site owners

@@ -1,0 +1,11 @@
+role,department,job_titles,entra_group
+All staff,*,*,ROSTER-All-Staff
+Intake staff,Intake,Intake Coordinator|Intake Lead,ROSTER-Intake-Members
+Intake lead,Intake,Intake Lead,ROSTER-Intake-Owners
+Billing staff,Billing,Billing Specialist|Billing Lead,ROSTER-Billing-Members
+Billing lead,Billing,Billing Lead,ROSTER-Billing-Owners
+Clinical staff,Clinical Ops,Care Coordinator|Clinical Ops Manager,ROSTER-Clinical-Members
+Clinical manager,Clinical Ops,Clinical Ops Manager,ROSTER-Clinical-Owners
+HR staff,HR,*,ROSTER-HR-Members
+Management,Management,*,ROSTER-Management-Members
+IT admin,IT,IT Administrator,ROSTER-IT-Admins

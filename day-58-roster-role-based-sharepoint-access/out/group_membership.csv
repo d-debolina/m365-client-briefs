@@ -1,0 +1,24 @@
+entra_group,member,because_role
+ROSTER-All-Staff,avery.lin@fabrikam-health.example,All staff
+ROSTER-All-Staff,blake.ortiz@fabrikam-health.example,All staff
+ROSTER-All-Staff,casey.ng@fabrikam-health.example,All staff
+ROSTER-All-Staff,dana.reyes@fabrikam-health.example,All staff
+ROSTER-All-Staff,eli.park@fabrikam-health.example,All staff
+ROSTER-All-Staff,fern.adams@fabrikam-health.example,All staff
+ROSTER-All-Staff,gray.okafor@fabrikam-health.example,All staff
+ROSTER-All-Staff,hana.silva@fabrikam-health.example,All staff
+ROSTER-All-Staff,ira.chen@fabrikam-health.example,All staff
+ROSTER-All-Staff,jo.malik@fabrikam-health.example,All staff
+ROSTER-Billing-Members,eli.park@fabrikam-health.example,Billing staff
+ROSTER-Billing-Members,fern.adams@fabrikam-health.example,Billing staff
+ROSTER-Billing-Owners,fern.adams@fabrikam-health.example,Billing lead
+ROSTER-Clinical-Members,gray.okafor@fabrikam-health.example,Clinical staff
+ROSTER-Clinical-Members,hana.silva@fabrikam-health.example,Clinical staff
+ROSTER-Clinical-Owners,hana.silva@fabrikam-health.example,Clinical manager
+ROSTER-HR-Members,ira.chen@fabrikam-health.example,HR staff
+ROSTER-IT-Admins,jo.malik@fabrikam-health.example,IT admin
+ROSTER-Intake-Members,blake.ortiz@fabrikam-health.example,Intake staff
+ROSTER-Intake-Members,casey.ng@fabrikam-health.example,Intake staff
+ROSTER-Intake-Members,dana.reyes@fabrikam-health.example,Intake staff
+ROSTER-Intake-Owners,dana.reyes@fabrikam-health.example,Intake lead
+ROSTER-Management-Members,avery.lin@fabrikam-health.example,Management

@@ -1,0 +1,6 @@
+effective_date,upn,display_name,event,department,job_title
+2027-02-01,mo.davies@fabrikam-health.example,Mo Davies,Joiner,Intake,Intake Coordinator
+2027-02-01,casey.ng@fabrikam-health.example,Casey Ng,Mover,Billing,Billing Specialist
+2027-02-01,kai.berg@fabrikam-health.example,Kai Berg,Leaver,Clinical Ops,Care Coordinator
+2027-02-01,lee.santos@fabrikam-health.example,Lee Santos,Leaver,Billing,Billing Specialist
+2027-02-03,nia.ross@fabrikam-health.example,Nia Ross,Joiner,Clinical Ops,Clinical Ops Manager

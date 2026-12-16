@@ -1,0 +1,72 @@
+user,status,site,before,after,change
+avery.lin@fabrikam-health.example,Active,Billing,Edit,Read,Lowered
+avery.lin@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+avery.lin@fabrikam-health.example,Active,HR,Edit,-,Removed
+avery.lin@fabrikam-health.example,Active,Home,Edit,Edit,Same
+avery.lin@fabrikam-health.example,Active,Intake,Read,-,Removed
+avery.lin@fabrikam-health.example,Active,Management,Full Control,Full Control,Same
+avery.lin@fabrikam-health.example,Active,Policies,-,Read,Gained
+blake.ortiz@fabrikam-health.example,Active,Billing,Edit,-,Removed
+blake.ortiz@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+blake.ortiz@fabrikam-health.example,Active,HR,Read,-,Removed
+blake.ortiz@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+blake.ortiz@fabrikam-health.example,Active,Intake,Edit,Edit,Same
+blake.ortiz@fabrikam-health.example,Active,Policies,-,Read,Gained
+casey.ng@fabrikam-health.example,Active,Billing,Edit,-,Removed
+casey.ng@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+casey.ng@fabrikam-health.example,Active,HR,Read,-,Removed
+casey.ng@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+casey.ng@fabrikam-health.example,Active,Intake,Edit,Edit,Same
+casey.ng@fabrikam-health.example,Active,Policies,-,Read,Gained
+dana.reyes@fabrikam-health.example,Active,Billing,Edit,-,Removed
+dana.reyes@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+dana.reyes@fabrikam-health.example,Active,HR,Read,-,Removed
+dana.reyes@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+dana.reyes@fabrikam-health.example,Active,Intake,Full Control,Full Control,Same
+dana.reyes@fabrikam-health.example,Active,Policies,-,Read,Gained
+eli.park@fabrikam-health.example,Active,Billing,Edit,Edit,Same
+eli.park@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+eli.park@fabrikam-health.example,Active,HR,Read,-,Removed
+eli.park@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+eli.park@fabrikam-health.example,Active,Intake,Edit,Read,Lowered
+eli.park@fabrikam-health.example,Active,Policies,-,Read,Gained
+fern.adams@fabrikam-health.example,Active,Billing,Edit,Full Control,Raised
+fern.adams@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+fern.adams@fabrikam-health.example,Active,HR,Read,-,Removed
+fern.adams@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+fern.adams@fabrikam-health.example,Active,Intake,Edit,Read,Lowered
+fern.adams@fabrikam-health.example,Active,Policies,-,Read,Gained
+gray.okafor@fabrikam-health.example,Active,Billing,Edit,-,Removed
+gray.okafor@fabrikam-health.example,Active,ClinicalOps,Edit,Edit,Same
+gray.okafor@fabrikam-health.example,Active,HR,Read,-,Removed
+gray.okafor@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+gray.okafor@fabrikam-health.example,Active,Intake,Edit,-,Removed
+gray.okafor@fabrikam-health.example,Active,Policies,-,Read,Gained
+hana.silva@fabrikam-health.example,Active,Billing,Edit,-,Removed
+hana.silva@fabrikam-health.example,Active,ClinicalOps,Read,Full Control,Raised
+hana.silva@fabrikam-health.example,Active,HR,Read,-,Removed
+hana.silva@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+hana.silva@fabrikam-health.example,Active,Intake,Read,-,Removed
+hana.silva@fabrikam-health.example,Active,Policies,-,Read,Gained
+ira.chen@fabrikam-health.example,Active,Billing,Edit,-,Removed
+ira.chen@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+ira.chen@fabrikam-health.example,Active,HR,Full Control,Full Control,Same
+ira.chen@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+ira.chen@fabrikam-health.example,Active,Intake,Edit,-,Removed
+ira.chen@fabrikam-health.example,Active,Policies,-,Edit,Gained
+jo.malik@fabrikam-health.example,Active,Billing,Edit,-,Removed
+jo.malik@fabrikam-health.example,Active,ClinicalOps,Read,-,Removed
+jo.malik@fabrikam-health.example,Active,HR,Read,-,Removed
+jo.malik@fabrikam-health.example,Active,Home,Edit,Read,Lowered
+jo.malik@fabrikam-health.example,Active,Management,Full Control,-,Removed
+jo.malik@fabrikam-health.example,Active,Policies,-,Read,Gained
+kai.berg@fabrikam-health.example,Leaver,Billing,Edit,-,Removed
+kai.berg@fabrikam-health.example,Leaver,ClinicalOps,Edit,-,Removed
+kai.berg@fabrikam-health.example,Leaver,HR,Read,-,Removed
+kai.berg@fabrikam-health.example,Leaver,Home,Edit,-,Removed
+kai.berg@fabrikam-health.example,Leaver,Intake,Edit,-,Removed
+lee.santos@fabrikam-health.example,Leaver,Billing,Edit,-,Removed
+lee.santos@fabrikam-health.example,Leaver,ClinicalOps,Read,-,Removed
+lee.santos@fabrikam-health.example,Leaver,HR,Read,-,Removed
+lee.santos@fabrikam-health.example,Leaver,Home,Edit,-,Removed
+lee.santos@fabrikam-health.example,Leaver,Intake,Edit,-,Removed

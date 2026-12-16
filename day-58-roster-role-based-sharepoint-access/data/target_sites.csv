@@ -1,0 +1,8 @@
+site,purpose,sensitivity,rac_group,owner_role
+Home,"Hub: news, quick links, navigation",General,,Management
+Policies,Policies and procedures (read for everyone),General,,HR staff
+Intake,"Referrals, intake trackers",Confidential - PHI,ROSTER-Intake-Members,Intake lead
+Billing,"Claims, payer correspondence",Confidential - PHI,ROSTER-Billing-Members,Billing lead
+ClinicalOps,Care coordination documents,Highly confidential - PHI,ROSTER-Clinical-Members,Clinical manager
+HR,Personnel files,Highly confidential,ROSTER-HR-Members,HR staff
+Management,"Board packs, finance",Confidential,ROSTER-Management-Members,Management
