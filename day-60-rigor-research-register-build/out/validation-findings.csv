@@ -1,0 +1,22 @@
+severity,where,rule,finding
+High,ResearchRegister › Portfolio - everything,R3 lookup threshold,13 lookup/person joins (limit 12) – the view will fail to load
+Medium,ResearchRegister › Archived,R4 index the filter column,"filters on ArchivedOn, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Awaiting approval,R4 index the filter column,"filters on ApprovalOutcome, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Closed this year,R4 index the filter column,"filters on ActualEnd, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Funded,R4 index the filter column,"filters on Funder, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Partnered,R4 index the filter column,"filters on LeadPartner, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Search by keyword,R4 index the filter column,"filters on Keywords, which isn't indexed – fine today, breaks past 5,000 items"
+Medium,ResearchRegister › Search by keyword,R4 contains filter,'contains' can't use an index; use search or a choice/tag column
+Low,Amendments › This year,R4 index the filter column,"filters on DecidedOn, which isn't indexed – fine today, breaks past 5,000 items"
+Low,DataPlans › Retention 10y+,R4 index the filter column,"filters on RetentionYears, which isn't indexed – fine today, breaks past 5,000 items"
+Low,FundingSources › Large awards,R4 index the filter column,"filters on Amount, which isn't indexed – fine today, breaks past 5,000 items"
+Low,FundingSources › No award number,R4 index the filter column,"filters on AwardNo, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Investigators › Co-investigators,R4 index the filter column,"filters on Role, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Investigators › Principal investigators,R4 index the filter column,"filters on Role, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Outputs › Missing link,R4 index the filter column,"filters on Doi, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Partners › Agreement missing,R4 index the filter column,"filters on AgreementSigned, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Partners › Industry,R4 index the filter column,"filters on PartnerType, which isn't indexed – fine today, breaks past 5,000 items"
+Low,Partners › Universities,R4 index the filter column,"filters on PartnerType, which isn't indexed – fine today, breaks past 5,000 items"
+Low,RisksIssues › Issues,R4 index the filter column,"filters on Kind, which isn't indexed – fine today, breaks past 5,000 items"
+Low,RisksIssues › Risks,R4 index the filter column,"filters on Kind, which isn't indexed – fine today, breaks past 5,000 items"
+Info,ResearchRegister,R10 confidentiality,"8 of 25 sample projects are Confidential. Item-level permissions work, but each one is a unique security scope (hard limit 50,000 per list; keep it in the low thousands). Propose a separate restricted library for confidential documents – needs written approval because it changes the approved design."

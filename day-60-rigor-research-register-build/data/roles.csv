@@ -1,0 +1,6 @@
+role,sharepoint_group,entra_group,register,supporting,library,confidential_items
+Research office admin,RIGOR Owners,sg-rigor-admins,Full control,Full control,Full control,Yes
+Research officer,RIGOR Officers,sg-rigor-officers,Edit,Edit,Edit,Yes
+Investigator,RIGOR Investigators,sg-rigor-investigators,Contribute (own items via view + flow),Contribute,Contribute,Own projects only
+Leadership,RIGOR Readers,sg-rigor-leadership,Read,Read,Read,No
+Freelance implementer,RIGOR Build (time-limited),sg-rigor-build-temp,Design (dev site only),Design (dev site only),None in production,No

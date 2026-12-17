@@ -1,0 +1,9 @@
+id,name,trigger,connectors,what_it_does,error_handling
+F01,Reference numbers,"When an item is created (Register, Ethics, Amendments)",SharePoint,Writes RES-/ETH-/AMD- reference from the item ID; creates the project folder set in the library,Try/Catch scope → Errors list + Teams post
+F02,New submission,When Status changes to Submitted,"SharePoint, Office 365 Outlook, Teams",Notifies the research office and the PI with a deep link,Try/Catch
+F03,Project approval,When Status changes to Under review,"Approvals, SharePoint","Two-stage approval (research office → department lead); writes outcome, approver and comments back",Try/Catch + 7-day timeout → escalation
+F04,Ethics expiry reminders,Recurrence 07:00 daily,"SharePoint, Office 365 Outlook","60/30/7-day reminders before EthicsExpiry, max one per stage (LastReminder, ReminderCount)",Try/Catch
+F05,Milestone reminders,Recurrence 07:15 daily,"SharePoint, Office 365 Outlook",Due-in-7-days and overdue digests per owner,Try/Catch
+F06,Status history,When an item is modified,SharePoint,"Appends status changes to a Status History list (who, when, from, to)",Try/Catch; trigger condition: Status changed
+F07,Closure checklist,When Status changes to Closing,"SharePoint, Planner",Creates closure tasks; blocks Closed until 09 Closure has the final report,Try/Catch
+F08,Flow health monitor,Recurrence hourly,"Power Automate Management, Teams",Lists failed runs of F01–F07 in the last hour and posts a summary,Itself alerts the admin mailbox on failure

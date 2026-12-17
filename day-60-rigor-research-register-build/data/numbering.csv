@@ -1,0 +1,4 @@
+list,pattern,example,set_by
+ResearchRegister,RES-{YYYY}-{ID:0000},RES-2027-0007,Flow F01 on item created (not a calculated column)
+EthicsReviews,ETH-{YYYY}-{ID:000},ETH-2027-012,Flow F01
+Amendments,AMD-{ParentRef}-{n:00},AMD-RES-2027-0007-02,Flow F01

@@ -1,0 +1,26 @@
+RefNo,Title,Status,Department,PI,Confidentiality,StartDate,RiskRating,EthicsExpiry
+RES-2027-0001,Synthetic study 01 – treatment in public health,Active,Public Health,Dr Chen Northwind,Internal,2027-10-05,Medium,2027-08-11
+RES-2027-0002,Synthetic study 02 – diagnostics in cardiology,Submitted,Cardiology,Dr Ada Contoso,Internal,2027-11-28,Medium,
+RES-2027-0003,Synthetic study 03 – prevention in cardiology,Approved,Cardiology,Dr Ada Contoso,Internal,2027-11-26,High,2027-03-05
+RES-2027-0004,Synthetic study 04 – diagnostics in public health,Closed,Public Health,Dr Chen Northwind,Confidential,2027-11-26,High,
+RES-2027-0005,Synthetic study 05 – workforce in mental health,Closed,Mental Health,Dr Gus Proseware,Internal,2027-01-20,Medium,
+RES-2027-0006,Synthetic study 06 – treatment in oncology,Draft,Oncology,Dr Ben Fabrikam,Internal,2027-10-08,High,
+RES-2027-0007,Synthetic study 07 – treatment in public health,Submitted,Public Health,Dr Chen Northwind,Internal,2027-04-05,High,
+RES-2027-0008,Synthetic study 08 – workforce in oncology,Closed,Oncology,Dr Ben Fabrikam,Internal,2027-11-04,Medium,
+RES-2027-0009,Synthetic study 09 – workforce in public health,Active,Public Health,Dr Chen Northwind,Confidential,2027-02-27,Low,2027-01-01
+RES-2027-0010,Synthetic study 10 – health services in mental health,Submitted,Mental Health,Dr Gus Proseware,Confidential,2027-02-06,Medium,
+RES-2027-0011,Synthetic study 11 – health services in mental health,Closing,Mental Health,Dr Gus Proseware,Confidential,2027-07-24,High,
+RES-2027-0012,Synthetic study 12 – treatment in nursing,Under review,Nursing,Hana Woodgrove RN,Internal,2027-06-23,Low,
+RES-2027-0013,Synthetic study 13 – health services in mental health,Closed,Mental Health,Dr Gus Proseware,Internal,2027-07-01,High,
+RES-2027-0014,Synthetic study 14 – workforce in oncology,Submitted,Oncology,Dr Ben Fabrikam,Internal,2027-04-14,High,
+RES-2027-0015,Synthetic study 15 – prevention in paediatrics,Draft,Paediatrics,Dr Dana Tailspin,Internal,2027-09-16,Low,
+RES-2027-0016,Synthetic study 16 – diagnostics in cardiology,Closed,Cardiology,Dr Ada Contoso,Internal,2027-11-25,Low,
+RES-2027-0017,Synthetic study 17 – diagnostics in public health,Active,Public Health,Dr Chen Northwind,Confidential,2027-08-05,Low,2027-08-11
+RES-2027-0018,Synthetic study 18 – treatment in nursing,Approved,Nursing,Hana Woodgrove RN,Internal,2027-01-11,Medium,2027-02-28
+RES-2027-0019,Synthetic study 19 – workforce in oncology,Active,Oncology,Dr Ben Fabrikam,Confidential,2027-06-08,High,2027-11-06
+RES-2027-0020,Synthetic study 20 – prevention in mental health,Active,Mental Health,Dr Gus Proseware,Internal,2027-05-25,Medium,2027-08-07
+RES-2027-0021,Synthetic study 21 – workforce in mental health,Active,Mental Health,Dr Gus Proseware,Internal,2027-12-07,Low,2027-11-05
+RES-2027-0022,Synthetic study 22 – health services in oncology,Submitted,Oncology,Dr Ben Fabrikam,Confidential,2027-01-18,Low,
+RES-2027-0023,Synthetic study 23 – workforce in nursing,Approved,Nursing,Hana Woodgrove RN,Internal,2027-09-27,Medium,2027-04-27
+RES-2027-0024,Synthetic study 24 – workforce in mental health,Active,Mental Health,Dr Gus Proseware,Confidential,2027-09-13,Medium,2027-01-10
+RES-2027-0025,Synthetic study 25 – health services in oncology,Closed,Oncology,Dr Ben Fabrikam,Internal,2027-06-12,High,

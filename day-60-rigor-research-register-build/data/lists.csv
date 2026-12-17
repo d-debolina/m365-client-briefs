@@ -1,0 +1,11 @@
+internal_name,title,kind,purpose
+ResearchRegister,Research Register,main,One row per research project
+Investigators,Investigators,supporting,Principal and co-investigators
+FundingSources,Funding Sources,supporting,"Funders, grants and award numbers"
+EthicsReviews,Ethics Reviews,supporting,"Ethics submissions, approvals and expiry dates"
+Partners,Research Partners,supporting,Universities and external partners
+Milestones,Milestones,supporting,Project milestones with due dates
+Outputs,Research Outputs,supporting,"Papers, reports, datasets, presentations"
+RisksIssues,Risks and Issues,supporting,Project risks and issues
+DataPlans,Data Management Plans,supporting,Where data lives and who may see it
+Amendments,Amendments,supporting,"Approved changes to scope, dates or budget"

@@ -1,0 +1,85 @@
+list,view,fields,filter,row_limit
+ResearchRegister,Status - Draft,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Draft,30
+ResearchRegister,Status - Submitted,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Submitted,30
+ResearchRegister,Status - Under review,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Under review,30
+ResearchRegister,Status - Approved,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Approved,30
+ResearchRegister,Status - Active,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Active,30
+ResearchRegister,Status - On hold,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=On hold,30
+ResearchRegister,Status - Closing,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Closing,30
+ResearchRegister,Status - Closed,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;SubmittedOn,Status=Closed,30
+ResearchRegister,Department - Cardiology,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Cardiology,30
+ResearchRegister,Department - Oncology,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Oncology,30
+ResearchRegister,Department - Public Health,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Public Health,30
+ResearchRegister,Department - Paediatrics,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Paediatrics,30
+ResearchRegister,Department - Mental Health,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Mental Health,30
+ResearchRegister,Department - Nursing,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;StartDate;EndDate,Department=Nursing,30
+ResearchRegister,My projects (PI),RefNo;Title;Status;Stage;PI;ResearchOfficer;Department,PI=[Me],30
+ResearchRegister,My projects (officer),RefNo;Title;Status;Stage;PI;ResearchOfficer;Department,ResearchOfficer=[Me],30
+ResearchRegister,Ethics expiring 60 days,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;EthicsRef;EthicsExpiry,EthicsExpiry<=[Today]+60,30
+ResearchRegister,Reviews due,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;NextReview,NextReview<=[Today]+30,30
+ResearchRegister,High risk,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;RiskRating,RiskRating=High,30
+ResearchRegister,Confidential,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;Confidentiality,Confidentiality=Confidential,30
+ResearchRegister,Funded,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;Funder;BudgetTotal;BudgetSpent,Funder<>'',30
+ResearchRegister,By portfolio year,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;PortfolioYear,PortfolioYear=[Current],30
+ResearchRegister,Partnered,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;LeadPartner,LeadPartner<>'',30
+ResearchRegister,Ending in 90 days,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;EndDate,EndDate<=[Today]+90,30
+ResearchRegister,Awaiting approval,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;ApprovalOutcome,ApprovalOutcome=Pending,30
+ResearchRegister,Portfolio - everything,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;CoInvestigators;Funder;EthicsRef;LeadPartner;DataPlan;ApprovedBy;PI.Department;Funder.AwardNo;EthicsRef.ExpiresOn;Created;Modified;Author;Editor,,100
+ResearchRegister,Search by keyword,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;Keywords,Keywords contains [Input],30
+ResearchRegister,All projects,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department,,30
+ResearchRegister,Closed this year,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;ActualEnd;ClosureReason,Status=Closed;ActualEnd>=[YearStart],30
+ResearchRegister,Archived,RefNo;Title;Status;Stage;PI;ResearchOfficer;Department;ArchivedOn,ArchivedOn<>'',30
+Investigators,All,Title;Person;Role;Department,,30
+Investigators,By department,Title;Person;Role;Department,,30
+Investigators,Principal investigators,Title;Person;Role;Department,Role=Principal,30
+Investigators,Co-investigators,Title;Person;Role;Department,Role=Co-investigator,30
+Investigators,Active,Title;Person;Role;Department,,30
+Investigators,Leadership,Title;Person;Role;Department,,30
+FundingSources,All,Title;AwardNo;Amount;Project,,30
+FundingSources,By project,Title;AwardNo;Amount;Project,,30
+FundingSources,Large awards,Title;AwardNo;Amount;Project,Amount>=100000,30
+FundingSources,No award number,Title;AwardNo;Amount;Project,AwardNo='',30
+FundingSources,Recent,Title;AwardNo;Amount;Project,,30
+FundingSources,Finance view,Title;AwardNo;Amount;Project,,30
+EthicsReviews,All,Title;Committee;Decision;ExpiresOn;Project,,30
+EthicsReviews,Pending,Title;Committee;Decision;ExpiresOn;Project,Decision=Pending,30
+EthicsReviews,Approved,Title;Committee;Decision;ExpiresOn;Project,Decision=Approved,30
+EthicsReviews,Expiring 60 days,Title;Committee;Decision;ExpiresOn;Project,ExpiresOn<=[Today]+60,30
+EthicsReviews,By committee,Title;Committee;Decision;ExpiresOn;Project,,30
+EthicsReviews,Expired,Title;Committee;Decision;ExpiresOn;Project,ExpiresOn<[Today],30
+Partners,All,Title;PartnerType;AgreementSigned,,30
+Partners,Universities,Title;PartnerType;AgreementSigned,PartnerType=University,30
+Partners,Industry,Title;PartnerType;AgreementSigned,PartnerType=Industry,30
+Partners,Agreement missing,Title;PartnerType;AgreementSigned,AgreementSigned=No,30
+Partners,By type,Title;PartnerType;AgreementSigned,,30
+Partners,Recent,Title;PartnerType;AgreementSigned,,30
+Milestones,All,Title;Project;DueDate;Done;Owner,,30
+Milestones,Due 30 days,Title;Project;DueDate;Done;Owner,DueDate<=[Today]+30;Done=No,30
+Milestones,Overdue,Title;Project;DueDate;Done;Owner,DueDate<[Today];Done=No,30
+Milestones,My milestones,Title;Project;DueDate;Done;Owner,Owner=[Me],30
+Milestones,Done,Title;Project;DueDate;Done;Owner,Done=Yes,30
+Milestones,By project,Title;Project;DueDate;Done;Owner,,30
+Outputs,All,Title;Project;OutputType;PublishedOn;Doi,,30
+Outputs,Papers,Title;Project;OutputType;PublishedOn;Doi,OutputType=Paper,30
+Outputs,Datasets,Title;Project;OutputType;PublishedOn;Doi,OutputType=Dataset,30
+Outputs,This year,Title;Project;OutputType;PublishedOn;Doi,PublishedOn>=[YearStart],30
+Outputs,By project,Title;Project;OutputType;PublishedOn;Doi,,30
+Outputs,Missing link,Title;Project;OutputType;PublishedOn;Doi,Doi='',30
+RisksIssues,All,Title;Project;Kind;Rating;Owner,,30
+RisksIssues,High,Title;Project;Kind;Rating;Owner,Rating=High,30
+RisksIssues,My items,Title;Project;Kind;Rating;Owner,Owner=[Me],30
+RisksIssues,Risks,Title;Project;Kind;Rating;Owner,Kind=Risk,30
+RisksIssues,Issues,Title;Project;Kind;Rating;Owner,Kind=Issue,30
+RisksIssues,By project,Title;Project;Kind;Rating;Owner,,30
+DataPlans,All,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,,30
+DataPlans,Personal data,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,ContainsPersonalData=Yes,30
+DataPlans,By storage,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,,30
+DataPlans,By project,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,,30
+DataPlans,Retention 10y+,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,RetentionYears>=10,30
+DataPlans,Recent,Title;Project;StorageLocation;ContainsPersonalData;RetentionYears,,30
+Amendments,All,Title;Project;AmendmentType;Decision;DecidedOn,,30
+Amendments,Pending,Title;Project;AmendmentType;Decision;DecidedOn,Decision=Pending,30
+Amendments,Approved,Title;Project;AmendmentType;Decision;DecidedOn,Decision=Approved,30
+Amendments,By type,Title;Project;AmendmentType;Decision;DecidedOn,,30
+Amendments,By project,Title;Project;AmendmentType;Decision;DecidedOn,,30
+Amendments,This year,Title;Project;AmendmentType;Decision;DecidedOn,DecidedOn>=[YearStart],30
