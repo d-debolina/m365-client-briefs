@@ -1,0 +1,8 @@
+recordingId,meetingType,rule,targetFolder,recordingFile,transcriptFile,transcriptNote,sizeMB,retentionLabel
+rec-m01,Client meeting,R1,/sites/ClientDelivery/Meeting Records/ACME/2027-02,2027-02-02 Monthly steering (recording).mp4,2027-02-02 Monthly steering (transcript).vtt,,380,Client records 7y
+rec-m02,Client meeting,R1,/sites/ClientDelivery/Meeting Records/ZEPHYR/2027-02,2027-02-03 Discovery workshop- data (recording).mp4,2027-02-03 Discovery workshop- data (transcript).vtt,,720,Client records 7y
+rec-m03,Board meeting,R2,/sites/Leadership/Board Recordings/2027/02,2027-02-04 Q1 board meeting (recording).mp4,2027-02-04 Q1 board meeting (transcript).vtt,,900,Board records 10y
+rec-m04,Training,R3,/sites/Academy/Training Library/2027,2027-02-05 Lists and flows 101 (recording).mp4,,no transcript – transcription was off,410,Training 3y
+rec-m05,Operations stand-up,R4,/sites/Operations/Stand-ups/2027-02,2027-02-08 Daily stand-up (recording).mp4,2027-02-08 Daily stand-up (transcript).vtt,,60,Operational 1y
+rec-m06,HR meeting,R5,/sites/HR/HR Meeting Records/2027/02,2027-02-08 Hiring panel calibration (recording).mp4,2027-02-08 Hiring panel calibration (transcript).vtt,,300,HR records 6y
+rec-m10,Training,R3,/sites/Academy/Training Library/2027,2027-02-11 Copilot prompts- part 2 (recording).mp4,2027-02-11 Copilot prompts- part 2 (transcript).vtt,,430,Training 3y

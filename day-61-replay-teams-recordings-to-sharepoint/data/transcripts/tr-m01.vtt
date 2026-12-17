@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:05.900
+<v Ava Fabrikam>Good morning everyone, let's start with the status of the data migration.</v>
+
+00:00:06.100 --> 00:00:09.400
+<v Ava Fabrikam>We moved the first two libraries last week.</v>
+
+00:00:10.000 --> 00:00:15.300
+<v Sam Acme>Thanks. Our main question is when the finance site moves.</v>
+
+00:00:15.800 --> 00:00:21.000
+<v Ava Fabrikam>Action for me: I'll send the finance cut-over date by Friday.</v>
+
+00:00:21.500 --> 00:00:24.000
+<v Sam Acme>Perfect, and we'll confirm the freeze window.</v>

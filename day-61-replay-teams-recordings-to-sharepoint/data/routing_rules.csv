@@ -1,0 +1,6 @@
+rule_id,field,pattern,meeting_type,site,library,folder_pattern,retention_label
+R1,subject_prefix,[CLIENT-,Client meeting,/sites/ClientDelivery,Meeting Records,{client}/{yyyy}-{mm},Client records 7y
+R2,subject_prefix,[BOARD],Board meeting,/sites/Leadership,Board Recordings,{yyyy}/{mm},Board records 10y
+R3,subject_prefix,[TRAIN],Training,/sites/Academy,Training Library,{yyyy},Training 3y
+R4,subject_prefix,[OPS],Operations stand-up,/sites/Operations,Stand-ups,{yyyy}-{mm},Operational 1y
+R5,organizer_group,HR,HR meeting,/sites/HR,HR Meeting Records,{yyyy}/{mm},HR records 6y

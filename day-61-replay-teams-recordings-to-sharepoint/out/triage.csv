@@ -1,0 +1,4 @@
+recordingId,subject,organizerId,reason,action
+rec-m07,Quick sync about invoices,user-04,no routing rule matched,post to Teams triage channel; organiser picks a type
+rec-m01,[CLIENT-ACME] Monthly steering,user-01,duplicate notification – already copied (idempotency check on recordingId),ignore
+rec-m09,[BOARD] Remuneration subcommittee,user-02,private channel meeting – the per-user getAllRecordings subscription doesn't cover it,owner files it manually

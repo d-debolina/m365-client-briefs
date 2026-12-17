@@ -1,0 +1,112 @@
+[
+  {
+    "notificationId": "n-m01",
+    "meetingId": "MSom01-fictional",
+    "organizerId": "user-01",
+    "subject": "[CLIENT-ACME] Monthly steering",
+    "startDateTime": "2027-02-02T09:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m01",
+    "sizeMB": 380,
+    "transcriptId": "tr-m01"
+  },
+  {
+    "notificationId": "n-m02",
+    "meetingId": "MSom02-fictional",
+    "organizerId": "user-01",
+    "subject": "[CLIENT-ZEPHYR] Discovery workshop: data",
+    "startDateTime": "2027-02-03T13:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m02",
+    "sizeMB": 720,
+    "transcriptId": "tr-m02"
+  },
+  {
+    "notificationId": "n-m03",
+    "meetingId": "MSom03-fictional",
+    "organizerId": "user-02",
+    "subject": "[BOARD] Q1 board meeting",
+    "startDateTime": "2027-02-04T15:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m03",
+    "sizeMB": 900,
+    "transcriptId": "tr-m03"
+  },
+  {
+    "notificationId": "n-m04",
+    "meetingId": "MSom04-fictional",
+    "organizerId": "user-05",
+    "subject": "[TRAIN] Lists and flows 101",
+    "startDateTime": "2027-02-05T10:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m04",
+    "sizeMB": 410,
+    "transcriptId": null
+  },
+  {
+    "notificationId": "n-m05",
+    "meetingId": "MSom05-fictional",
+    "organizerId": "user-04",
+    "subject": "[OPS] Daily stand-up",
+    "startDateTime": "2027-02-08T08:30:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m05",
+    "sizeMB": 60,
+    "transcriptId": "tr-m05"
+  },
+  {
+    "notificationId": "n-m06",
+    "meetingId": "MSom06-fictional",
+    "organizerId": "user-03",
+    "subject": "Hiring panel calibration",
+    "startDateTime": "2027-02-08T11:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m06",
+    "sizeMB": 300,
+    "transcriptId": "tr-m06"
+  },
+  {
+    "notificationId": "n-m07",
+    "meetingId": "MSom07-fictional",
+    "organizerId": "user-04",
+    "subject": "Quick sync about invoices",
+    "startDateTime": "2027-02-09T16:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m07",
+    "sizeMB": 45,
+    "transcriptId": "tr-m07"
+  },
+  {
+    "notificationId": "n-m08",
+    "meetingId": "MSom01-fictional",
+    "organizerId": "user-01",
+    "subject": "[CLIENT-ACME] Monthly steering",
+    "startDateTime": "2027-02-02T09:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m01",
+    "sizeMB": 380,
+    "transcriptId": "tr-m01"
+  },
+  {
+    "notificationId": "n-m09",
+    "meetingId": "MSom09-fictional",
+    "organizerId": "user-02",
+    "subject": "[BOARD] Remuneration subcommittee",
+    "startDateTime": "2027-02-10T15:00:00Z",
+    "meetingKind": "private_channel",
+    "recordingId": "rec-m09",
+    "sizeMB": 500,
+    "transcriptId": "tr-m09"
+  },
+  {
+    "notificationId": "n-m10",
+    "meetingId": "MSom10-fictional",
+    "organizerId": "user-05",
+    "subject": "[TRAIN] Copilot prompts: part 2",
+    "startDateTime": "2027-02-11T10:00:00Z",
+    "meetingKind": "scheduled",
+    "recordingId": "rec-m10",
+    "sizeMB": 430,
+    "transcriptId": "tr-m10"
+  }
+]
