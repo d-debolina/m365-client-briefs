@@ -1,0 +1,44 @@
+[
+  {
+    "id": "m1",
+    "mailbox": "followup@contoso-homes.example",
+    "from": "postmaster@example.net",
+    "subject": "Undeliverable: A home that fits your search",
+    "body": "Delivery has failed to these recipients: ella.litware13@example.net. Remote server returned 550 5.1.1 user unknown"
+  },
+  {
+    "id": "m2",
+    "mailbox": "buyers@contoso-homes.example",
+    "from": "priya.woodgrove4@example.net",
+    "subject": "RE: A home that fits your search",
+    "body": "Yes please, can we view it on the weekend?"
+  },
+  {
+    "id": "m3",
+    "mailbox": "followup@contoso-homes.example",
+    "from": "MAILER-DAEMON@example.org",
+    "subject": "Mail delivery failed: returning message to sender",
+    "body": "This message was created automatically. 552 5.2.2 mailbox full: ines.wingtip8@example.net"
+  },
+  {
+    "id": "m4",
+    "mailbox": "sellers@contoso-homes.example",
+    "from": "tomas.fabrikam9@example.net",
+    "subject": "Out of office",
+    "body": "I am away until the 20th. Automatic reply."
+  },
+  {
+    "id": "m5",
+    "mailbox": "followup@contoso-homes.example",
+    "from": "postmaster@example.com",
+    "subject": "Delivery delayed: Your valuation",
+    "body": "Delivery to aiko.northwind10@example.net is delayed. 451 4.4.7 will retry"
+  },
+  {
+    "id": "m6",
+    "mailbox": "listings@contoso-homes.example",
+    "from": "zara.proseware15@example.net",
+    "subject": "Unsubscribe",
+    "body": "Please stop sending me listing alerts."
+  }
+]

@@ -1,0 +1,4 @@
+step,day_offset,send_from,template
+1,0,segment mailbox,first-touch
+2,4,followup@contoso-homes.example,follow-up-1
+3,11,followup@contoso-homes.example,follow-up-2

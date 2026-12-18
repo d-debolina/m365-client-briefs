@@ -1,0 +1,6 @@
+address,type,licence,send_as_granted_to,purpose,sign_in_blocked,size_gb
+maya.lee@contoso-homes.example,UserMailbox,Exchange Online (Plan 1),,Broker's own mailbox; the only signed-in identity,no,3.2
+listings@contoso-homes.example,SharedMailbox,,maya.lee@contoso-homes.example,New listing announcements to opted-in contacts,yes,0.4
+buyers@contoso-homes.example,SharedMailbox,,maya.lee@contoso-homes.example,Buyer enquiries and first replies,yes,0.6
+sellers@contoso-homes.example,SharedMailbox,,maya.lee@contoso-homes.example,Valuation requests from sellers,yes,0.5
+followup@contoso-homes.example,SharedMailbox,,maya.lee@contoso-homes.example,"Follow-ups, replies and bounce watch",yes,0.2

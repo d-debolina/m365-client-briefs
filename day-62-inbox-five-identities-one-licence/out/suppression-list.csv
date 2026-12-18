@@ -1,0 +1,4 @@
+address,reason,found_in
+ella.litware13@example.net,hard-bounce,followup@contoso-homes.example
+ines.wingtip8@example.net,hard-bounce,followup@contoso-homes.example
+zara.proseware15@example.net,unsubscribe,listings@contoso-homes.example

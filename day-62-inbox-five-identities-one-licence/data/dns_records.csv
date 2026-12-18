@@ -1,0 +1,7 @@
+type,host,value,note
+MX,@,contoso-homes-example.mail.protection.outlook.com,priority 0; copy the exact value from the admin centre
+TXT,@,v=spf1 include:spf.protection.outlook.com -all,one SPF record only
+CNAME,autodiscover,autodiscover.outlook.com,Outlook set-up
+CNAME,selector1._domainkey,selector1-contoso-homes-example._domainkey.contosohomes.n-v1.dkim.mail.microsoft,copy from Get-DkimSigningConfig
+CNAME,selector2._domainkey,selector2-contoso-homes-example._domainkey.contosohomes.n-v1.dkim.mail.microsoft,copy from Get-DkimSigningConfig
+TXT,_dmarc,v=DMARC1; p=none; pct=100; rua=mailto:dmarc@contoso-homes.example,"start at p=none, move to quarantine, then reject"
