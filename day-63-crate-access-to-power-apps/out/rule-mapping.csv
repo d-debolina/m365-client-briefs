@@ -1,0 +1,8 @@
+where,rule,power_platform_home
+frmOrderEntry.BeforeUpdate,Block save if customer's open order total + this order > CreditLimit,Power Fx on the order-entry custom page + a server-side check (business rule or plug-in) so other channels can't bypass it
+frmOrderEntry.OrderNo_DefaultValue,"OrderNo = 'ORD-' & Format(DMax(OrderID)+1,'000000')",Dataverse autonumber column ORD-{SEQNUM:6}; seed it above the highest Access number in every environment
+frmOrderEntry.Qty_AfterUpdate,Warn if Qty > StockOnHand,Power Fx warning on the custom page (Qty > stock)
+frmShippingQueue.cmdShip_Click,"Set Status='Shipped', create tblShipments row, reduce StockOnHand","Cloud flow (or Dataverse function) triggered by Status = Shipped: create Shipment, reduce stock"
+frmShippingQueue.cmdShip_Click,Print rptPackingSlip,Word template + 'Populate a Microsoft Word template' (premium) or a Power BI paginated report
+mcrNightly (macro),Run qryCloseOldOrders,Scheduled cloud flow: cancel New orders older than 90 days
+frmOrderEntry.Status_BeforeUpdate,Shipped orders cannot go back to New,Dataverse business rule / status reason transitions

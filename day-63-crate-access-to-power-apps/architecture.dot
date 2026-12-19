@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 63 · CRATE — Catalogue, Rebuild, Apps, Transfer, Exit</b><br/><font point-size="13" color="#6B7280">Replacing an Access order database with Dataverse, a model-driven app and a custom page<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  office [label=<<b>Order desk</b><br/><font point-size="10">back office</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  ware [label=<<b>Warehouse</b><br/><font point-size="10">shipping queue</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_old { label=<<b>Before: Access (read-only after cut-over)</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  accdb [label=<<b>FabrikamOrders.accdb</b><br/><font point-size="10">5 tables · 4 queries · 7 VBA rules</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  crate [label=<<b>crate.py pre-flight</b><br/><font point-size="10">types · rules · data checks</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform environment (managed)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  dv [label=<<b>Dataverse</b><br/><font point-size="10">Customer · Product · Order<br/>Order line · Shipment<br/>alternate keys · ORD-{SEQNUM:6}</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  mda [label=<<b>Model-driven app</b><br/><font point-size="10">customers · products · orders</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  cp [label=<<b>Custom page</b><br/><font point-size="10">fast order entry (Power Fx)</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  br [label=<<b>Business rules</b><br/><font point-size="10">status transitions</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  flow [label=<<b>Cloud flows</b><br/><font point-size="10">on Shipped · nightly cancel</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  df [label=<<b>Dataflow / CSV import</b><br/><font point-size="10">upsert on alternate keys</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  word [label=<<b>Word template</b><br/><font point-size="10">packing slip (premium action)</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sp [label=<<b>SharePoint</b><br/><font point-size="10">packing slip PDFs</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  bi [label=<<b>Power BI</b><br/><font point-size="10">monthly sales (was crosstab)</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  accdb -> crate [label="export schema + CSV"];
+  crate -> df [label="clean load files"]; df -> dv;
+  office -> mda; office -> cp; mda -> dv; cp -> dv [label="credit-limit check"];
+  br -> dv [style=dotted]; dv -> flow [label="Status = Shipped"]; ware -> mda [label="ship"];
+  flow -> word; word -> sp; dv -> bi [style=dotted];
+}

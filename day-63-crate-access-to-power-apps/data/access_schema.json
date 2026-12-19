@@ -1,0 +1,245 @@
+{
+  "database": "FabrikamOrders.accdb",
+  "size_mb": 612,
+  "tables": {
+    "tblCustomers": [
+      [
+        "CustomerID",
+        "AutoNumber",
+        "pk"
+      ],
+      [
+        "CustomerCode",
+        "Short Text(10)",
+        "unique index"
+      ],
+      [
+        "CompanyName",
+        "Short Text(120)",
+        ""
+      ],
+      [
+        "Email",
+        "Short Text(120)",
+        ""
+      ],
+      [
+        "CreditLimit",
+        "Currency",
+        ""
+      ],
+      [
+        "Logo",
+        "OLE Object",
+        ""
+      ],
+      [
+        "Notes",
+        "Long Text (Rich Text)",
+        ""
+      ]
+    ],
+    "tblProducts": [
+      [
+        "ProductID",
+        "AutoNumber",
+        "pk"
+      ],
+      [
+        "SKU",
+        "Short Text(20)",
+        "unique index"
+      ],
+      [
+        "ProductName",
+        "Short Text(120)",
+        ""
+      ],
+      [
+        "UnitPrice",
+        "Currency",
+        ""
+      ],
+      [
+        "WeightKg",
+        "Number (Double)",
+        ""
+      ],
+      [
+        "StockOnHand",
+        "Number (Long Integer)",
+        ""
+      ],
+      [
+        "Barcode",
+        "Large Number",
+        ""
+      ],
+      [
+        "Datasheet",
+        "Attachment",
+        ""
+      ]
+    ],
+    "tblOrders": [
+      [
+        "OrderID",
+        "AutoNumber",
+        "pk"
+      ],
+      [
+        "OrderNo",
+        "Short Text(12)",
+        "unique index"
+      ],
+      [
+        "CustomerID",
+        "Number (Long Integer)",
+        "fk tblCustomers"
+      ],
+      [
+        "OrderDate",
+        "Date/Time",
+        ""
+      ],
+      [
+        "Status",
+        "Short Text(20)",
+        "lookup list: New;Picking;Shipped;Cancelled"
+      ],
+      [
+        "OrderTotal",
+        "Calculated",
+        "Sum of lines (stored)"
+      ],
+      [
+        "Tags",
+        "Multi-value lookup",
+        "Rush;Fragile;Export"
+      ]
+    ],
+    "tblOrderLines": [
+      [
+        "LineID",
+        "AutoNumber",
+        "pk"
+      ],
+      [
+        "OrderID",
+        "Number (Long Integer)",
+        "fk tblOrders"
+      ],
+      [
+        "ProductID",
+        "Number (Long Integer)",
+        "fk tblProducts"
+      ],
+      [
+        "Qty",
+        "Number (Integer)",
+        ""
+      ],
+      [
+        "UnitPrice",
+        "Currency",
+        ""
+      ],
+      [
+        "DiscountPct",
+        "Number (Double)",
+        ""
+      ]
+    ],
+    "tblShipments": [
+      [
+        "ShipmentID",
+        "AutoNumber",
+        "pk"
+      ],
+      [
+        "OrderID",
+        "Number (Long Integer)",
+        "fk tblOrders"
+      ],
+      [
+        "Carrier",
+        "Short Text(40)",
+        ""
+      ],
+      [
+        "TrackingNo",
+        "Short Text(40)",
+        ""
+      ],
+      [
+        "ShippedOn",
+        "Date/Time",
+        ""
+      ]
+    ]
+  },
+  "queries": [
+    {
+      "name": "qryOpenOrders",
+      "type": "select",
+      "sql": "SELECT * FROM tblOrders WHERE Status IN ('New','Picking')"
+    },
+    {
+      "name": "qryLowStock",
+      "type": "select",
+      "sql": "SELECT * FROM tblProducts WHERE StockOnHand < 20"
+    },
+    {
+      "name": "qryCloseOldOrders",
+      "type": "update",
+      "sql": "UPDATE tblOrders SET Status='Cancelled' WHERE Status='New' AND OrderDate < Date()-90"
+    },
+    {
+      "name": "qryMonthlySales",
+      "type": "crosstab",
+      "sql": "TRANSFORM Sum(OrderTotal) ..."
+    }
+  ],
+  "forms": [
+    "frmOrderEntry",
+    "frmCustomer",
+    "frmShippingQueue",
+    "frmProducts",
+    "frmSwitchboard"
+  ],
+  "reports": [
+    "rptPackingSlip",
+    "rptInvoice",
+    "rptMonthlySales"
+  ],
+  "vba_rules": [
+    {
+      "where": "frmOrderEntry.BeforeUpdate",
+      "rule": "Block save if customer's open order total + this order > CreditLimit"
+    },
+    {
+      "where": "frmOrderEntry.OrderNo_DefaultValue",
+      "rule": "OrderNo = 'ORD-' & Format(DMax(OrderID)+1,'000000')"
+    },
+    {
+      "where": "frmOrderEntry.Qty_AfterUpdate",
+      "rule": "Warn if Qty > StockOnHand"
+    },
+    {
+      "where": "frmShippingQueue.cmdShip_Click",
+      "rule": "Set Status='Shipped', create tblShipments row, reduce StockOnHand"
+    },
+    {
+      "where": "frmShippingQueue.cmdShip_Click",
+      "rule": "Print rptPackingSlip"
+    },
+    {
+      "where": "mcrNightly (macro)",
+      "rule": "Run qryCloseOldOrders"
+    },
+    {
+      "where": "frmOrderEntry.Status_BeforeUpdate",
+      "rule": "Shipped orders cannot go back to New"
+    }
+  ]
+}

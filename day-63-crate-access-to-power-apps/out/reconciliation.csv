@@ -1,0 +1,11 @@
+check,expected_in_dataverse
+customers,20
+products (loadable),14
+orders,120
+order lines (valid),319
+shipments,84
+order value from lines,186362.68
+orders Cancelled,5
+orders New,18
+orders Picking,13
+orders Shipped,84

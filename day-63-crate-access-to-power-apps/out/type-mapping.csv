@@ -1,0 +1,34 @@
+table,column,access_type,dataverse_type,severity,note
+tblCustomers,CustomerID,AutoNumber,(not migrated as data) keep old ID in a Whole Number + alternate key,info,Use a Dataverse autonumber column for new numbers
+tblCustomers,CustomerCode,Short Text(10),Single line of text,warn,Unique index doesn't become an alternate key – create the key yourself
+tblCustomers,CompanyName,Short Text(120),Single line of text,ok,
+tblCustomers,Email,Short Text(120),Single line of text,ok,
+tblCustomers,CreditLimit,Currency,Currency,ok,
+tblCustomers,Logo,OLE Object,(not migrated),block,OLE Object isn't migrated; save images as files and use an Image/File column
+tblCustomers,Notes,Long Text (Rich Text),(not migrated),block,Rich Text isn't migrated; convert to plain Long Text first
+tblProducts,ProductID,AutoNumber,(not migrated as data) keep old ID in a Whole Number + alternate key,info,Use a Dataverse autonumber column for new numbers
+tblProducts,SKU,Short Text(20),Single line of text,warn,Unique index doesn't become an alternate key – create the key yourself
+tblProducts,ProductName,Short Text(120),Single line of text,ok,
+tblProducts,UnitPrice,Currency,Currency,ok,
+tblProducts,WeightKg,Number (Double),Float,warn,Max 5 decimals and ±100 bn; convert to Decimal first for up to 10 decimals
+tblProducts,StockOnHand,Number (Long Integer),Whole Number,ok,
+tblProducts,Barcode,Large Number,BigInt,warn,BigInt can't be shown in the Power Apps UI; store as text if users need to see it
+tblProducts,Datasheet,Attachment,File,warn,One attachment per File column
+tblOrders,OrderID,AutoNumber,(not migrated as data) keep old ID in a Whole Number + alternate key,info,Use a Dataverse autonumber column for new numbers
+tblOrders,OrderNo,Short Text(12),Single line of text,warn,Unique index doesn't become an alternate key – create the key yourself
+tblOrders,CustomerID,Number (Long Integer),Whole Number,ok,
+tblOrders,OrderDate,Date/Time,Date and Time,ok,
+tblOrders,Status,Short Text(20),Single line of text,ok,
+tblOrders,OrderTotal,Calculated,(last value only),warn,Arrives as a static value; rebuild as a formula or rollup column
+tblOrders,Tags,Multi-value lookup,Choices,warn,Needs a manual prep step; only single-column multi-value lookups are supported
+tblOrderLines,LineID,AutoNumber,(not migrated as data) keep old ID in a Whole Number + alternate key,info,Use a Dataverse autonumber column for new numbers
+tblOrderLines,OrderID,Number (Long Integer),Whole Number,ok,
+tblOrderLines,ProductID,Number (Long Integer),Whole Number,ok,
+tblOrderLines,Qty,Number (Integer),Whole Number,ok,
+tblOrderLines,UnitPrice,Currency,Currency,ok,
+tblOrderLines,DiscountPct,Number (Double),Float,warn,Max 5 decimals and ±100 bn; convert to Decimal first for up to 10 decimals
+tblShipments,ShipmentID,AutoNumber,(not migrated as data) keep old ID in a Whole Number + alternate key,info,Use a Dataverse autonumber column for new numbers
+tblShipments,OrderID,Number (Long Integer),Whole Number,ok,
+tblShipments,Carrier,Short Text(40),Single line of text,ok,
+tblShipments,TrackingNo,Short Text(40),Single line of text,ok,
+tblShipments,ShippedOn,Date/Time,Date and Time,ok,
