@@ -1,0 +1,58 @@
+{
+  "value": [
+    {
+      "id": "g-01",
+      "displayName": "Bridge Project \u2013 Fabrikam JV",
+      "mailNickname": "bridgejv",
+      "resourceProvisioningOptions": [
+        "Team"
+      ]
+    },
+    {
+      "id": "g-02",
+      "displayName": "Finance Close",
+      "mailNickname": "fincl",
+      "resourceProvisioningOptions": [
+        "Team"
+      ]
+    },
+    {
+      "id": "g-03",
+      "displayName": "All Staff Distribution",
+      "mailNickname": "allstaff",
+      "resourceProvisioningOptions": []
+    },
+    {
+      "id": "g-04",
+      "displayName": "Supplier Onboarding",
+      "mailNickname": "supponb",
+      "resourceProvisioningOptions": [
+        "Team"
+      ]
+    },
+    {
+      "id": "g-05",
+      "displayName": "Legal Matter 7",
+      "mailNickname": "legal7",
+      "resourceProvisioningOptions": [
+        "Team"
+      ]
+    },
+    {
+      "id": "g-06",
+      "displayName": "Old Pilot Team",
+      "@removed": {
+        "reason": "deleted"
+      }
+    },
+    {
+      "id": "g-07",
+      "displayName": "Audit Room 2026",
+      "mailNickname": "audit26",
+      "resourceProvisioningOptions": [
+        "Team"
+      ]
+    }
+  ],
+  "@odata.deltaLink": "https://graph.microsoft.com/v1.0/groups/delta?$deltatoken=SAMPLE-TOKEN-2"
+}

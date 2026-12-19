@@ -1,0 +1,18 @@
+RunId,Runbook,Target,Action,Detail
+run-20261219T0600,GuestProvisioning,j.okafor@fabrikam.example,invite,Invitation created (no email; sponsor sends the redeem link)
+run-20261219T0600,GuestProvisioning,m.rossi@fabrikam.example,invite,Invitation created (no email; sponsor sends the redeem link)
+run-20261219T0600,GuestProvisioning,sam@gmail.example,reject,Domain gmail.example is restricted
+run-20261219T0600,GuestProvisioning,p.nair@adatum.example,existing,"Already in directory (Guest) – no invitation, GAL set"
+run-20261219T0600,GuestProvisioning,k.berg@northwind.example,reject,Domain northwind.example is restricted
+run-20261219T0600,GuestProvisioning,not-an-email,reject,Not a valid email address
+run-20261219T0600,GuestProvisioning,j.okafor@fabrikam.example,skip,Same guest requested earlier in this run
+run-20261219T0600,GuestProvisioning,t.ng@tailspin.example,invite,Invitation created (no email; sponsor sends the redeem link)
+run-20261219T0600,GuestProvisioning,e.chen@woodgrove.example,hold,No sponsor – every guest needs an internal owner
+run-20261219T0600,GuestProvisioning,tailspin.example,allow-list add,"Approved in Domain Rules, missing from Entra allow list"
+run-20261219T0600,IBAlignment,Bridge Project – Fabrikam JV,change,site IB Implicit->Open; group IB Implicit->Open; guest People Picker on; sharing Disabled->ExternalUserSharingOnly
+run-20261219T0600,IBAlignment,Finance Close,leave,Not authorised – stays Implicit
+run-20261219T0600,IBAlignment,All Staff Distribution,ignore,Not a team
+run-20261219T0600,IBAlignment,Supplier Onboarding,no-op,Already aligned
+run-20261219T0600,IBAlignment,Legal Matter 7,exception,"Mode is Explicit – a person decides, the job never overrides it"
+run-20261219T0600,IBAlignment,Old Pilot Team,ignore,Group deleted
+run-20261219T0600,IBAlignment,Audit Room 2026,change,site IB Implicit->Open; group IB Implicit->Open; guest People Picker on; sharing Disabled->ExternalUserSharingOnly

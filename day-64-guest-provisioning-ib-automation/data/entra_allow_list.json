@@ -1,0 +1,9 @@
+{
+  "mode": "allow",
+  "domains": [
+    "fabrikam.example",
+    "adatum.example",
+    "litware.example",
+    "woodgrove.example"
+  ]
+}

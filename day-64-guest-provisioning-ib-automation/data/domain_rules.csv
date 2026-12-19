@@ -1,0 +1,8 @@
+Domain,Rule,Notes
+fabrikam.example,Approved,Joint venture partner
+adatum.example,Approved,Auditor
+tailspin.example,Approved,"New supplier, added this month"
+litware.example,Approved,Consultants
+woodgrove.example,Approved,Bank
+gmail.example,Restricted,Consumer mail – never
+northwind.example,Restricted,Competitor

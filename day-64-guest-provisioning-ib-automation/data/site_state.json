@@ -1,0 +1,43 @@
+{
+  "tenant": {
+    "SharingCapability": "ExternalUserSharingOnly",
+    "AppBypassInformationBarriers": true
+  },
+  "sites": {
+    "g-01": {
+      "url": "https://contosoeng.sharepoint.example/sites/bridgejv",
+      "InformationBarriersMode": "Implicit",
+      "GroupIBMode": "Implicit",
+      "SharingCapability": "Disabled",
+      "ShowPeoplePickerSuggestionsForGuestUsers": false
+    },
+    "g-02": {
+      "url": "https://contosoeng.sharepoint.example/sites/fincl",
+      "InformationBarriersMode": "Implicit",
+      "GroupIBMode": "Implicit",
+      "SharingCapability": "Disabled",
+      "ShowPeoplePickerSuggestionsForGuestUsers": false
+    },
+    "g-04": {
+      "url": "https://contosoeng.sharepoint.example/sites/supponb",
+      "InformationBarriersMode": "Open",
+      "GroupIBMode": "Open",
+      "SharingCapability": "ExternalUserSharingOnly",
+      "ShowPeoplePickerSuggestionsForGuestUsers": true
+    },
+    "g-05": {
+      "url": "https://contosoeng.sharepoint.example/sites/legal7",
+      "InformationBarriersMode": "Explicit",
+      "GroupIBMode": "Explicit",
+      "SharingCapability": "Disabled",
+      "ShowPeoplePickerSuggestionsForGuestUsers": false
+    },
+    "g-07": {
+      "url": "https://contosoeng.sharepoint.example/sites/audit26",
+      "InformationBarriersMode": "Implicit",
+      "GroupIBMode": "Implicit",
+      "SharingCapability": "Disabled",
+      "ShowPeoplePickerSuggestionsForGuestUsers": false
+    }
+  }
+}

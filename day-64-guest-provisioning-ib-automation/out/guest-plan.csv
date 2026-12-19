@@ -1,0 +1,10 @@
+RequestID,GuestEmail,ProcessingKey,Action,GAL,NewStatus,Message
+101,j.okafor@fabrikam.example,416f3d87a07597ab,invite,show,Completed,Invitation created (no email; sponsor sends the redeem link)
+102,m.rossi@fabrikam.example,e126b66aef109253,invite,hide,Completed,Invitation created (no email; sponsor sends the redeem link)
+103,sam@gmail.example,0491462193201b68,reject,,Rejected,Domain gmail.example is restricted
+104,p.nair@adatum.example,de5e780c00f6fff3,existing,show,Completed,"Already in directory (Guest) – no invitation, GAL set"
+105,k.berg@northwind.example,a5e3a0eab877f568,reject,,Rejected,Domain northwind.example is restricted
+106,not-an-email,48f55ed7b49442b6,reject,,Rejected,Not a valid email address
+107,j.okafor@fabrikam.example,26d56570134b9c67,skip,,Duplicate,Same guest requested earlier in this run
+108,t.ng@tailspin.example,1eb212594b8843c5,invite,hide,Completed,Invitation created (no email; sponsor sends the redeem link)
+110,e.chen@woodgrove.example,1cb0be9c8ee08e84,hold,,Needs info,No sponsor – every guest needs an internal owner

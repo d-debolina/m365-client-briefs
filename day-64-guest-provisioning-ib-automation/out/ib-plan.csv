@@ -1,0 +1,8 @@
+Group,Action,Changes,Message
+Bridge Project – Fabrikam JV,change,site IB Implicit->Open; group IB Implicit->Open; guest People Picker on; sharing Disabled->ExternalUserSharingOnly,
+Finance Close,leave,,Not authorised – stays Implicit
+All Staff Distribution,ignore,,Not a team
+Supplier Onboarding,no-op,,Already aligned
+Legal Matter 7,exception,,"Mode is Explicit – a person decides, the job never overrides it"
+Old Pilot Team,ignore,,Group deleted
+Audit Room 2026,change,site IB Implicit->Open; group IB Implicit->Open; guest People Picker on; sharing Disabled->ExternalUserSharingOnly,requested ExternalUserAndGuestSharing is wider than the tenant – capped at ExternalUserSharingOnly

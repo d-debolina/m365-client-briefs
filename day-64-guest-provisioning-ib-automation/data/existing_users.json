@@ -1,0 +1,20 @@
+[
+  {
+    "id": "u-01",
+    "userType": "Guest",
+    "mail": "p.nair@adatum.example",
+    "otherMails": [
+      "p.nair@adatum.example"
+    ],
+    "userPrincipalName": "p.nair_adatum.example#EXT#@contosoeng.onmicrosoft.example",
+    "showInAddressList": false
+  },
+  {
+    "id": "u-02",
+    "userType": "Member",
+    "mail": "ana@contoso-eng.example",
+    "otherMails": [],
+    "userPrincipalName": "ana@contoso-eng.example",
+    "showInAddressList": true
+  }
+]

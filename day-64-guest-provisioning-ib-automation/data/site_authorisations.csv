@@ -1,0 +1,5 @@
+MailNickname,Authorised,TargetSharing,ApprovedBy
+bridgejv,Yes,ExternalUserSharingOnly,secops@contoso-eng.example
+supponb,Yes,ExternalUserSharingOnly,secops@contoso-eng.example
+legal7,Yes,ExternalUserSharingOnly,secops@contoso-eng.example
+audit26,Yes,ExternalUserAndGuestSharing,secops@contoso-eng.example

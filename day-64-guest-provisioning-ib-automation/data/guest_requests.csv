@@ -1,0 +1,11 @@
+RequestID,RequestedBy,GuestEmail,GuestDisplayName,Sponsor,ShowInGAL,Status,ProcessingKey,Message
+101,ana@contoso-eng.example,j.okafor@fabrikam.example,Jide Okafor,ana@contoso-eng.example,Yes,Pending,,
+102,ana@contoso-eng.example, M.Rossi@Fabrikam.example ,Marta Rossi,ana@contoso-eng.example,No,Pending,,
+103,li@contoso-eng.example,sam@gmail.example,Sam Lee,li@contoso-eng.example,No,Pending,,
+104,li@contoso-eng.example,p.nair@adatum.example,Priya Nair,li@contoso-eng.example,Yes,Pending,,
+105,omar@contoso-eng.example,k.berg@northwind.example,Kai Berg,omar@contoso-eng.example,No,Pending,,
+106,omar@contoso-eng.example,not-an-email,Test Entry,omar@contoso-eng.example,No,Pending,,
+107,ana@contoso-eng.example,j.okafor@fabrikam.example,Jide Okafor,ana@contoso-eng.example,Yes,Pending,,
+108,li@contoso-eng.example,t.ng@tailspin.example,Tara Ng,li@contoso-eng.example,No,Pending,,
+109,omar@contoso-eng.example,r.diaz@litware.example,Rosa Diaz,omar@contoso-eng.example,Yes,Completed,,
+110,ana@contoso-eng.example,e.chen@woodgrove.example,Eli Chen,,No,Pending,,
