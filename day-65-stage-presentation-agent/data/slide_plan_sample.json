@@ -1,0 +1,85 @@
+{
+  "title": "Operations update: Q3 and what comes next",
+  "subtitle": "Prepared with STAGE for the all-hands meeting",
+  "template": "standard",
+  "requested_by": "megan.bowen@contoso.example",
+  "slides": [
+    {
+      "title": "Q3 at a glance",
+      "bullets": [
+        "Installed capacity grew from 410 to 446 MW",
+        "Site availability up to 97.2 percent",
+        "Two new maintenance hubs: Northfield and Lakeside"
+      ],
+      "image_prompt": "Simple flat illustration of solar panels and a wind turbine, teal and amber",
+      "sources": [
+        {
+          "title": "Q3 operations review",
+          "url": "https://contoso.sharepoint.com/sites/Operations/Shared Documents/q3-operations-review.docx"
+        }
+      ]
+    },
+    {
+      "title": "Where downtime comes from",
+      "bullets": [
+        "Inverter faults caused 41 percent of unplanned outages",
+        "Reset remotely once, then dispatch if it returns",
+        "Replace after three failures in 90 days"
+      ],
+      "sources": [
+        {
+          "title": "Q3 operations review",
+          "url": "https://contoso.sharepoint.com/sites/Operations/Shared Documents/q3-operations-review.docx"
+        },
+        {
+          "title": "Inverter fault playbook",
+          "url": "https://contoso-renewables.atlassian.net/wiki/spaces/OPS/pages/40101/Inverter+fault+playbook"
+        }
+      ]
+    },
+    {
+      "title": "Faster field work",
+      "bullets": [
+        "1,284 work orders closed in the quarter",
+        "Median time to close fell from 3.4 to 2.6 days",
+        "Spare inverters now held at both new hubs"
+      ],
+      "sources": [
+        {
+          "title": "Q3 operations review",
+          "url": "https://contoso.sharepoint.com/sites/Operations/Shared Documents/q3-operations-review.docx"
+        },
+        {
+          "title": "Inverter fault playbook",
+          "url": "https://contoso-renewables.atlassian.net/wiki/spaces/OPS/pages/40101/Inverter+fault+playbook"
+        }
+      ]
+    },
+    {
+      "title": "Industry context",
+      "bullets": [
+        "Commercial rooftop solar keeps growing across our regions",
+        "Predictive maintenance is becoming a buying criterion"
+      ],
+      "sources": [
+        {
+          "title": "Public industry outlook (web)",
+          "url": "https://www.example-energy-news.test/outlook"
+        }
+      ]
+    },
+    {
+      "title": "What we said to Fabrikam Foods",
+      "bullets": [
+        "We stopped thinking about energy and went back to thinking about food",
+        "Grid electricity use down 31 percent in year one"
+      ],
+      "sources": [
+        {
+          "title": "Case study: Fabrikam Foods",
+          "url": "https://contoso.sharepoint.com/sites/Sales/Shared Documents/case-study-fabrikam-foods.docx"
+        }
+      ]
+    }
+  ]
+}

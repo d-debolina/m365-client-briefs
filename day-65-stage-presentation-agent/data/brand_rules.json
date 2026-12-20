@@ -1,0 +1,44 @@
+{
+  "company": "Contoso Renewables",
+  "fonts": {
+    "title": "Segoe UI Semibold",
+    "body": "Segoe UI"
+  },
+  "colours": {
+    "primary": "0F766E",
+    "accent": "F59E0B",
+    "text": "1F2937",
+    "background": "FFFFFF"
+  },
+  "max_bullets": 6,
+  "max_words_per_bullet": 12,
+  "allowed_internal_domains": [
+    "contoso.sharepoint.com",
+    "contoso-renewables.atlassian.net"
+  ],
+  "blocked_external_domains": [
+    "example-content-farm.test"
+  ],
+  "templates": {
+    "standard": {
+      "title_band": "primary",
+      "accent_bar": "accent",
+      "use": "General updates"
+    },
+    "board": {
+      "title_band": "text",
+      "accent_bar": "primary",
+      "use": "Leadership and board packs"
+    },
+    "sales": {
+      "title_band": "accent",
+      "accent_bar": "primary",
+      "use": "Customer-facing pitches"
+    },
+    "training": {
+      "title_band": "primary",
+      "accent_bar": "text",
+      "use": "Training and onboarding"
+    }
+  }
+}

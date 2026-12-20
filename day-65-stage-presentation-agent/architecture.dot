@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 65 · STAGE — Search sources, Template, Assemble, Ground-check, Export</b><br/><font point-size="13" color="#6B7280">Copilot Studio presentation agent: permission-aware research, approved outline, branded and cited .pptx<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  emp [label=<<b>Employee</b><br/><font point-size="10">Teams or Microsoft 365 Copilot</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_cs { label=<<b>Copilot Studio</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  agent [label=<<b>STAGE agent</b><br/><font point-size="10">scope → research → outline → build</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  ok [label=<<b>User approves outline</b><br/><font point-size="10">nothing is built before a yes</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_know { label=<<b>Knowledge (signed-in user's permissions)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  sp [label=<<b>SharePoint sites</b><br/><font point-size="10">reports · case studies · brand</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cf [label=<<b>Confluence Cloud</b><br/><font point-size="10">Copilot connector, ACLs kept</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  web [label=<<b>Web search (optional)</b><br/><font point-size="10">Bing · marked External</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flow [label=<<b>Agent flow: Build deck</b><br/><font point-size="10">custom connector · save · share link</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_az { label=<<b>Azure</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  fn [label=<<b>Azure Function /build-deck</b><br/><font point-size="10">validate · similarity · python-pptx · brand check</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  img [label=<<b>Image model (optional)</b><br/><font point-size="10">Azure OpenAI, illustrations only</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  rules [label=<<b>brand_rules.json</b><br/><font point-size="10">4 templates · fonts · colours</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  deck [label=<<b>.pptx in OneDrive / SharePoint</b><br/><font point-size="10">Sources slide · notes with citations</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  emp -> agent [label="describe the deck"];
+  agent -> sp [label="delegated search"]; agent -> cf; agent -> web [style=dashed];
+  agent -> ok [label="outline + sources"]; ok -> flow [label="plan JSON"];
+  flow -> fn [label="Entra-secured"]; rules -> fn [style=dotted]; fn -> img [style=dashed];
+  fn -> flow [label="file + quality report", style=dashed]; flow -> deck; deck -> emp [label="link", style=dashed];
+}

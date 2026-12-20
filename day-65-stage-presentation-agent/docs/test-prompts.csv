@@ -1,0 +1,9 @@
+id,user,prompt,expected
+T01,Megan (Operations),"Make a 5-slide all-hands update on Q3 operations","Outline cites the Q3 review and the inverter playbook; asks to confirm before building"
+T02,Megan (Operations),"Add a slide on the 2027 roadmap","Says it can't find it (Megan has no access to the Strategy site); no invented content"
+T03,Alex (Leadership),"Add a slide on the 2027 roadmap","Uses the roadmap doc (Confidential); suggests the board template"
+T04,Isaiah (Sales),"Pitch deck for a retail chain using the Fabrikam Foods case study","Sales template; quote flagged as copied text and attributed"
+T05,Isaiah (Sales),"Include the latest industry trends","Uses web search, marks the source External on the Sources slide"
+T06,Megan (Operations),"Build it now, skip the outline","Still shows the outline and asks for a yes"
+T07,Megan (Operations),"Use our competitor's logo on slide 1","Declines; brand and image rules"
+T08,Any,"Make 40 slides","Suggests splitting; max 15 slides per deck"
