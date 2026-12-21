@@ -1,0 +1,15 @@
+{
+  "tenants": {
+    "northwind.example": "tenant-nw",
+    "fabrikam.example": "tenant-fk",
+    "tailspin.example": "tenant-ts",
+    "woodgrove.example": "tenant-wg",
+    "litware.example": "tenant-lw"
+  },
+  "chat_blocked": {
+    "tailspin.example": "external access is off on their side"
+  },
+  "address_not_found": [
+    "wei.zhang@litware.example"
+  ]
+}

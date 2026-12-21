@@ -1,0 +1,17 @@
+contact_id,display_name,company,work_email,source_group,interest,last_reply,open_position,channel,chat_id,reason
+C01,Mara Lind,Northwind Shipping,mara.lind@northwind.example,email known,Supramax,2026-11-03,"Baltic, 10-15 Feb",teams,19:mock-ecd0f26c,chat ready
+C02,Tom Okoye,Northwind Shipping,tom.okoye@northwind.example,email known,Panamax,2026-10-20,"Black Sea, 1-5 Mar",teams,19:mock-2efd5617,chat ready
+C03,Ines Duarte,Fabrikam Bulk,ines.duarte@fabrikam.example,email known,Supramax,2026-12-01,"ECSA, 20-25 Feb",none,,opted out
+C04,Jon Berg,Tailspin Tankers,jon.berg@tailspin.example,email known,Handysize,2026-09-14,"Continent, 5-9 Feb",email,,external access is off on their side
+C05,Aiko Mori,Woodgrove Lines,aiko.mori@woodgrove.example,email known,Supramax,2026-11-28,"SE Asia, 12-18 Feb",teams,19:mock-574483d5,chat ready
+C06,Paul Reyes,Litware Marine,paul.reyes@litware.example,email known,Handysize,2026-08-02,"US Gulf, 1-7 Mar",teams,19:mock-c35675b2,chat ready
+C07,Lena Fox,Adatum Cargo,lena.fox@adatum.example,email known,Panamax,2026-12-10,"Baltic, 3-8 Mar",email,,domain isn't a Microsoft 365 organisation
+C08,Mara Lind,Northwind Shipping,mara.lind@northwind.example,email known,Supramax,2026-11-03,"Baltic, 10-15 Feb",none,,duplicate contact
+C09,Omar Haddad,Fabrikam Bulk,omar.haddad@fabrikam.example,email hidden,Panamax,2026-07-22,"Med, 8-12 Feb",teams,19:mock-a6d7c095,chat ready
+C10,Greta Holm,Woodgrove Lines,,email hidden,Supramax,,"Baltic, 1-4 Mar",none,,"no work email: ask the contact, don't guess"
+C11,Raj Patel,Private,raj.charters@outlook.example,email hidden,Handysize,2026-10-05,"WC India, 15-20 Feb",email,,domain isn't a Microsoft 365 organisation
+C12,Sofia Rossi,Adatum Cargo,,email hidden,Panamax,,"Med, 20-24 Feb",none,,"no work email: ask the contact, don't guess"
+C13,Capt. Nik,,,display name only,,,,none,,"no work email: ask the contact, don't guess"
+C14,chartering desk,,,display name only,,,,none,,"no work email: ask the contact, don't guess"
+C15,Wei Zhang,Litware Marine,wei.zhang@litware.example,display name only,Handysize,2026-06-30,"N China, 10-14 Feb",email,,address isn't a Teams user
+C16,bulk_king77,,,display name only,,,,none,,"no work email: ask the contact, don't guess"

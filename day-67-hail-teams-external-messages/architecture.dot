@@ -1,0 +1,27 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 67 · HAIL — Human-approved, Addressed, In Graph, Logged</b><br/><font point-size="13" color="#6B7280">Personal Teams messages to people in other organisations, with supported APIs only<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  brk [label=<<b>Broker</b><br/><font point-size="10">signs in, reads, ticks, sends</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_az { label=<<b>Azure</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  page [label=<<b>HAIL page (App Service)</b><br/><font point-size="10">preview · approve · paced sending</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  entra [label=<<b>Microsoft Entra ID</b><br/><font point-size="10">delegated scopes, broker's own token</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  log [label=<<b>Send log + opt-outs</b><br/><font point-size="10">message IDs, never sent twice</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_gr { label=<<b>Microsoft Graph</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  ten [label=<<b>Find tenant by domain</b><br/><font point-size="10">is it a Microsoft 365 organisation?</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  chat [label=<<b>Create chat · send message</b><br/><font point-size="10">max 1 message per second</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  mail [label=<<b>Send mail</b><br/><font point-size="10">fallback</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  list [label=<<b>Contact list (CSV / Excel)</b><br/><font point-size="10">work email · interest · position</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_ext { label=<<b>Their organisation</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  teams [label=<<b>Contact in Teams</b><br/><font point-size="10">external access on? Accept or block</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  inbox [label=<<b>Contact's mailbox</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  }
+  brk -> page [label="ticks messages"]; list -> page [label="contacts"];
+  page -> entra [label="sign-in", dir=both]; page -> ten [label="1 resolve"]; page -> chat [label="2 approved"];
+  page -> mail [label="2 no Teams", style=dashed]; page -> log [label="3 log"];
+  chat -> teams [label="message request"]; mail -> inbox;
+  teams -> log [label="STOP", style=dotted, constraint=false];
+}

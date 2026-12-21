@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HAIL</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1f2937;background:#fff}
+.mode{padding:.5rem .8rem;border-radius:.4rem;background:#e0f2fe}.live{background:#fee2e2}
+.row{display:flex;gap:.8rem;border-top:1px solid #d1d5db;padding:.8rem 0}.tag{font-size:.85rem;color:#4b5563}
+button{font:inherit;padding:.6rem 1.2rem;border:0;border-radius:.4rem;background:#0369a1;color:#fff}
+</style></head><body>
+<h1>HAIL: messages to review</h1>
+<p class="mode {{ 'live' if live }}">{{ 'LIVE: ticked messages go to real people' if live else 'Dry run: nothing leaves this page' }}. At most {{ limit }} per run.</p>
+<form method="post" action="/send"><input type="hidden" name="csrf" value="{{ csrf }}">
+{% for m in plan %}<label class="row"><input type="checkbox" name="approve" value="{{ m.message_id }}" {{ 'disabled' if m.message_id in sent }}>
+<span><b>{{ m.name }}</b> <span class="tag">{{ 'Teams' if m.channel == 'teams' else 'Email' }}{{ ' · already sent' if m.message_id in sent }}</span><br>{{ m.text }}</span></label>
+{% endfor %}<p><button>Send ticked messages</button></p></form></body></html>

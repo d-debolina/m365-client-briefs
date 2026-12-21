@@ -1,0 +1,1 @@
+Hi {first_name}, {vessel} ({interest}, open {open_position}) may suit your current programme. Shall I send the full details? Reply STOP and I won't message you here again.

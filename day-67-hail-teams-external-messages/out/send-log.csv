@@ -1,0 +1,4 @@
+message_id,contact_id,channel,graph_id,result
+ba01b83dfa1d,C01,teams,mock-msg-001,sent
+1d3a4d4584c8,C02,teams,mock-msg-002,sent
+6f01b5ac2531,C04,email,mock-mail-003,sent
