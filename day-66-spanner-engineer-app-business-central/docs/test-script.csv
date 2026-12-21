@@ -1,0 +1,13 @@
+no,scenario,steps,expected
+1,Two engineers on one line,Allocate Alex and Sam to the same line; only Alex submits,Order shows 1 of 2 submitted and can't be completed
+2,Offline submission,"Airplane mode; hours, part, 2 photos, signature; submit; reconnect","One submission, one posting, photos in SharePoint"
+3,Killed app,Submit offline and close the app before reconnecting,Changes are still there and sync after reopening online
+4,Flow runs twice,Resubmit a finished run of Post submission,"Status stays Posted, no second posting"
+5,Same row from Business Central twice,Change a line twice within a minute,One Dataverse row with the latest values
+6,Missing signature,Submit without a signature,App refuses; nothing is sent
+7,Business Central refuses,Use a blocked item,"Submission is Held with a readable message, office gets a Teams post"
+8,Wrong permissions,Engineer without the Engineer role edits offline and syncs,Change is refused at sync and visible as an error
+9,Engineer sees only own jobs,Sign in as Priya,No jobs of Alex or Sam
+10,Live points to Live,Open one Live job sheet and one Live posting,"Live site, Live company"
+11,Leaver test,Disable the maker's account in Test,All flows still run
+12,Reconciliation,Delete one posting in a sandbox,The nightly report names it

@@ -1,0 +1,37 @@
+{
+  "test": {
+    "variables": {
+      "spn_BCEnvironment": "Sandbox",
+      "spn_BCCompany": "CONTOSO",
+      "spn_SiteUrl": "https://contoso.example/sites/EngineerTest",
+      "spn_LibraryName": "Job Sheets"
+    },
+    "connections": {
+      "Business Central": "svc-engineerapp",
+      "Dataverse": "spn-engineerapp",
+      "SharePoint": "svc-engineerapp"
+    },
+    "flows": {
+      "Sync service lines": "On",
+      "Post submission": "On",
+      "File job sheet": "On"
+    }
+  },
+  "live": {
+    "variables": {
+      "spn_BCEnvironment": "Sandbox",
+      "spn_BCCompany": "CONTOSO",
+      "spn_SiteUrl": "https://contoso.example/sites/EngineerTest"
+    },
+    "connections": {
+      "Business Central": "alex.maker",
+      "Dataverse": "spn-engineerapp",
+      "SharePoint": "alex.maker"
+    },
+    "flows": {
+      "Sync service lines": "On",
+      "Post submission": "Off",
+      "File job sheet": "On"
+    }
+  }
+}

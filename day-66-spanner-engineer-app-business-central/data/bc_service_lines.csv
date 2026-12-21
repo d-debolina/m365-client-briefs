@@ -1,0 +1,7 @@
+company,order_no,line_no,customer,service_item,description,status
+CONTOSO,SO-1001,10000,Northwind Offices,LIFT-01,Annual service,Released
+CONTOSO,SO-1001,20000,Northwind Offices,LIFT-02,Annual service,Released
+CONTOSO,SO-1002,10000,Fabrikam Mall,ESC-07,Replace handrail,Released
+CONTOSO,SO-1003,10000,Adventure Works,LIFT-11,Door fault,Released
+CONTOSO,SO-1003,10000,Adventure Works,LIFT-11,Door fault,Released
+CONTOSO,,10000,Tailspin Hotel,LIFT-20,No order number,Released

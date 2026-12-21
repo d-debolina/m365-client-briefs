@@ -1,0 +1,8 @@
+submission_id,allocation_id,hours,item_no,quantity,photos,signature,received
+s-0001,A-01,4,OIL-5L,2,3,yes,2027-02-01T12:10
+s-0001,A-01,4,OIL-5L,2,3,yes,2027-02-01T12:11
+s-0002,A-02,4,,0,0,yes,2027-02-01T12:30
+s-0003,A-03,4,OIL-5L,1,2,yes,2027-02-01T18:45
+s-0004,A-05,4,HANDRAIL-3M,2,4,yes,2027-02-02T17:20
+s-0005,A-06,2,DOOR-SENSOR,1,2,no,2027-02-03T11:15
+s-0006,A-99,3,,0,1,yes,2027-02-03T12:00

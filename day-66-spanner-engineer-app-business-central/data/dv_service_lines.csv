@@ -1,0 +1,3 @@
+company,order_no,line_no,customer,service_item,description,status
+CONTOSO,SO-1001,10000,Northwind Offices,LIFT-01,Annual service,Released
+CONTOSO,SO-1002,10000,Fabrikam Mall,ESC-07,Inspect handrail,Released

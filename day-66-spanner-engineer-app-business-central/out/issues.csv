@@ -1,0 +1,14 @@
+area,severity,issue
+Sync,High,line without a full key: Tailspin Hotel
+Allocation,Medium,Alex: A-01 overlaps A-03
+Submission,Medium,s-0005: customer signature missing
+Submission,Medium,s-0006: allocation not found
+Reconcile,High,s-0001: posted 2 times
+Reconcile,High,s-0003: missing in Business Central
+Reconcile,High,s-0004: hours or stock differ
+Environment,High,variable spn_BCEnvironment in Live still points to Test (Sandbox)
+Environment,High,variable spn_SiteUrl in Live still points to Test (https://contoso.example/sites/EngineerTest)
+Environment,High,variable spn_LibraryName has no value in Live
+Environment,Medium,connection Business Central in Live belongs to a person (alex.maker)
+Environment,Medium,connection SharePoint in Live belongs to a person (alex.maker)
+Environment,High,flow 'Post submission' is Off in Live
