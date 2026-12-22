@@ -1,0 +1,20 @@
+user,role,break_glass
+alex.morgan,Office manager,no
+sam.taylor,Service technician,no
+priya.shah,Service technician,no
+tom.reed,Site lead,no
+maria.lopez,Sales,no
+leo.carter,Apprentice,no
+emma.wood,Accounts,no
+omar.khan,Planning,no
+nina.park,Service technician,no
+jess.cole,Warehouse,no
+ben.hughes,Service technician,no
+sysadmin.ext,External system administrator,no
+bg-admin-01,Emergency access (break-glass),yes
+bg-admin-02,Emergency access (break-glass),yes
+office.tablet,Shared reception iPad,no
+workshop.shared,Shared workshop iPad,no
+stores.scanner,Warehouse scanner (dedicated),no
+accounts.pc,Accounts PC,no
+reception.pc,Reception PC,no

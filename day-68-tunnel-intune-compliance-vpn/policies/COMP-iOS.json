@@ -1,0 +1,20 @@
+{
+  "@odata.type": "#microsoft.graph.iosCompliancePolicy",
+  "displayName": "TUNNEL - iOS/iPadOS compliance",
+  "osMinimumVersion": "17.0",
+  "passcodeRequired": true,
+  "passcodeMinimumLength": 6,
+  "securityBlockJailbrokenDevices": true,
+  "managedEmailProfileRequired": false,
+  "scheduledActionsForRule": [
+    {
+      "ruleName": "PasswordRequired",
+      "scheduledActionConfigurations": [
+        {
+          "actionType": "block",
+          "gracePeriodHours": 72
+        }
+      ]
+    }
+  ]
+}

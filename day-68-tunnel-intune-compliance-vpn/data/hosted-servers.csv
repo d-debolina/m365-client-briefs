@@ -1,0 +1,5 @@
+host,purpose,private_ip,port,who_needs_it
+fs01,File server (SMB),10.20.0.10,445/tcp,All staff
+erp01,Order and job management (web),10.20.0.20,443/tcp,All staff
+db01,Database (no direct user access),10.20.0.30,5432/tcp,Nobody - app only
+print01,Print server,10.20.0.40,631/tcp,Office only

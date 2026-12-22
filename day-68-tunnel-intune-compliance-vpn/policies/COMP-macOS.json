@@ -1,0 +1,21 @@
+{
+  "@odata.type": "#microsoft.graph.macOSCompliancePolicy",
+  "displayName": "TUNNEL - macOS compliance",
+  "osMinimumVersion": "14.0",
+  "systemIntegrityProtectionEnabled": true,
+  "storageRequireEncryption": true,
+  "firewallEnabled": true,
+  "passwordRequired": true,
+  "passwordMinimumLength": 10,
+  "scheduledActionsForRule": [
+    {
+      "ruleName": "PasswordRequired",
+      "scheduledActionConfigurations": [
+        {
+          "actionType": "block",
+          "gracePeriodHours": 72
+        }
+      ]
+    }
+  ]
+}

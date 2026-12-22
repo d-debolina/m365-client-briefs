@@ -1,0 +1,20 @@
+{
+  "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
+  "displayName": "TUNNEL - Windows compliance",
+  "osMinimumVersion": "10.0.22621",
+  "bitLockerEnabled": true,
+  "secureBootEnabled": true,
+  "defenderEnabled": true,
+  "firewallEnabled": true,
+  "scheduledActionsForRule": [
+    {
+      "ruleName": "PasswordRequired",
+      "scheduledActionConfigurations": [
+        {
+          "actionType": "block",
+          "gracePeriodHours": 72
+        }
+      ]
+    }
+  ]
+}

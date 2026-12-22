@@ -1,0 +1,32 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 68 · TUNNEL — Tidy profiles, Uniform compliance, Network to the servers, No lock-outs, Enrol everyone, Leave a runbook</b><br/><font point-size="13" color="#6B7280">Compliant devices only for Microsoft 365, plus a VPN from every managed device to hosted servers<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  mob [label=<<b>iPhone · iPad · Android</b><br/><font point-size="10">Defender app = Tunnel client</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  desk [label=<<b>Mac · Windows PC</b><br/><font point-size="10">built-in IKEv2 client</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_intune { label=<<b>Microsoft Intune (Plan 1)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  comp [label=<<b>Compliance policies</b><br/><font point-size="10">OS minimum · passcode · encryption</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  vpnp [label=<<b>VPN profiles</b><br/><font point-size="10">Tunnel site · IKEv2 + certificate</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sso [label=<<b>Enterprise SSO plug-in</b><br/><font point-size="10">Apple device identity for CA</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_entra { label=<<b>Microsoft Entra ID (P1)</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  ca [label=<<b>CA101 require compliant device</b><br/><font point-size="10">report-only → On, wave by wave</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  bg [label=<<b>2 break-glass accounts</b><br/><font point-size="10">excluded from every policy</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  m365 [label=<<b>Outlook · OneDrive · Teams · SharePoint</b>>, fillcolor="#E0F2FE", color="#0369A1"];
+  subgraph cluster_host { label=<<b>Hosting provider · private network 10.20.0.0/24</b>>; fontsize=13; style="rounded,dashed"; color="#A16207"; fontcolor="#A16207";
+  tun [label=<<b>Microsoft Tunnel Gateway</b><br/><font point-size="10">Ubuntu 24.04 · Docker · TCP/UDP 443</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  ike [label=<<b>strongSwan IKEv2</b><br/><font point-size="10">small Linux VM</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  srv [label=<<b>fs01 · erp01 · print01</b><br/><font point-size="10">db01: app only, never via VPN</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  }
+  kit [label=<<b>tunnel.py</b><br/><font point-size="10">audit · readiness · lockout · plan</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  comp -> ca [label="compliance state"];
+  mob -> ca [label="sign in"]; desk -> ca [label="sign in"]; ca -> m365 [label="grant if compliant"];
+  vpnp -> mob [style=dashed, label="profiles"]; vpnp -> desk [style=dashed];
+  mob -> tun [label="per-app / always-on"]; desk -> ike [label="IKEv2"];
+  tun -> srv [label="allowed ports"]; ike -> srv;
+  bg -> ca [style=dotted, label="never applied"];
+  sso -> mob [style=dotted, label="Apple only"]; sso -> desk [style=dotted];
+  kit -> ca [style=dotted, label="who would be locked out?"];
+}

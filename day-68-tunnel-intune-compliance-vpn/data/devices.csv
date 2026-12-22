@@ -1,0 +1,21 @@
+device,user,platform,os_version,ownership,enrolment,enrolled,compliant,last_checkin_days,rollout_group
+CFS-IPH-01,alex.morgan,iOS,18.2,Corporate,ADE,yes,yes,1,GRP-PILOT
+CFS-IPH-02,sam.taylor,iOS,17.6,Corporate,ADE,yes,no,2,GRP-PILOT
+CFS-IPH-03,priya.shah,iOS,18.1,Corporate,ADE,yes,yes,0,GRP-WAVE1
+CFS-IPH-04,tom.reed,iOS,16.7,Corporate,ADE,yes,no,9,GRP-WAVE1
+CFS-IPH-05,maria.lopez,iOS,18.2,Personal,UserEnrollment,yes,yes,1,GRP-WAVE2
+CFS-IPH-06,leo.carter,iOS,18.0,Corporate,none,no,no,,GRP-WAVE2
+CFS-IPAD-01,office.tablet,iPadOS,18.2,Corporate,ADE,yes,yes,3,GRP-WAVE1
+CFS-IPAD-02,tom.reed,iPadOS,17.7,Corporate,ADE,yes,yes,1,GRP-WAVE1
+CFS-IPAD-03,workshop.shared,iPadOS,18.1,Corporate,ADE-userless,yes,yes,2,GRP-WAVE2
+CFS-MAC-01,alex.morgan,macOS,15.2,Corporate,ADE,yes,yes,0,GRP-PILOT
+CFS-MAC-02,emma.wood,macOS,14.7,Corporate,ADE,yes,no,4,GRP-WAVE1
+CFS-MAC-03,omar.khan,macOS,13.6,Corporate,Manual,yes,no,31,GRP-WAVE2
+CFS-MAC-04,sysadmin.ext,macOS,15.1,Corporate,ADE,yes,yes,0,GRP-PILOT
+CFS-AND-01,nina.park,Android,14,Corporate,FullyManaged,yes,yes,1,GRP-WAVE1
+CFS-AND-02,jess.cole,Android,10,Corporate,FullyManaged,yes,yes,2,GRP-WAVE2
+CFS-AND-03,ben.hughes,Android,13,Personal,WorkProfile,yes,no,6,GRP-WAVE2
+CFS-AND-04,stores.scanner,Android,12,Corporate,Dedicated,yes,yes,1,GRP-WAVE2
+CFS-WIN-01,accounts.pc,Windows,11 24H2,Corporate,Autopilot,yes,yes,0,GRP-WAVE1
+CFS-WIN-02,emma.wood,Windows,11 23H2,Corporate,EntraJoin,yes,no,5,GRP-WAVE1
+CFS-WIN-03,reception.pc,Windows,10 22H2,Corporate,none,no,no,,GRP-WAVE2

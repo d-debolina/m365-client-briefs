@@ -1,0 +1,38 @@
+{
+  "displayName": "CA101 - M365 - All platforms - Require compliant device",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGroups": [
+        "{{GRP-CA-TUNNEL-SCOPE}}"
+      ],
+      "excludeGroups": [
+        "{{GRP-CA-BREAKGLASS}}",
+        "{{GRP-CA-EXCLUDE-SHARED}}"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "Office365"
+      ]
+    },
+    "platforms": {
+      "includePlatforms": [
+        "iOS",
+        "android",
+        "macOS",
+        "windows"
+      ]
+    },
+    "clientAppTypes": [
+      "browser",
+      "mobileAppsAndDesktopClients"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "compliantDevice"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "displayName": "CA103 - Shared devices - M365 - Require MFA and compliant device",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGroups": [
+        "{{GRP-CA-EXCLUDE-SHARED}}"
+      ],
+      "excludeGroups": [
+        "{{GRP-CA-BREAKGLASS}}"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "Office365"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "AND",
+    "builtInControls": [
+      "mfa",
+      "compliantDevice"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "displayName": "CA102 - M365 - Unknown or unsupported platforms - Block",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGroups": [
+        "{{GRP-CA-TUNNEL-SCOPE}}"
+      ],
+      "excludeGroups": [
+        "{{GRP-CA-BREAKGLASS}}"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "Office365"
+      ]
+    },
+    "platforms": {
+      "includePlatforms": [
+        "all"
+      ],
+      "excludePlatforms": [
+        "iOS",
+        "android",
+        "macOS",
+        "windows"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "block"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+name,type,platform,assigned_to,state,note
+iOS - Compliance baseline,Compliance,iOS/iPadOS,GRP-ALL-IOS,ok,
+macOS - Compliance baseline,Compliance,macOS,,unassigned,Created but never assigned
+Android - Compliance,Compliance,Android Enterprise,GRP-ALL-AND,incomplete,"No minimum OS version, no encryption rule"
+Windows - Compliance,Compliance,Windows,GRP-ALL-WIN,ok,
+iOS - Wi-Fi office,Configuration,iOS/iPadOS,GRP-ALL-IOS,ok,
+macOS - FileVault,Endpoint security,macOS,GRP-ALL-MAC,error,2 devices report 'Error': escrow key not set
+Apple - Enterprise SSO plug-in,Configuration,iOS/iPadOS + macOS,,missing,Needed for device-based Conditional Access in Safari and non-MSAL apps
+Old - iOS restrictions (2023),Configuration,iOS/iPadOS,GRP-ALL-IOS,conflict,Passcode length 4 conflicts with compliance baseline (6)
+Defender - iOS app,App,iOS/iPadOS,,missing,Microsoft Tunnel client ships in the Defender app
+Defender - Android app,App,Android Enterprise,,missing,Microsoft Tunnel client ships in the Defender app
