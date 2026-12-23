@@ -1,0 +1,9 @@
+subscription,resource,kind,check,value
+sub-prod,kv-fabrikam-app,keyvault,soft_delete,true
+sub-prod,kv-fabrikam-app,keyvault,purge_protection,false
+sub-prod,vm-app01,vm,backup_protected,true
+sub-prod,sql-fabrikam,sql,backup_retention_days,7
+sub-prod,rsv-fabrikam,recovery_vault,soft_delete,Enabled
+sub-prod,rsv-fabrikam,recovery_vault,immutability,Disabled
+sub-prod,rg-prod-core,resource_group,delete_lock,false
+sub-dev,vm-test02,vm,backup_protected,false

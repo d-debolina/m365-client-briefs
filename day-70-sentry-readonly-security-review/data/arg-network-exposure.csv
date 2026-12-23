@@ -1,0 +1,5 @@
+subscription,nsg,rule,port,source,attached_to,public_ip
+sub-prod,nsg-app01,Allow-RDP,3389,*,vm-app01,203.0.113.10
+sub-prod,nsg-web,Allow-HTTPS,443,*,agw-fabrikam,203.0.113.20
+sub-dev,nsg-test02,Allow-SSH,22,198.51.100.0/24,vm-test02,203.0.113.30
+sub-dev,nsg-test02,Allow-SQL,1433,*,vm-test02,203.0.113.30

@@ -1,0 +1,6 @@
+resources
+| where type =~ 'microsoft.keyvault/vaults'
+| project subscriptionId, name, softDelete = tostring(properties.enableSoftDelete),
+          purgeProtection = tostring(properties.enablePurgeProtection), publicNetworkAccess = tostring(properties.publicNetworkAccess)
+// Resource locks live in the 'resources' table as microsoft.authorization/locks:
+// resources | where type =~ 'microsoft.authorization/locks' | project id, level = properties.level

@@ -1,0 +1,11 @@
+{
+  "source": "client admin (not visible to Global Reader)",
+  "secureScorePercent": 41,
+  "inboxRulesForwardingExternally": [
+    {
+      "mailbox": "office.manager@fabrikam.example",
+      "rule": "fwd to personal",
+      "to": "external"
+    }
+  ]
+}

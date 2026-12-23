@@ -1,0 +1,8 @@
+// Same data as Defender for Cloud > Recommendations > Download CSV report (ARG-backed, max 25,000 rows).
+securityresources
+| where type =~ 'microsoft.security/assessments'
+| extend status = tostring(properties.status.code), severity = tostring(properties.metadata.severity),
+         recommendation = tostring(properties.displayName), resourceId = tostring(properties.resourceDetails.Id)
+| where status == 'Unhealthy'
+| project subscriptionId, recommendation, severity, resourceId
+| order by severity asc

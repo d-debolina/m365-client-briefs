@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 70 · SENTRY — Scope, Export, Normalise, Triage, Rank, Yield</b><br/><font point-size="13" color="#6B7280">A read-only Azure + Microsoft 365 security review: nothing installed, nothing changed<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  rev [label=<<b>Reviewer</b><br/><font point-size="10">named guest · MFA · read-only</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  q [label=<<b>Collect</b><br/><font point-size="10">queries/*.kql · collect-readonly.ps1</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_az { label=<<b>Azure (authorised subscriptions)</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  mdc [label=<<b>Defender for Cloud</b><br/><font point-size="10">recommendations CSV · Foundational CSPM</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  arg [label=<<b>Azure Resource Graph</b><br/><font point-size="10">RBAC · NSGs · storage · Key Vault · locks</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  bk [label=<<b>Recovery Services vaults</b><br/><font point-size="10">Backup Reader</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_m365 { label=<<b>Microsoft 365 tenant (Global Reader)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  entra [label=<<b>Entra ID</b><br/><font point-size="10">roles · CA · sign-in activity · consents</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  exo [label=<<b>Exchange Online</b><br/><font point-size="10">auto-forwarding · mailbox forwarding</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  spo [label=<<b>SharePoint / OneDrive</b><br/><font point-size="10">sharing settings</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  exp [label=<<b>data/ exports</b><br/><font point-size="10">CSV + JSON, approved storage</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  adm [label=<<b>Client admin</b><br/><font point-size="10">inbox rules · Secure Score</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  py [label=<<b>sentry.py</b><br/><font point-size="10">normalise · rate · rank</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  log [label=<<b>Evidence log (CSV)</b><br/><font point-size="10">verified · client-supplied · sampled</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  brief [label=<<b>Technical brief</b><br/><font point-size="10">+ blind spots</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  lead [label=<<b>Advisory lead</b><br/><font point-size="10">writes the client report</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  rev -> q;
+  q -> mdc; q -> arg; q -> bk; q -> entra; q -> exo; q -> spo;
+  mdc -> exp; arg -> exp; bk -> exp; entra -> exp; exo -> exp; spo -> exp;
+  adm -> exp [style=dashed, label="client-supplied"];
+  exp -> py; py -> log; py -> brief; log -> lead; brief -> lead;
+}

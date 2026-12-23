@@ -1,0 +1,43 @@
+{
+  "securityDefaultsEnabled": false,
+  "policies": [
+    {
+      "name": "CA01 Require MFA for all users",
+      "state": "enabled",
+      "includeUsers": [
+        "All"
+      ],
+      "excludeUsers": [
+        "bg-admin-01@fabrikam.example",
+        "scanner@fabrikam.example"
+      ],
+      "grant": [
+        "mfa"
+      ]
+    },
+    {
+      "name": "CA02 Block legacy authentication",
+      "state": "enabledForReportingButNotEnforced",
+      "includeUsers": [
+        "All"
+      ],
+      "excludeUsers": [],
+      "grant": [
+        "block"
+      ]
+    },
+    {
+      "name": "CA03 Require MFA for admins",
+      "state": "enabled",
+      "includeRoles": [
+        "Global Administrator"
+      ],
+      "excludeUsers": [
+        "bg-admin-01@fabrikam.example"
+      ],
+      "grant": [
+        "mfa"
+      ]
+    }
+  ]
+}

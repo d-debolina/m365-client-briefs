@@ -1,0 +1,30 @@
+{
+  "source": "Microsoft Graph / admin centres, read with Global Reader",
+  "sharepoint": {
+    "sharingCapability": "ExternalUserAndGuestSharing",
+    "defaultSharingLinkType": "AnonymousAccess",
+    "anonymousLinkExpirationInDays": 0
+  },
+  "exchange": {
+    "outboundSpamAutoForwardingMode": "On",
+    "mailboxesWithForwardingSmtpAddress": [
+      "sales.rep@fabrikam.example"
+    ]
+  },
+  "auditLog": {
+    "unifiedAuditLogIngestionEnabled": true
+  },
+  "appConsent": {
+    "usersCanConsentToApps": true,
+    "riskyGrants": [
+      {
+        "app": "PDF Merge Online",
+        "permissions": [
+          "Mail.Read",
+          "Files.ReadWrite.All"
+        ],
+        "consentType": "Principal"
+      }
+    ]
+  }
+}

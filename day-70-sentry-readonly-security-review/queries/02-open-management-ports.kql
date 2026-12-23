@@ -1,0 +1,9 @@
+// NSG rules that allow inbound management or database ports from any source.
+resources
+| where type =~ 'microsoft.network/networksecuritygroups'
+| mv-expand rule = properties.securityRules
+| extend access = tostring(rule.properties.access), direction = tostring(rule.properties.direction),
+         src = tostring(rule.properties.sourceAddressPrefix), port = tostring(rule.properties.destinationPortRange)
+| where access == 'Allow' and direction == 'Inbound' and src in ('*', 'Internet', '0.0.0.0/0')
+| where port in ('22', '3389', '1433', '3306', '5432', '*')
+| project subscriptionId, nsg = name, rule = tostring(rule.name), port, src

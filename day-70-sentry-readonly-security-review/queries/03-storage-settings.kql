@@ -1,0 +1,8 @@
+resources
+| where type =~ 'microsoft.storage/storageaccounts'
+| project subscriptionId, name,
+    allowBlobPublicAccess = tostring(properties.allowBlobPublicAccess),
+    allowSharedKeyAccess = tostring(properties.allowSharedKeyAccess),
+    minimumTlsVersion = tostring(properties.minimumTlsVersion),
+    httpsOnly = tostring(properties.supportsHttpsTrafficOnly),
+    publicNetworkAccess = tostring(properties.publicNetworkAccess)

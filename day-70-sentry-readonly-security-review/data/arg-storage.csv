@@ -1,0 +1,4 @@
+subscription,account,allow_blob_public_access,allow_shared_key,min_tls,https_only,public_network
+sub-prod,stfabrikamdocs,false,true,TLS1_2,true,Enabled
+sub-prod,stfabrikambackup,false,false,TLS1_2,true,Disabled
+sub-dev,stfabrikamdev,true,true,TLS1_0,true,Enabled

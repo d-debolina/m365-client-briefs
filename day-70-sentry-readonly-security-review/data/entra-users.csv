@@ -1,0 +1,9 @@
+upn,type,enabled,admin_roles,mfa_registered,last_successful_signin_days,note
+it.lead@fabrikam.example,Member,true,Global Administrator,true,1,
+ceo@fabrikam.example,Member,true,Global Administrator,true,3,Daily-use account
+bg-admin-01@fabrikam.example,Member,true,Global Administrator,true,200,Break-glass
+office.manager@fabrikam.example,Member,true,,false,1,
+sales.rep@fabrikam.example,Member,true,,true,2,
+left.in.march@fabrikam.example,Member,true,,false,270,Left the company
+scanner@fabrikam.example,Member,true,,false,0,Shared scan-to-email account
+guest.agency@partner.example,Guest,true,,unknown,120,

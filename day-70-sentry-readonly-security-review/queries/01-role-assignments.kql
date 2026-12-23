@@ -1,0 +1,16 @@
+// Every Azure RBAC assignment in the authorised scope, with the role name.
+// Run in Resource Graph Explorer or: Search-AzGraph -Query (Get-Content 01-role-assignments.kql -Raw) -ManagementGroup <id>
+// Inherited assignments: use the REST API with authorizationScopeFilter=AtScopeAboveAndBelow (API 2021-06-01-preview or later).
+authorizationresources
+| where type =~ 'microsoft.authorization/roleassignments'
+| extend roleDefinitionId = tolower(tostring(properties.roleDefinitionId)),
+         principalId = tostring(properties.principalId),
+         principalType = tostring(properties.principalType),
+         scope = tostring(properties.scope)
+| join kind=leftouter (
+    authorizationresources
+    | where type =~ 'microsoft.authorization/roledefinitions'
+    | project roleDefinitionId = tolower(id), roleName = tostring(properties.roleName)
+  ) on roleDefinitionId
+| project subscriptionId, scope, roleName, principalType, principalId
+| order by roleName asc

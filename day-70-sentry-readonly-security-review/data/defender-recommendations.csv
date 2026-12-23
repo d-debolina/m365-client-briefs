@@ -1,0 +1,9 @@
+subscription,resource,recommendation,severity,state
+sub-prod,stfabrikamdocs,Storage accounts should prevent shared key access,Medium,Unhealthy
+sub-prod,kv-fabrikam-app,Key vaults should have deletion protection enabled,Medium,Unhealthy
+sub-prod,vm-app01,Management ports of virtual machines should be protected with just-in-time network access control,High,Unhealthy
+sub-prod,vm-app01,Machines should have a vulnerability assessment solution,Medium,Unhealthy
+sub-prod,sql-fabrikam,Azure SQL Database should be running TLS version 1.2 or newer,Medium,Healthy
+sub-dev,vm-test02,Management ports should be closed on your virtual machines,Medium,Unhealthy
+sub-dev,app-fabrikam-dev,App Service apps should only be accessible over HTTPS,Medium,Healthy
+sub-prod,sub-prod,A maximum of 3 owners should be designated for your subscription,High,Unhealthy

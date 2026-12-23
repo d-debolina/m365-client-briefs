@@ -1,0 +1,8 @@
+scope,role,principal,principal_type,inherited_from,last_signin_days
+sub-prod,Owner,it.lead@fabrikam.example,User,,2
+sub-prod,Owner,contractor.old@fabrikam.example,User,mg-fabrikam,190
+sub-prod,Owner,finance.director@fabrikam.example,User,,41
+sub-prod,Owner,svc-deploy,ServicePrincipal,,
+sub-prod,Contributor,dev.team,Group,,
+sub-dev,Owner,it.lead@fabrikam.example,User,,2
+sub-dev,Contributor,guest.agency@partner.example,User (guest),,120
