@@ -1,0 +1,17 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    { "type": "TextBlock", "size": "Medium", "weight": "Bolder", "text": "Interview feedback needed" },
+    { "type": "FactSet", "facts": [
+      { "title": "Candidate", "value": "@{items('Apply_to_each')?['Candidate']}" },
+      { "title": "Role", "value": "@{items('Apply_to_each')?['Role']?['Value']}" },
+      { "title": "Interview", "value": "@{items('Apply_to_each')?['Title']}" }
+    ]},
+    { "type": "TextBlock", "wrap": true, "text": "It takes about 3 minutes. Your scores stay private until everyone on the panel has replied." }
+  ],
+  "actions": [
+    { "type": "Action.OpenUrl", "title": "Give feedback", "url": "@{variables('PrefilledFormUrl')}" }
+  ]
+}

@@ -1,0 +1,9 @@
+interview_id,interviewer,submitted_utc,technical,communication,culture_add,recommendation,notes
+INT-1001,ravi.menon,2027-03-01T12:10,4,5,4,Hire,Clear troubleshooting steps; asked good questions about the ticket queue.
+INT-1001,hannah.lee,2027-03-02T08:30,4,4,5,Hire,Calm with the angry-caller role play.
+INT-1002,ravi.menon,2027-03-01T16:00,2,3,3,No hire,Struggled with the password-reset scenario.
+INT-1003,ravi.menon,2027-03-02T10:15,3,4,4,Hold,Good attitude; light on Microsoft 365 admin.
+INT-1003,hannah.lee,2027-03-02T11:00,4,4,4,Hire,Would grow quickly with a mentor.
+INT-2001,elena.ruiz,2027-03-02T13:00,5,4,4,Strong hire,Knew the month-end payroll checks in detail.
+INT-2001,james.ofori,2027-03-03T09:00,4,4,3,Hire,Solid; wants a hybrid role.
+INT-2002,elena.ruiz,2027-03-03T17:20,3,3,4,Hold,"Fine on process, unsure on the system migration."

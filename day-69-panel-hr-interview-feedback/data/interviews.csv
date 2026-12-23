@@ -1,0 +1,13 @@
+interview_id,candidate,role,stage,hiring_manager,interviewer,interview_end_utc
+INT-1001,Candidate A,Service Desk Analyst,First interview,olivia.grant,ravi.menon,2027-03-01T10:00
+INT-1001,Candidate A,Service Desk Analyst,First interview,olivia.grant,hannah.lee,2027-03-01T10:00
+INT-1002,Candidate B,Service Desk Analyst,First interview,olivia.grant,ravi.menon,2027-03-01T14:00
+INT-1002,Candidate B,Service Desk Analyst,First interview,olivia.grant,hannah.lee,2027-03-01T14:00
+INT-1003,Candidate C,Service Desk Analyst,First interview,olivia.grant,ravi.menon,2027-03-02T09:00
+INT-1003,Candidate C,Service Desk Analyst,First interview,olivia.grant,hannah.lee,2027-03-02T09:00
+INT-2001,Candidate D,Payroll Specialist,Final interview,marcus.boyd,elena.ruiz,2027-03-02T11:00
+INT-2001,Candidate D,Payroll Specialist,Final interview,marcus.boyd,james.ofori,2027-03-02T11:00
+INT-2001,Candidate D,Payroll Specialist,Final interview,marcus.boyd,marcus.boyd,2027-03-02T11:00
+INT-2002,Candidate E,Payroll Specialist,Final interview,marcus.boyd,elena.ruiz,2027-03-03T15:00
+INT-2002,Candidate E,Payroll Specialist,Final interview,marcus.boyd,james.ofori,2027-03-03T15:00
+INT-2002,Candidate E,Payroll Specialist,Final interview,marcus.boyd,marcus.boyd,2027-03-03T15:00

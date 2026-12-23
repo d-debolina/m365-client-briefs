@@ -1,0 +1,28 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 69 · PANEL — Prompt, Assemble, Nudge, Evaluate, Log</b><br/><font point-size="13" color="#6B7280">Interview feedback in Microsoft Forms, stored in SharePoint, nudged in Teams, one summary per candidate<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  int [label=<<b>Interviewers</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  hm [label=<<b>Hiring manager</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  hr [label=<<b>HR team</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  form [label=<<b>Microsoft Forms</b><br/><font point-size="10">group form · pre-filled interview ID</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  ilist [label=<<b>Interviews list</b><br/><font point-size="10">who sat on which panel · status</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  flist [label=<<b>InterviewFeedback list</b><br/><font point-size="10">unique permissions</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams</b><br/><font point-size="10">reminder cards · HR channel</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lib [label=<<b>HR library</b><br/><font point-size="10">summary per candidate</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Automate (solution: PANEL)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  f1 [label=<<b>Flow 1 · Capture</b><br/><font point-size="10">new Forms response</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f2 [label=<<b>Flow 2 · Nudge</b><br/><font point-size="10">hourly · 24 h / 48 h / 72 h</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f3 [label=<<b>Flow 3 · Consolidate</b><br/><font point-size="10">child flow</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  kit [label=<<b>panel.py</b><br/><font point-size="10">test the rules first</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  hr -> ilist [label="add panel"];
+  int -> form [label="scores + evidence"]; form -> f1; f1 -> flist; f1 -> ilist [label="Received"];
+  f1 -> f3 [label="panel complete"]; f3 -> flist [style=dashed]; f3 -> lib; f3 -> hm [label="one summary"];
+  ilist -> f2 [label="still Waiting"]; f2 -> teams; teams -> int [label="nudge", style=dashed];
+  teams -> hr [label="escalation", style=dashed];
+  kit -> f2 [style=dotted, label="same rules"];
+}
