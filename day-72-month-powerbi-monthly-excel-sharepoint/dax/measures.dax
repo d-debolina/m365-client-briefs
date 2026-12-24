@@ -1,0 +1,25 @@
+// MONTH · DAX measures. Needs a 'Date' table marked as date table, related to Sales[Month] (or Sales[Date]).
+
+Revenue = SUM ( Sales[Revenue] )
+
+Units = SUM ( Sales[Units] )
+
+Latest Month = MAX ( Sales[Month] )
+
+Revenue Latest Month =
+VAR m = [Latest Month]
+RETURN CALCULATE ( [Revenue], Sales[Month] = m )
+
+Revenue Previous Month =
+CALCULATE ( [Revenue], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Revenue MoM % =
+DIVIDE ( [Revenue] - [Revenue Previous Month], [Revenue Previous Month] )
+
+Revenue YTD =
+TOTALYTD ( [Revenue], 'Date'[Date] )
+
+// Shows on the report so nobody wonders whether the new month is in yet
+Data Through = "Data through " & FORMAT ( [Latest Month], "mmmm yyyy" )
+
+Files Loaded = DISTINCTCOUNT ( Sales[Source file] )
