@@ -1,0 +1,11 @@
+{
+  "id": "M01",
+  "internetMessageId": "<a1f3@mail.example.com>",
+  "conversationId": "CONV-100",
+  "folder": "Inbox",
+  "from": "emma.berg@example.com",
+  "to": "bookings@contosotours.example",
+  "receivedDateTime": "2027-03-02T08:14:00Z",
+  "subject": "Group cruise for our team?",
+  "body": "Hi! We'd like to book a harbour cruise for our team of 14 people on Friday 16 April 2027, ideally late afternoon. Could you send a proposal? Kind regards, Emma Berg, Fabrikam Design. Phone +00 600 000 101"
+}

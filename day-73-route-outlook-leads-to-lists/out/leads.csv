@@ -1,0 +1,3 @@
+LeadId,Klantnaam,Bedrijf,E-mail,Telefoon,Taal,Activiteit,Tourdatum,AantalPersonen,Offertebedrag,Status,Controleren,GesprekIds,Notities
+L-001,Emma Berg,Fabrikam Design,emma.berg@example.com,+00 600 000 101,EN,Rondvaart,2027-04-16,14,840.0,Bevestigd,,CONV-100,
+L-002,Joost de Vries,,joost.devries@example.com,,NL,Fietstour,2027-05-03,10,,Nieuw,,CONV-200;CONV-300,M06: group size 8 → 10

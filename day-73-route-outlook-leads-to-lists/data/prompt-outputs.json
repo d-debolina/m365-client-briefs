@@ -1,0 +1,93 @@
+{
+  "M01": {
+    "intent": "new_enquiry",
+    "language": "en",
+    "customer_name": "Emma Berg",
+    "company": "Fabrikam Design",
+    "email": "emma.berg@example.com",
+    "phone": "+00 600 000 101",
+    "activity": "Rondvaart",
+    "tour_date": "2027-04-16",
+    "group_size": 14,
+    "quote_amount": null,
+    "confidence": 0.93
+  },
+  "M02": {
+    "intent": "new_enquiry",
+    "language": "nl",
+    "customer_name": "Joost de Vries",
+    "company": null,
+    "email": "joost.devries@example.com",
+    "phone": null,
+    "activity": "Fietstour",
+    "tour_date": "2027-05-03",
+    "group_size": 8,
+    "quote_amount": null,
+    "confidence": 0.95
+  },
+  "M03": {
+    "intent": "proposal_sent",
+    "language": "en",
+    "customer_name": "Emma Berg",
+    "company": null,
+    "email": "emma.berg@example.com",
+    "phone": null,
+    "activity": "Rondvaart",
+    "tour_date": "2027-04-16",
+    "group_size": 14,
+    "quote_amount": 840.0,
+    "confidence": 0.91
+  },
+  "M04": {
+    "intent": "booking_confirmed",
+    "language": "en",
+    "customer_name": "Emma",
+    "company": null,
+    "email": "emma.berg@example.com",
+    "phone": null,
+    "activity": null,
+    "tour_date": "2027-04-16",
+    "group_size": 14,
+    "quote_amount": null,
+    "confidence": 0.9
+  },
+  "M06": {
+    "intent": "change_request",
+    "language": "nl",
+    "customer_name": "Joost",
+    "company": null,
+    "email": "joost.devries@example.com",
+    "phone": null,
+    "activity": "Fietstour",
+    "tour_date": "2027-05-03",
+    "group_size": 10,
+    "quote_amount": null,
+    "confidence": 0.88
+  },
+  "M07": {
+    "intent": "not_an_enquiry",
+    "language": "en",
+    "customer_name": null,
+    "company": null,
+    "email": null,
+    "phone": null,
+    "activity": null,
+    "tour_date": null,
+    "group_size": null,
+    "quote_amount": null,
+    "confidence": 0.97
+  },
+  "M04-again": {
+    "intent": "booking_confirmed",
+    "language": "en",
+    "customer_name": "Emma",
+    "company": null,
+    "email": "emma.berg@example.com",
+    "phone": null,
+    "activity": null,
+    "tour_date": "2027-04-16",
+    "group_size": 14,
+    "quote_amount": null,
+    "confidence": 0.9
+  }
+}

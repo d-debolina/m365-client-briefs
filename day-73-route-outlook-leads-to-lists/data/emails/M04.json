@@ -1,0 +1,11 @@
+{
+  "id": "M04",
+  "internetMessageId": "<d4e9@mail.example.com>",
+  "conversationId": "CONV-100",
+  "folder": "Inbox",
+  "from": "emma.berg@example.com",
+  "to": "bookings@contosotours.example",
+  "receivedDateTime": "2027-03-03T07:55:00Z",
+  "subject": "RE: RE: Group cruise for our team?",
+  "body": "Great, we confirm the booking for 14 people on 16 April. See you then! Emma"
+}

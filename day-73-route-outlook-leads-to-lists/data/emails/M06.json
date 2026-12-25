@@ -1,0 +1,11 @@
+{
+  "id": "M06",
+  "internetMessageId": "<f6a2@mail.example.com>",
+  "conversationId": "CONV-300",
+  "folder": "Inbox",
+  "from": "joost.devries@example.com",
+  "to": "bookings@contosotours.example",
+  "receivedDateTime": "2027-03-04T10:02:00Z",
+  "subject": "Fietstour 3 mei",
+  "body": "Hallo, nog even over de fietstour op 3 mei: we worden met 10 personen in plaats van 8. Groet, Joost"
+}

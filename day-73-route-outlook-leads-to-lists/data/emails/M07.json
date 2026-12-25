@@ -1,0 +1,11 @@
+{
+  "id": "M07",
+  "internetMessageId": "<g7b5@news.example.net>",
+  "conversationId": "CONV-900",
+  "folder": "Inbox",
+  "from": "news@supplier.example.net",
+  "to": "bookings@contosotours.example",
+  "receivedDateTime": "2027-03-04T11:00:00Z",
+  "subject": "Your monthly supplier newsletter",
+  "body": "New boat cushions are in stock! Unsubscribe at any time."
+}

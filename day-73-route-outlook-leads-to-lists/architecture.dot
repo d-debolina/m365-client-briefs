@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 73 · ROUTE — Read, Organise, Update, Track, Exclude duplicates</b><br/><font point-size="13" color="#6B7280">Customer enquiries from a shared Outlook mailbox into Microsoft Lists, once per email<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  cust [label=<<b>Customers</b><br/><font point-size="10">Dutch or English emails</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  team [label=<<b>Sales team</b><br/><font point-size="10">sends proposals, reviews flags</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_exo { label=<<b>Exchange Online · shared mailbox</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  inbox [label=<<b>Inbox</b><br/><font point-size="10">enquiries, confirmations</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sent [label=<<b>Sent Items</b><br/><font point-size="10">MessageCopyForSentAsEnabled</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flowa [label=<<b>Flow A: incoming</b><br/><font point-size="10">concurrency 1</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  flowb [label=<<b>Flow B: proposals sent</b><br/><font point-size="10">same steps</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  ai [label=<<b>Run a prompt</b><br/><font point-size="10">JSON: intent · date · group size</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_sp { label=<<b>SharePoint · Microsoft Lists</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  seen [label=<<b>Verwerkte e-mails</b><br/><font point-size="10">Message ID unique · thread → lead</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  leads [label=<<b>Leads</b><br/><font point-size="10">Nieuw → Offerte verstuurd → Bevestigd</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  kit [label=<<b>route.py + tests</b><br/><font point-size="10">same rules, fictional emails</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  cust -> inbox [label="email"]; team -> sent [label="proposal"];
+  inbox -> flowa; sent -> flowb;
+  flowa -> ai [label="2 · extract"]; flowb -> ai [style=dashed];
+  flowa -> seen [label="1 · add Message ID"]; flowb -> seen [style=dashed];
+  flowa -> leads [label="3 · create / update"]; flowb -> leads [style=dashed];
+  leads -> team [label="Controleren = Ja", style=dashed, constraint=false];
+  kit -> leads [style=dotted, label="test the rules first"];
+}

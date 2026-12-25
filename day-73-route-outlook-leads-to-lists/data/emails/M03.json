@@ -1,0 +1,11 @@
+{
+  "id": "M03",
+  "internetMessageId": "<c3d1@contosotours.example>",
+  "conversationId": "CONV-100",
+  "folder": "Sent Items",
+  "from": "bookings@contosotours.example",
+  "to": "emma.berg@example.com",
+  "receivedDateTime": "2027-03-02T13:05:00Z",
+  "subject": "RE: Group cruise for our team?",
+  "body": "Dear Emma, thank you for your enquiry. Please find our proposal for a 90-minute harbour cruise for 14 guests on 16 April 2027 at 17:00. Total price EUR 840.00. Best wishes, Contoso Tours"
+}

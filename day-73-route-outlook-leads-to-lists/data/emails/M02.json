@@ -1,0 +1,11 @@
+{
+  "id": "M02",
+  "internetMessageId": "<b2c7@mail.example.com>",
+  "conversationId": "CONV-200",
+  "folder": "Inbox",
+  "from": "joost.devries@example.com",
+  "to": "bookings@contosotours.example",
+  "receivedDateTime": "2027-03-02T09:40:00Z",
+  "subject": "Aanvraag fietstour",
+  "body": "Goedemiddag, wij willen graag een fietstour boeken voor 8 personen op 3 mei 2027. Kunt u een offerte sturen? Met vriendelijke groet, Joost de Vries"
+}
