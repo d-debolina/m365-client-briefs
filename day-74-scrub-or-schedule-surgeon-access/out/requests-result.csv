@@ -1,0 +1,9 @@
+RequestID,CaseID,RequestedBy,Field,NewValue,Result,Reason
+R-01,OR-0001,a.rivera@fabrikamhealth.example,DurationMin,75,applied,DurationMin = 75
+R-02,OR-0001,a.rivera@fabrikamhealth.example,SuggestedArrival,06:45,applied,SuggestedArrival = 06:45
+R-03,OR-0002,a.rivera@fabrikamhealth.example,DurationMin,60,rejected,not your case
+R-04,OR-0001,a.rivera@fabrikamhealth.example,Theatre,OR-2,rejected,surgeons can't change Theatre
+R-05,OR-0001,anaesthesia.lead@fabrikamhealth.example,ConfirmedArrival,07:00,applied,ConfirmedArrival = 07:00
+R-06,OR-0002,b.okafor@fabrikamhealth.example,DurationMin,900,rejected,duration must be 15–720 minutes
+R-07,OR-0004,d.moreau@fabrikamhealth.example,DurationMin,45,rejected,case is cancelled
+R-08,OR-0002,b.okafor@fabrikamhealth.example,SuggestedArrival,09:15,applied,SuggestedArrival = 09:15
