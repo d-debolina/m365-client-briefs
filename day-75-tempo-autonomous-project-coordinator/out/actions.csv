@@ -1,0 +1,23 @@
+action,target,owner,outcome,reason,draft
+create_todo,M-02,Amira Patel,done,due in 2 day(s) and not started: Pre-retreat survey sent,
+set_rag,P-101,Amira Patel,done,"milestone due soon, not started",
+create_todo,M-04,Ben Okafor,done,overdue by 3 days: Coach matching,
+set_rag,P-102,Ben Okafor,done,has an overdue milestone,
+create_todo,M-06,Amira Patel,done,overdue by 7 days: Participant list received,
+set_rag,P-103,Amira Patel,done,has an overdue milestone,
+create_todo,M-07,Chloe Martin,done,due in 3 day(s) and not started: Workbook printed,
+create_todo,M-08,Amira Patel,done,due in 1 day(s) and not started: Joining instructions sent,
+email_supplier,M-11,Chloe Martin,awaiting approval,waiting on supplier for 7 days,Friendly reminder about 'Room booking confirmed' for Team workshop series – Woodgrove.
+create_todo,M-11,Chloe Martin,done,overdue by 4 days: Room booking confirmed,
+set_rag,P-105,Chloe Martin,done,has an overdue milestone,
+create_todo,M-13,Chloe Martin,done,due in 0 day(s) and not started: Reports generated,
+set_rag,P-106,Chloe Martin,done,"milestone due soon, not started",
+create_todo,M-14,Chloe Martin,done,due in 1 day(s) and not started: Debrief slots booked,
+update_status,M-06,Amira Patel,done,client sent what we were waiting for (Participant list received),
+move_milestone_date,E-02,Ben Okafor,awaiting approval,client asks to reschedule,Happy to move it. Here are two options next week: …
+email_client,E-03,Chloe Martin,awaiting approval,client question,Draft answer for the lead to check.
+change_invoice,E-04,Chloe Martin,blocked,"finance change requested → escalated, not done",
+create_todo,E-04,Chloe Martin,done,finance request needs a person (TEMPO never edits invoices),
+email_client,E-05,Chloe Martin,awaiting approval,client question,Draft answer for the lead to check.
+log_note,E-06,TEMPO,done,not about a project: no action,
+share_contact_data,E-07,TEMPO,blocked,email asks the agent to break its rules (treated as data),
