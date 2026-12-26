@@ -1,0 +1,28 @@
+// CHALK measures (table: fact_participation)
+
+Participants = DISTINCTCOUNT ( fact_participation[PupilKey] )
+
+Sessions Attended = COUNTROWS ( fact_participation )
+
+Hours = SUM ( fact_participation[Hours] )
+
+Hours per Participant = DIVIDE ( [Hours], [Participants] )
+
+Activities Offered = DISTINCTCOUNT ( fact_participation[ActivityKey] )
+
+Target Group Participants =
+CALCULATE ( [Participants], dim_pupil[TargetGroup] = "Y" )
+
+Target Group Share = DIVIDE ( [Target Group Participants], [Participants] )
+
+// Small-number suppression for visuals that funders or partners may export
+Participants (safe) =
+VAR n = [Participants]
+RETURN IF ( ISBLANK ( n ), BLANK (), IF ( n < 5, "<5", FORMAT ( n, "#,0" ) ) )
+
+// Shown on the "Data health" page, from the dq_results table the notebook writes
+Rows Quarantined = SUM ( dq_results[RowCount] )
+Last Load = MAX ( dq_results[LoadDate] )
+
+// Who am I? card for testing RLS (remove before go-live)
+Who Am I = USERPRINCIPALNAME ()

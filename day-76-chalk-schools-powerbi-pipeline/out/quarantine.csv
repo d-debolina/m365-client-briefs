@@ -1,0 +1,9 @@
+attendanceId,pupilId,schoolId,activityId,sessionDate,hours,reason
+ATT-00011,PUP-0002,SCH-02,ACT-08,2026-10-23,1,duplicate attendanceId
+ATT-00021,PUP-0004,SCH-04,ACT-03,2026-09-10,1.5,duplicate attendanceId
+ATT-90001,PUP-9999,SCH-05,ACT-03,2027-01-20,1,unknown pupil
+ATT-90002,PUP-0005,SCH-05,ACT-04,2026-09-21,-1,hours outside 0–4
+ATT-90003,PUP-0007,SCH-07,ACT-03,2026-10-01,9,hours outside 0–4
+ATT-90004,PUP-0008,SCH-08,ACT-08,2027-12-01,1,session date in the future
+ATT-90005,PUP-0010,SCH-10,,2026-10-01,2,missing or unknown activity
+ATT-90006,PUP-0010,SCH-03,ACT-01,2026-11-18,1,school doesn't match the pupil's school

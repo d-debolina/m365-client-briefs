@@ -1,0 +1,9 @@
+UserPrincipalName,Audience,Scope
+programme.lead@chalk.example,Programme,ALL
+analyst@chalk.example,Programme,ALL
+north.lead@chalk.example,Area,North
+south.lead@chalk.example,Area,South
+head.alder@alder.example,School,SCH-01
+head.pine@pine.example,School,SCH-09
+coach@contososports.example,Partner,PRT-1
+funder@fabrikamfoundation.example,Funder,AGGREGATE

@@ -1,0 +1,9 @@
+ActivityKey,ActivityName,Category,PartnerKey
+ACT-01,Football,Sport,PRT-1
+ACT-02,Netball,Sport,PRT-1
+ACT-03,Climbing,Sport,PRT-1
+ACT-04,Drama,Arts,PRT-2
+ACT-05,Choir,Arts,PRT-2
+ACT-06,Animation,Arts,PRT-2
+ACT-07,Coding,STEM,PRT-3
+ACT-08,Robotics,STEM,PRT-3

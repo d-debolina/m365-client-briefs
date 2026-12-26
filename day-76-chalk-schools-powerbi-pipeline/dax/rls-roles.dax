@@ -1,0 +1,27 @@
+// CHALK dynamic RLS. One role, filters on dimension tables, driven by the security table.
+// security: UserPrincipalName | Audience | Scope   (not related to other tables; hide it from report view)
+// Map an Entra security group (all report viewers) to the role. Viewers must have the workspace Viewer
+// role or app access only: RLS does NOT apply to Admin, Member or Contributor.
+
+// Role "Scoped viewer" – table filter on dim_school
+VAR me = USERPRINCIPALNAME ()
+VAR aud = LOOKUPVALUE ( security[Audience], security[UserPrincipalName], me )
+VAR scope = LOOKUPVALUE ( security[Scope], security[UserPrincipalName], me )
+RETURN
+    SWITCH (
+        aud,
+        "Programme", TRUE (),
+        "Area", dim_school[Area] = scope,
+        "School", dim_school[SchoolKey] = scope,
+        "Partner", TRUE (),            // narrowed on dim_activity below
+        FALSE ()                       // Funder or unmapped: no rows (funders get the aggregate report)
+    )
+
+// Role "Scoped viewer" – table filter on dim_activity
+VAR me = USERPRINCIPALNAME ()
+VAR aud = LOOKUPVALUE ( security[Audience], security[UserPrincipalName], me )
+VAR scope = LOOKUPVALUE ( security[Scope], security[UserPrincipalName], me )
+RETURN IF ( aud = "Partner", dim_activity[PartnerKey] = scope, TRUE () )
+
+// Note: LOOKUPVALUE on the small security table is fine here; keep relationships doing the rest
+// (filters propagate only through active relationships). Test with "Test as role" + the Who Am I card.
