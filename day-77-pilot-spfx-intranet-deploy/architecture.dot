@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 77 · PILOT — Preview, Install, Least-privilege, Observe, Test</b><br/><font point-size="13" color="#6B7280">Deploying a finished SharePoint intranet package: test tenant first, two pilot sites, nothing by hand<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  eng [label=<<b>Deployment engineer</b><br/><font point-size="10">time-limited SharePoint Admin</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  gate [label=<<b>pilot.py gates</b><br/><font point-size="10">test first · WhatIf · go-ahead<br/>reconcile · grants · clearances</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_t { label=<<b>Test tenant (first)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  tscripts [label=<<b>PnP scripts 00–14</b><br/><font point-size="10">-WhatIf → Live → -Verify</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_m365 { label=<<b>Production tenant · 2 pilot sites</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  hub [label=<<b>Hub + entity sites</b><br/><font point-size="10">libraries · columns · lists</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cat [label=<<b>App catalog</b><br/><font point-size="10">SPFx .sppkg</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  api [label=<<b>API access page</b><br/><font point-size="10">Global Admin approves Graph</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  pv [label=<<b>Purview labels</b><br/><font point-size="10">executed record · event-based</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_az { label=<<b>Azure</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  fd [label=<<b>Decision service</b><br/><font point-size="10">Function · Node 22</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  fr [label=<<b>Record-folder service</b><br/><font point-size="10">Function · PowerShell</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  kv [label=<<b>Key Vault</b><br/><font point-size="10">Key Vault references</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  ent [label=<<b>Entra ID</b><br/><font point-size="10">managed identity · Sites.Selected</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  src [label=<<b>File shares</b><br/><font point-size="10">Inventory → Preview → Copy<br/>Reconcile → Cutover</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  eng -> tscripts [label="1 · rehearse"]; tscripts -> hub [label="2 · same scripts"];
+  eng -> cat [label="upload"]; cat -> api [label="permission request"];
+  hub -> fr [label="list change", style=dashed]; fr -> ent; fd -> ent; fr -> kv; fd -> kv;
+  ent -> hub [label="2 sites only"]; hub -> pv [style=dotted];
+  src -> hub [label="migrate"]; gate -> eng [label="go / no-go", style=dotted];
+}

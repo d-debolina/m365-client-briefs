@@ -1,0 +1,5 @@
+app,site,role
+func-recordfolders,/sites/cpg-loans,write
+func-recordfolders,/sites/cpg-contracts,write
+func-recordfolders,/sites/cpg-hr,write
+func-decisions,/sites/cpg-loans,read

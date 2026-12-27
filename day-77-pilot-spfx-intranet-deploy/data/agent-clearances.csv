@@ -1,0 +1,4 @@
+agent,site,approved_by,approved,expires
+LoanDeskAgent,/sites/cpg-loans,cio@contoso.example,2027-01-10,2027-04-10
+LoanDeskAgent,/sites/cpg-contracts,,,
+FAQAgent,/sites/cpg-intranet,comms@contoso.example,2026-10-01,2026-12-31
