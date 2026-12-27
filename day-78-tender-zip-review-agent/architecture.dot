@@ -1,0 +1,27 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 78 · TENDER — Take in the ZIP, Extract, Note each file, Draft one review, Engage a human, Request quotes</b><br/><font point-size="13" color="#6B7280">Every file in the ZIP reaches the AI review, and nothing goes to a subcontractor without approval<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  lib [label=<<b>SharePoint: Tenders/Incoming</b><br/><font point-size="10">tender .zip dropped here</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  subgraph cluster_pp { label=<<b>Power Automate / agent flow</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  ext [label=<<b>Extract folder</b><br/><font point-size="10">+ nested ZIP, one level</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  loop [label=<<b>Filter IsFolder = false</b><br/><font point-size="10">Apply to each file · Get file content (Id)</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  od [label=<<b>OneDrive: Convert file</b><br/><font point-size="10">Word / Excel → PDF</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  subgraph cluster_cs { label=<<b>Copilot Studio prompts</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  p1 [label=<<b>per-document-review</b><br/><font point-size="10">JSON per file · basic model</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  p2 [label=<<b>tender-summary</b><br/><font point-size="10">ONE review · standard model</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  man [label=<<b>Manifest</b><br/><font point-size="10">every file: reviewed? why not?</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  list [label=<<b>Tender reviews list</b><br/><font point-size="10">summary · manifest · status</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  appr [label=<<b>Start and wait for an approval</b>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  est [label=<<b>Estimator</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  ol [label=<<b>Outlook drafts</b><br/><font point-size="10">one RFQ per trade · not sent</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lib -> ext [label="file created"]; ext -> loop [label="items"];
+  loop -> od [label=".docx / .xlsx", style=dashed];
+  loop -> p1 [label="each file"]; p1 -> p2 [label="reviews array"];
+  loop -> man [style=dotted]; p2 -> list; man -> list [style=dotted];
+  list -> appr; appr -> est [label="approve / reject", dir=both];
+  appr -> ol [label="only if approved"];
+}

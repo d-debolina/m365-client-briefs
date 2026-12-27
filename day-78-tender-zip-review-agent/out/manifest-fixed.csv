@@ -1,0 +1,11 @@
+path,reached_review,reason
+01-Invitation-to-Tender.pdf,yes,reviewed
+02-Scope-of-Works.docx,yes,converted to PDF first
+03-Bill-of-Quantities.xlsx,yes,converted to PDF first
+Drawings/,skipped,folder entry (filtered on IsFolder)
+Drawings/A-101.pdf,yes,reviewed
+Drawings/A-201.pdf,yes,reviewed
+Drawings/A-301.pdf,yes,reviewed
+Specs/Spec-03-Concrete.pdf,yes,"60 pages, reviewed in 2 parts"
+Addenda.zip,expanded,nested ZIP opened (1 entries)
+Addenda.zip/Addendum-01.pdf,yes,reviewed

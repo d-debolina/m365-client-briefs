@@ -1,0 +1,10 @@
+path,reached_review,reason
+01-Invitation-to-Tender.pdf,yes,reviewed
+02-Scope-of-Works.docx,NO,.docx not accepted by the prompt (PDF/PNG/JPG only)
+03-Bill-of-Quantities.xlsx,NO,.xlsx not accepted by the prompt (PDF/PNG/JPG only)
+Drawings/,NO,"folder entry, not a file"
+Drawings/A-101.pdf,yes,reviewed
+Drawings/A-201.pdf,yes,reviewed
+Drawings/A-301.pdf,yes,reviewed
+Specs/Spec-03-Concrete.pdf,NO,60 pages (limit: fewer than 50)
+Addenda.zip,NO,"nested ZIP, never opened"

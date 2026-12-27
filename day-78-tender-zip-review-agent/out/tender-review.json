@@ -1,0 +1,23 @@
+{
+  "tender": "RCH-2027-014",
+  "documents_reviewed": 8,
+  "closing_date": "2027-03-19",
+  "closing_date_source": "addendum",
+  "trades": [
+    "concrete",
+    "electrical",
+    "glazing",
+    "landscaping",
+    "plumbing",
+    "roofing",
+    "structural steel"
+  ],
+  "risks": [
+    "Asbestos mentioned \u2013 confirm status",
+    "Engineer hold point before pour",
+    "Liquidated damages apply",
+    "Long warranty required",
+    "Retention held"
+  ],
+  "status": "Awaiting estimator review"
+}
