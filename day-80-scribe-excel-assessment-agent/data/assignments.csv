@@ -1,0 +1,4 @@
+AssessmentID,UseCase,AssigneeEmail,WorkbookPath,Status
+AIA-0001,Contract summary assistant,adele.vance@contoso.example,data/workbooks/AIA-0001.xlsx,Draft
+AIA-0002,HR policy Q&A agent,lee.gu@contoso.example,data/workbooks/AIA-0002.xlsx,Draft
+AIA-0003,Invoice coding helper,lee.gu@contoso.example,data/workbooks/AIA-0003.xlsx,Submitted

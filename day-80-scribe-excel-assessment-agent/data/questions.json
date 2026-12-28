@@ -1,0 +1,258 @@
+[
+  {
+    "id": "Q01",
+    "text": "Who owns this AI use case?",
+    "options": [
+      "Named business owner",
+      "IT only",
+      "No owner yet"
+    ],
+    "weights": [
+      0,
+      1,
+      3
+    ],
+    "answerCell": "C5",
+    "rationaleCell": "D5"
+  },
+  {
+    "id": "Q02",
+    "text": "What does the AI system do?",
+    "options": [
+      "Summarise or draft",
+      "Recommend",
+      "Decide automatically"
+    ],
+    "weights": [
+      0,
+      2,
+      4
+    ],
+    "answerCell": "C6",
+    "rationaleCell": "D6"
+  },
+  {
+    "id": "Q03",
+    "text": "Does it process personal data?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      3,
+      0,
+      2
+    ],
+    "answerCell": "C7",
+    "rationaleCell": "D7"
+  },
+  {
+    "id": "Q04",
+    "text": "Does it process special-category data (health, biometrics)?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      4,
+      0,
+      3
+    ],
+    "answerCell": "C8",
+    "rationaleCell": "D8"
+  },
+  {
+    "id": "Q05",
+    "text": "Who sees the output?",
+    "options": [
+      "Internal staff only",
+      "Customers",
+      "The public"
+    ],
+    "weights": [
+      0,
+      2,
+      3
+    ],
+    "answerCell": "C9",
+    "rationaleCell": "D9"
+  },
+  {
+    "id": "Q06",
+    "text": "Is a human reviewing every output before use?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      0,
+      3,
+      2
+    ],
+    "answerCell": "C10",
+    "rationaleCell": "D10"
+  },
+  {
+    "id": "Q07",
+    "text": "Can affected people contest a result?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      0,
+      2,
+      1
+    ],
+    "answerCell": "C11",
+    "rationaleCell": "D11"
+  },
+  {
+    "id": "Q08",
+    "text": "Where is the model hosted?",
+    "options": [
+      "Our Microsoft tenant",
+      "Approved vendor",
+      "Unapproved / unknown"
+    ],
+    "weights": [
+      0,
+      1,
+      4
+    ],
+    "answerCell": "C12",
+    "rationaleCell": "D12"
+  },
+  {
+    "id": "Q09",
+    "text": "Is the data used to train a vendor model?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      3,
+      0,
+      2
+    ],
+    "answerCell": "C13",
+    "rationaleCell": "D13"
+  },
+  {
+    "id": "Q10",
+    "text": "Is there a data processing agreement?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      0,
+      3,
+      2
+    ],
+    "answerCell": "C14",
+    "rationaleCell": "D14"
+  },
+  {
+    "id": "Q11",
+    "text": "Has the use case been tested for bias?",
+    "options": [
+      "Yes, documented",
+      "Partly",
+      "No"
+    ],
+    "weights": [
+      0,
+      1,
+      3
+    ],
+    "answerCell": "C15",
+    "rationaleCell": "D15"
+  },
+  {
+    "id": "Q12",
+    "text": "Is usage logged and auditable?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      0,
+      2,
+      1
+    ],
+    "answerCell": "C16",
+    "rationaleCell": "D16"
+  },
+  {
+    "id": "Q13",
+    "text": "How many people will use it?",
+    "options": [
+      "Under 20",
+      "20 to 200",
+      "Over 200"
+    ],
+    "weights": [
+      0,
+      1,
+      2
+    ],
+    "answerCell": "C17",
+    "rationaleCell": "D17"
+  },
+  {
+    "id": "Q14",
+    "text": "Could an error cause financial or legal harm?",
+    "options": [
+      "Unlikely",
+      "Possible",
+      "Likely"
+    ],
+    "weights": [
+      0,
+      2,
+      4
+    ],
+    "answerCell": "C18",
+    "rationaleCell": "D18"
+  },
+  {
+    "id": "Q15",
+    "text": "Is there a fallback if the AI is unavailable?",
+    "options": [
+      "Yes",
+      "No",
+      "Not sure"
+    ],
+    "weights": [
+      0,
+      2,
+      1
+    ],
+    "answerCell": "C19",
+    "rationaleCell": "D19"
+  },
+  {
+    "id": "Q16",
+    "text": "Has security reviewed the integration?",
+    "options": [
+      "Yes",
+      "Scheduled",
+      "No"
+    ],
+    "weights": [
+      0,
+      1,
+      3
+    ],
+    "answerCell": "C20",
+    "rationaleCell": "D20"
+  }
+]
