@@ -1,0 +1,41 @@
+RequestID,Title,Department,Requester,Quantity,UnitPrice,Total,Supplier,Status,Created,ManagerDecisionAt,FinanceDecisionAt
+PR-2027-0001,Team training course,Marketing,patti.fernandez@contoso.example,1,1850,1850,Northwind Office,Rejected by manager,2027-02-11T11:00,2027-02-12T03:00,
+PR-2027-0002,Printer toner pack,Operations,lee.gu@contoso.example,1,95,95,Northwind Office,Draft,2027-01-16T10:00,,
+PR-2027-0003,Team training course,HR,lee.gu@contoso.example,5,1850,9250,Litware Training,Pending finance,2027-01-27T10:00,2027-01-27T17:00,
+PR-2027-0004,Printer toner pack,Operations,patti.fernandez@contoso.example,5,95,475,Fabrikam Supplies,Approved,2027-02-20T16:00,2027-02-23T02:00,2027-02-23T10:00
+PR-2027-0005,Trade show banner,Operations,johanna.lorenz@contoso.example,1,260,260,Tailspin Tech,Pending manager,2027-01-29T13:00,,
+PR-2027-0006,Software licence (annual),HR,adele.vance@contoso.example,1,1200,1200,Northwind Office,Pending manager,2027-01-08T09:00,,
+PR-2027-0007,Trade show banner,IT,pradeep.gupta@contoso.example,5,260,1300,Fabrikam Supplies,Approved,2027-01-21T14:00,2027-01-23T00:00,2027-01-23T21:00
+PR-2027-0008,Monitor 27in,Facilities,adele.vance@contoso.example,1,280,280,Northwind Office,Approved,2027-01-05T15:00,2027-01-07T09:00,2027-01-07T11:00
+PR-2027-0009,Team training course,HR,johanna.lorenz@contoso.example,2,1850,3700,Northwind Office,Pending manager,2027-01-18T12:00,,
+PR-2027-0010,Team training course,Marketing,pradeep.gupta@contoso.example,1,1850,1850,Northwind Office,Pending manager,2027-02-07T09:00,,
+PR-2027-0011,Cleaning supplies,HR,henrietta.mueller@contoso.example,1,75,75,Tailspin Tech,Rejected by manager,2027-01-15T16:00,2027-01-16T00:00,
+PR-2027-0012,Software licence (annual),HR,lee.gu@contoso.example,2,1200,2400,Tailspin Tech,Rejected by manager,2027-02-20T12:00,2027-02-23T00:00,
+PR-2027-0013,Conference speakerphone,Marketing,adele.vance@contoso.example,1,310,310,Fabrikam Supplies,Draft,2027-01-06T13:00,,
+PR-2027-0014,Safety boots,Operations,miriam.graham@contoso.example,5,140,700,Litware Training,Pending manager,2027-02-18T13:00,,
+PR-2027-0015,Software licence (annual),Facilities,miriam.graham@contoso.example,1,1200,1200,Tailspin Tech,Rejected by finance,2027-02-05T13:00,2027-02-07T16:00,2027-02-08T09:00
+PR-2027-0016,Conference speakerphone,Marketing,joni.sherman@contoso.example,5,310,1550,Tailspin Tech,Approved,2027-03-01T12:00,2027-03-04T00:00,2027-03-06T01:00
+PR-2027-0017,Conference speakerphone,Facilities,henrietta.mueller@contoso.example,3,310,930,Litware Training,Approved,2027-02-03T16:00,2027-02-04T23:00,2027-02-07T11:00
+PR-2027-0018,Safety boots,HR,henrietta.mueller@contoso.example,3,140,420,Tailspin Tech,Approved,2027-01-23T10:00,2027-01-23T15:00,2027-01-25T23:00
+PR-2027-0019,Trade show banner,Marketing,johanna.lorenz@contoso.example,1,260,260,Fabrikam Supplies,Approved,2027-02-26T16:00,2027-02-27T12:00,2027-03-02T01:00
+PR-2027-0020,Safety boots,IT,johanna.lorenz@contoso.example,1,140,140,Litware Training,Rejected by manager,2027-01-25T10:00,2027-01-27T10:00,
+PR-2027-0021,Printer toner pack,Marketing,miriam.graham@contoso.example,1,95,95,Fabrikam Supplies,Draft,2027-02-05T16:00,,
+PR-2027-0022,Cleaning supplies,HR,grady.archie@contoso.example,3,75,225,Tailspin Tech,Pending finance,2027-02-11T12:00,2027-02-12T00:00,
+PR-2027-0023,Printer toner pack,Marketing,miriam.graham@contoso.example,1,95,95,Tailspin Tech,Approved,2027-01-30T11:00,2027-02-01T00:00,2027-02-01T08:00
+PR-2027-0024,Ergonomic chair,Operations,nestor.wilke@contoso.example,1,420,420,Northwind Office,Rejected by finance,2027-02-15T16:00,2027-02-16T05:00,2027-02-19T01:00
+PR-2027-0025,Conference speakerphone,IT,patti.fernandez@contoso.example,5,310,1550,Litware Training,Pending manager,2027-01-24T15:00,,
+PR-2027-0026,Software licence (annual),IT,henrietta.mueller@contoso.example,3,1200,3600,Tailspin Tech,Pending finance,2027-01-19T10:00,2027-01-21T10:00,
+PR-2027-0027,Team training course,Operations,grady.archie@contoso.example,1,1850,1850,Northwind Office,Approved,2027-02-13T12:00,2027-02-15T20:00,2027-02-18T00:00
+PR-2027-0028,Cleaning supplies,Facilities,lee.gu@contoso.example,2,75,150,Northwind Office,Rejected by manager,2027-02-27T09:00,2027-03-01T11:00,
+PR-2027-0029,Safety boots,IT,joni.sherman@contoso.example,1,140,140,Tailspin Tech,Approved,2027-01-18T12:00,2027-01-19T12:00,2027-01-20T03:00
+PR-2027-0030,Safety boots,Facilities,patti.fernandez@contoso.example,3,140,420,Fabrikam Supplies,Pending finance,2027-01-26T14:00,2027-01-27T08:00,
+PR-2027-0031,Printer toner pack,IT,grady.archie@contoso.example,5,95,475,Fabrikam Supplies,Draft,2027-01-24T11:00,,
+PR-2027-0032,Cleaning supplies,Facilities,patti.fernandez@contoso.example,1,75,75,Litware Training,Pending finance,2027-02-05T10:00,2027-02-07T18:00,
+PR-2027-0033,Printer toner pack,HR,nestor.wilke@contoso.example,2,95,190,Fabrikam Supplies,Approved,2027-01-25T13:00,2027-01-27T20:00,2027-01-29T00:00
+PR-2027-0034,Cleaning supplies,IT,joni.sherman@contoso.example,3,75,225,Northwind Office,Approved,2027-01-23T16:00,2027-01-24T01:00,2027-01-25T19:00
+PR-2027-0035,Trade show banner,HR,lee.gu@contoso.example,1,260,260,Tailspin Tech,Approved,2027-01-13T13:00,2027-01-13T14:00,2027-01-15T09:00
+PR-2027-0036,Printer toner pack,IT,lee.gu@contoso.example,3,95,285,Tailspin Tech,Approved,2027-02-18T10:00,2027-02-19T03:00,2027-02-20T14:00
+PR-2027-0037,Conference speakerphone,IT,joni.sherman@contoso.example,1,310,310,Fabrikam Supplies,Pending manager,2027-02-05T16:00,,
+PR-2027-0038,Trade show banner,Operations,grady.archie@contoso.example,2,260,520,Northwind Office,Approved,2027-02-11T11:00,2027-02-11T21:00,2027-02-14T06:00
+PR-2027-0039,Safety boots,HR,pradeep.gupta@contoso.example,5,140,700,Northwind Office,Rejected by finance,2027-01-05T13:00,2027-01-07T12:00,2027-01-10T01:00
+PR-2027-0040,Monitor 27in,Marketing,adele.vance@contoso.example,3,280,840,Northwind Office,Rejected by manager,2027-01-05T09:00,2027-01-07T15:00,

@@ -1,0 +1,19 @@
+{
+  "requests": 40,
+  "by_status": {
+    "Approved": 15,
+    "Draft": 4,
+    "Pending finance": 5,
+    "Pending manager": 7,
+    "Rejected by finance": 3,
+    "Rejected by manager": 6
+  },
+  "approved_spend_by_department": {
+    "Facilities": 1210.0,
+    "HR": 870.0,
+    "IT": 1950.0,
+    "Marketing": 1905.0,
+    "Operations": 2845.0
+  },
+  "avg_hours_to_full_approval": 66.4
+}

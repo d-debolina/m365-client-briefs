@@ -1,0 +1,14 @@
+-- SPEND Power BI measures. Source: SharePoint Online list connector (Implementation 2.0) on 'Purchase Requests'.
+Requests            = COUNTROWS ( 'Purchase Requests' )
+Approved Spend      = CALCULATE ( SUM ( 'Purchase Requests'[Total] ), 'Purchase Requests'[Status] = "Approved" )
+Pending Requests    = CALCULATE ( [Requests], 'Purchase Requests'[Status] IN { "Pending manager", "Pending finance" } )
+Rejection Rate      = DIVIDE ( CALCULATE ( [Requests], LEFT ( 'Purchase Requests'[Status], 8 ) = "Rejected" ), [Requests] )
+Avg Hours To Manager =
+    AVERAGEX (
+        FILTER ( 'Purchase Requests', NOT ISBLANK ( 'Purchase Requests'[ManagerDecisionAt] ) ),
+        DATEDIFF ( 'Purchase Requests'[Created], 'Purchase Requests'[ManagerDecisionAt], MINUTE ) / 60 )
+Avg Hours To Approval =
+    AVERAGEX (
+        FILTER ( 'Purchase Requests', 'Purchase Requests'[Status] = "Approved" ),
+        DATEDIFF ( 'Purchase Requests'[Created], 'Purchase Requests'[FinanceDecisionAt], MINUTE ) / 60 )
+Budget Used %       = DIVIDE ( [Approved Spend], SUM ( Departments[MonthlyBudget] ) )

@@ -1,0 +1,5 @@
+Setting,Value
+FinanceApprover,finance.team@contoso.example
+FinanceThreshold,0
+ReminderAfterHours,48
+EscalateAfterHours,96
