@@ -1,0 +1,28 @@
+id,workstream,task,start_week,weeks,depends_on,essential,gate
+P01,Foundation,"Inventory: users, admins, devices, apps, sharing, licences assigned",1,1,,Y,G0
+P02,Foundation,"Two break-glass accounts (cloud-only, FIDO2), monitored sign-in alert",1,1,,Y,G0
+P03,Foundation,"Rollback plan, change calendar, comms plan, pilot group named",1,1,,Y,G0
+I01,Identity,MFA registration campaign (Authenticator / passkeys),2,2,P01,Y,G1
+I02,Identity,"Conditional Access baseline in report-only (block legacy auth, MFA all, admins phishing-resistant)",2,1,P02,Y,G1
+I03,Identity,Conditional Access baseline switched On after 7+ days of report-only review,4,1,"I01,I02",Y,G1
+I04,Identity,"PIM: move standing admins to eligible, approval for Global Admin / Privileged Role Admin",2,1,P02,Y,G1
+I05,Identity,"Risk-based CA (sign-in + user risk) in report-only, then On",5,2,I03,N,G3
+D01,Devices,"Intune tenant set-up: enrolment restrictions, Apple MDM push certificate, ABM token, Autopilot profiles",2,1,P01,Y,G2
+D02,Devices,"Compliance policies + security baselines, pilot devices (IT)",3,1,D01,Y,G2
+D03,Devices,Windows wave 1-3 enrolment (Autopilot / co-existing devices),4,2,D02,Y,G2
+D04,Devices,"macOS wave enrolment (ADE for ABM devices, Company Portal for the rest)",4,3,D02,N,G2
+D05,Devices,"Require compliant device in Conditional Access (report-only, then On)",7,1,"D03,D04,I03",N,G3
+X01,Defender,"Defender for Endpoint onboarding via Intune (Windows EDR policy, macOS profiles)",4,1,D02,Y,G2
+X02,Defender,Defender for Office 365: preset security policies (Standard then Strict for VIPs),2,1,P01,Y,G1
+X03,Defender,"Defender XDR: incident queue, alert routing, attack simulation training",6,2,"X01,X02",N,G3
+C01,Purview,"Label taxonomy agreed; labels published to pilot, default label for documents",5,1,P01,N,G4
+C02,Purview,"Container labels for Teams/SharePoint, default library labels on sensitive sites",6,2,C01,N,G4
+C03,Purview,"DLP in simulation, then policy tips, then block (staged)",6,4,C01,N,G4
+C04,Purview,Insider Risk Management: data leaks policy + Adaptive Protection (pseudonymised),10,1,C03,N,G4
+C05,Purview,"eDiscovery (new experience) cases + roles, Audit retention checked",7,1,P01,N,G4
+G01,Collaboration,"SharePoint / OneDrive / Teams sharing defaults, guest expiry, site ownership",5,1,I03,Y,G3
+B01,Backup,"Microsoft 365 Backup policies (SharePoint, OneDrive, Exchange) for agreed scope",4,1,P01,Y,G3
+B02,Backup,"Restore tests: one file, one site, one mailbox, timed and logged",5,1,B01,Y,G3
+H01,Handover,"As-built documentation, admin training, runbooks",11,1,"C02,C04,C05,X03,D05",N,G5
+H02,Handover,30-day hypercare starts; support model for 12 months agreed,12,1,H01,N,G5
+H03,Handover,Essential-track handover (if the client stops at 6 weeks),6,1,"I03,I04,D03,X01,X02,G01,B02",Y,G5

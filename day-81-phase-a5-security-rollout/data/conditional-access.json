@@ -1,0 +1,50 @@
+[
+  {
+    "name": "CA01 Block legacy authentication",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "All",
+    "exclude": [
+      "BreakGlass"
+    ]
+  },
+  {
+    "name": "CA02 Require MFA for all users",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "All",
+    "exclude": [
+      "BreakGlass"
+    ]
+  },
+  {
+    "name": "CA03 Phishing-resistant MFA for admin roles",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "DirectoryRoles",
+    "exclude": [
+      "BreakGlass"
+    ]
+  },
+  {
+    "name": "CA04 Secure MFA registration",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "All",
+    "exclude": [
+      "BreakGlass"
+    ]
+  },
+  {
+    "name": "CA05 Require compliant device (pilot)",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "Pilot",
+    "exclude": [
+      "BreakGlass"
+    ]
+  },
+  {
+    "name": "CA06 Sign-in risk high: require MFA",
+    "state": "enabledForReportingButNotEnforced",
+    "users": "All",
+    "exclude": [
+      "BreakGlass"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+test_id,what,restore_to,started,finished,result,notes
+RT1,One file from site-03 (granular restore),new location,2027-03-10 10:00,2027-03-10 10:18,Pass,"file opens, version correct"
+RT2,Whole site site-07 (express restore point),new location,2027-03-10 11:00,2027-03-10 12:05,Pass,permissions checked
+RT3,"Mailbox mailbox-012, one folder",new folder,2027-03-10 13:00,,,waiting

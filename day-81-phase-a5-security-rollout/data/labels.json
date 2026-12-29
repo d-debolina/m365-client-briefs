@@ -1,0 +1,27 @@
+{
+  "default_document_label": "Confidential\\All staff",
+  "default_email_label": "General",
+  "labels": [
+    {
+      "name": "Public",
+      "encrypt": false
+    },
+    {
+      "name": "General",
+      "encrypt": false
+    },
+    {
+      "name": "Confidential\\All staff",
+      "encrypt": false,
+      "note": "encryption added in a later milestone"
+    },
+    {
+      "name": "Confidential\\Trusted people",
+      "encrypt": true
+    },
+    {
+      "name": "Highly confidential\\Named people",
+      "encrypt": true
+    }
+  ]
+}

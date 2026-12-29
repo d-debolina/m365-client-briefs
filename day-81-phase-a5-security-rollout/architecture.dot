@@ -1,0 +1,38 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 81 · PHASE — Protect identities, Harden devices, Arm the defenders, Seal the data, Evidence &amp; handover</b><br/><font point-size="13" color="#6B7280">A gated Microsoft 365 A5/E5 security and compliance rollout: 6-week essential track, 12-week full plan<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  lead [label=<<b>Delivery lead</b><br/><font point-size="10">plan.csv · gates.md</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  chk [label=<<b>phase.py</b><br/><font point-size="10">dependencies · 6/12-week fit · CA · DLP</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  subgraph cluster_id { label=<<b>P · Protect identities (Entra ID P2)</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  ca [label=<<b>Conditional Access</b><br/><font point-size="10">report-only → On · break-glass excluded</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  pim [label=<<b>PIM</b><br/><font point-size="10">eligible admins · approval</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  subgraph cluster_dev { label=<<b>H · Harden devices (Intune)</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  int [label=<<b>Intune</b><br/><font point-size="10">Autopilot · Apple ADE · compliance</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  dev [label=<<b>~750 devices</b><br/><font point-size="10">Windows + macOS, in waves</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  }
+  subgraph cluster_xdr { label=<<b>A · Arm the defenders (Defender XDR)</b>>; fontsize=13; style="rounded,dashed"; color="#C2410C"; fontcolor="#C2410C";
+  mde [label=<<b>Defender for Endpoint</b><br/><font point-size="10">onboarded through Intune</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  mdo [label=<<b>Defender for Office 365</b><br/><font point-size="10">preset policies</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  inc [label=<<b>Incident queue</b><br/><font point-size="10">one view across workloads</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  }
+  subgraph cluster_pv { label=<<b>S · Seal the data (Purview)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  lab [label=<<b>Sensitivity labels</b><br/><font point-size="10">default + container labels</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  dlp [label=<<b>DLP</b><br/><font point-size="10">simulation → tips → block</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  irm [label=<<b>Insider Risk + eDiscovery</b><br/><font point-size="10">pseudonymised · new experience</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_col { label=<<b>Collaboration + backup</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  spo [label=<<b>SharePoint · OneDrive · Teams</b><br/><font point-size="10">sharing defaults · guest expiry</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  bk [label=<<b>Microsoft 365 Backup</b><br/><font point-size="10">pay-as-you-go · timed restore tests</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  out [label=<<b>E · Evidence &amp; handover</b><br/><font point-size="10">gate evidence · as-built · training</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  lead -> chk; chk -> ca [label="week 2–4"]; ca -> pim [style=dotted];
+  chk -> int [label="week 2–7"]; int -> dev; int -> mde [label="EDR policy"];
+  dev -> ca [label="compliant device", style=dashed];
+  mde -> inc; mdo -> inc;
+  chk -> lab [label="week 5–10"]; lab -> dlp; dlp -> irm [label="Adaptive Protection"];
+  chk -> spo [label="week 5"]; spo -> bk;
+  inc -> out; irm -> out; bk -> out [label="restore log"]; pim -> out;
+}

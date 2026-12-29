@@ -1,0 +1,241 @@
+type,name,size_gib,second_stage_recycle_gib,critical
+SharePoint site,site-01,103.6,0.3,Yes
+SharePoint site,site-02,44.0,0.3,Yes
+SharePoint site,site-03,116.0,0.7,Yes
+SharePoint site,site-04,6.4,2.8,Yes
+SharePoint site,site-05,49.5,2.3,Yes
+SharePoint site,site-06,115.6,1.1,Yes
+SharePoint site,site-07,11.5,0.2,Yes
+SharePoint site,site-08,113.8,0.5,Yes
+SharePoint site,site-09,87.0,2.6,Yes
+SharePoint site,site-10,34.1,4.9,Yes
+SharePoint site,site-11,56.4,0.8,Yes
+SharePoint site,site-12,105.5,2.5,Yes
+SharePoint site,site-13,98.6,3.8,Yes
+SharePoint site,site-14,93.7,4.5,Yes
+SharePoint site,site-15,36.4,0.1,Yes
+SharePoint site,site-16,83.4,0.5,No
+SharePoint site,site-17,105.4,0.7,No
+SharePoint site,site-18,63.8,4.3,No
+SharePoint site,site-19,5.5,3.3,No
+SharePoint site,site-20,40.5,4.5,No
+SharePoint site,site-21,74.3,1.2,No
+SharePoint site,site-22,58.0,3.7,No
+SharePoint site,site-23,66.2,5.3,No
+SharePoint site,site-24,110.1,2.0,No
+SharePoint site,site-25,110.9,1.5,No
+SharePoint site,site-26,24.6,3.0,No
+SharePoint site,site-27,69.4,3.0,No
+SharePoint site,site-28,83.4,1.0,No
+SharePoint site,site-29,52.7,1.2,No
+SharePoint site,site-30,75.2,2.9,No
+SharePoint site,site-31,55.0,2.0,No
+SharePoint site,site-32,29.2,3.0,No
+SharePoint site,site-33,95.0,4.1,No
+SharePoint site,site-34,103.0,4.4,No
+SharePoint site,site-35,59.8,1.9,No
+SharePoint site,site-36,60.0,2.6,No
+SharePoint site,site-37,97.9,1.0,No
+SharePoint site,site-38,22.5,5.1,No
+SharePoint site,site-39,81.3,0.3,No
+SharePoint site,site-40,62.2,5.6,No
+OneDrive,onedrive-001,21.4,1.3,Yes
+OneDrive,onedrive-002,14.5,1.7,Yes
+OneDrive,onedrive-003,18.0,1.7,Yes
+OneDrive,onedrive-004,35.0,0.3,Yes
+OneDrive,onedrive-005,26.6,1.7,Yes
+OneDrive,onedrive-006,32.6,1.0,Yes
+OneDrive,onedrive-007,15.3,0.8,Yes
+OneDrive,onedrive-008,28.3,0.8,Yes
+OneDrive,onedrive-009,27.2,1.8,Yes
+OneDrive,onedrive-010,33.5,0.5,Yes
+OneDrive,onedrive-011,23.3,1.2,Yes
+OneDrive,onedrive-012,17.6,0.1,Yes
+OneDrive,onedrive-013,2.4,1.9,Yes
+OneDrive,onedrive-014,14.6,0.2,Yes
+OneDrive,onedrive-015,9.8,0.8,Yes
+OneDrive,onedrive-016,25.5,1.6,Yes
+OneDrive,onedrive-017,14.3,0.2,Yes
+OneDrive,onedrive-018,4.8,0.5,Yes
+OneDrive,onedrive-019,18.5,1.9,Yes
+OneDrive,onedrive-020,21.9,1.6,Yes
+OneDrive,onedrive-021,8.8,1.0,Yes
+OneDrive,onedrive-022,38.8,2.0,Yes
+OneDrive,onedrive-023,21.8,0.5,Yes
+OneDrive,onedrive-024,11.0,0.4,Yes
+OneDrive,onedrive-025,15.5,1.1,Yes
+OneDrive,onedrive-026,10.8,1.2,Yes
+OneDrive,onedrive-027,22.5,1.1,Yes
+OneDrive,onedrive-028,4.0,1.0,Yes
+OneDrive,onedrive-029,4.3,2.0,Yes
+OneDrive,onedrive-030,37.9,0.8,Yes
+OneDrive,onedrive-031,17.1,0.5,No
+OneDrive,onedrive-032,4.0,0.2,No
+OneDrive,onedrive-033,11.0,1.1,No
+OneDrive,onedrive-034,19.5,1.1,No
+OneDrive,onedrive-035,12.6,1.7,No
+OneDrive,onedrive-036,10.4,0.8,No
+OneDrive,onedrive-037,19.6,1.2,No
+OneDrive,onedrive-038,28.5,1.3,No
+OneDrive,onedrive-039,17.2,1.9,No
+OneDrive,onedrive-040,20.4,0.3,No
+OneDrive,onedrive-041,21.7,1.3,No
+OneDrive,onedrive-042,6.4,1.6,No
+OneDrive,onedrive-043,11.4,1.9,No
+OneDrive,onedrive-044,23.3,0.4,No
+OneDrive,onedrive-045,33.9,1.2,No
+OneDrive,onedrive-046,6.2,1.2,No
+OneDrive,onedrive-047,24.9,1.7,No
+OneDrive,onedrive-048,25.8,1.8,No
+OneDrive,onedrive-049,3.9,0.3,No
+OneDrive,onedrive-050,1.4,1.9,No
+OneDrive,onedrive-051,29.4,1.3,No
+OneDrive,onedrive-052,29.3,1.5,No
+OneDrive,onedrive-053,27.4,1.3,No
+OneDrive,onedrive-054,5.4,0.7,No
+OneDrive,onedrive-055,19.2,0.5,No
+OneDrive,onedrive-056,14.9,1.7,No
+OneDrive,onedrive-057,23.0,0.2,No
+OneDrive,onedrive-058,14.8,2.0,No
+OneDrive,onedrive-059,4.5,1.2,No
+OneDrive,onedrive-060,5.1,1.7,No
+OneDrive,onedrive-061,25.5,1.1,No
+OneDrive,onedrive-062,32.4,1.2,No
+OneDrive,onedrive-063,28.5,1.6,No
+OneDrive,onedrive-064,36.3,1.9,No
+OneDrive,onedrive-065,32.2,0.6,No
+OneDrive,onedrive-066,7.1,1.1,No
+OneDrive,onedrive-067,11.4,0.2,No
+OneDrive,onedrive-068,28.7,2.0,No
+OneDrive,onedrive-069,6.6,0.2,No
+OneDrive,onedrive-070,21.0,1.7,No
+OneDrive,onedrive-071,14.9,0.9,No
+OneDrive,onedrive-072,8.6,0.2,No
+OneDrive,onedrive-073,31.7,0.3,No
+OneDrive,onedrive-074,31.3,0.2,No
+OneDrive,onedrive-075,7.1,1.0,No
+OneDrive,onedrive-076,30.8,1.1,No
+OneDrive,onedrive-077,30.2,0.9,No
+OneDrive,onedrive-078,7.5,1.0,No
+OneDrive,onedrive-079,29.0,1.3,No
+OneDrive,onedrive-080,16.6,1.0,No
+OneDrive,onedrive-081,16.3,0.3,No
+OneDrive,onedrive-082,29.9,0.2,No
+OneDrive,onedrive-083,20.7,0.7,No
+OneDrive,onedrive-084,12.7,0.2,No
+OneDrive,onedrive-085,21.2,1.0,No
+OneDrive,onedrive-086,3.5,1.4,No
+OneDrive,onedrive-087,24.5,1.1,No
+OneDrive,onedrive-088,14.6,1.0,No
+OneDrive,onedrive-089,31.7,2.0,No
+OneDrive,onedrive-090,30.0,1.6,No
+OneDrive,onedrive-091,17.1,2.0,No
+OneDrive,onedrive-092,32.1,1.3,No
+OneDrive,onedrive-093,35.3,0.4,No
+OneDrive,onedrive-094,15.5,1.9,No
+OneDrive,onedrive-095,16.4,0.8,No
+OneDrive,onedrive-096,24.2,0.9,No
+OneDrive,onedrive-097,5.9,1.4,No
+OneDrive,onedrive-098,14.8,1.0,No
+OneDrive,onedrive-099,9.9,0.4,No
+OneDrive,onedrive-100,4.7,1.3,No
+OneDrive,onedrive-101,13.4,1.9,No
+OneDrive,onedrive-102,28.0,1.2,No
+OneDrive,onedrive-103,21.7,0.8,No
+OneDrive,onedrive-104,1.5,0.4,No
+OneDrive,onedrive-105,33.9,0.5,No
+OneDrive,onedrive-106,10.2,1.4,No
+OneDrive,onedrive-107,32.1,0.7,No
+OneDrive,onedrive-108,22.4,0.6,No
+OneDrive,onedrive-109,30.3,0.1,No
+OneDrive,onedrive-110,29.0,1.6,No
+OneDrive,onedrive-111,16.7,0.9,No
+OneDrive,onedrive-112,18.2,0.9,No
+OneDrive,onedrive-113,10.3,0.7,No
+OneDrive,onedrive-114,22.8,1.6,No
+OneDrive,onedrive-115,3.1,0.3,No
+OneDrive,onedrive-116,36.8,1.8,No
+OneDrive,onedrive-117,39.4,0.6,No
+OneDrive,onedrive-118,21.5,0.2,No
+OneDrive,onedrive-119,38.2,1.4,No
+OneDrive,onedrive-120,13.8,1.4,No
+Mailbox,mailbox-001,19.8,1.1,Yes
+Mailbox,mailbox-002,2.8,1.0,Yes
+Mailbox,mailbox-003,9.6,1.1,Yes
+Mailbox,mailbox-004,27.5,1.5,Yes
+Mailbox,mailbox-005,16.0,0.9,Yes
+Mailbox,mailbox-006,16.3,0.7,Yes
+Mailbox,mailbox-007,14.2,1.4,Yes
+Mailbox,mailbox-008,20.7,0.0,Yes
+Mailbox,mailbox-009,26.2,0.7,Yes
+Mailbox,mailbox-010,17.0,1.0,Yes
+Mailbox,mailbox-011,5.1,0.1,Yes
+Mailbox,mailbox-012,3.2,1.1,Yes
+Mailbox,mailbox-013,8.5,1.3,Yes
+Mailbox,mailbox-014,6.0,1.2,Yes
+Mailbox,mailbox-015,29.2,1.1,Yes
+Mailbox,mailbox-016,10.0,0.2,Yes
+Mailbox,mailbox-017,21.4,0.5,Yes
+Mailbox,mailbox-018,26.5,0.0,Yes
+Mailbox,mailbox-019,22.5,1.1,Yes
+Mailbox,mailbox-020,4.5,0.5,Yes
+Mailbox,mailbox-021,26.2,0.8,Yes
+Mailbox,mailbox-022,15.3,1.3,Yes
+Mailbox,mailbox-023,25.0,0.4,Yes
+Mailbox,mailbox-024,4.4,0.6,Yes
+Mailbox,mailbox-025,3.8,1.3,Yes
+Mailbox,mailbox-026,24.1,0.4,No
+Mailbox,mailbox-027,17.0,1.1,No
+Mailbox,mailbox-028,26.4,0.5,No
+Mailbox,mailbox-029,20.7,0.4,No
+Mailbox,mailbox-030,12.1,0.4,No
+Mailbox,mailbox-031,14.8,0.8,No
+Mailbox,mailbox-032,22.6,1.4,No
+Mailbox,mailbox-033,4.3,0.6,No
+Mailbox,mailbox-034,8.5,0.8,No
+Mailbox,mailbox-035,24.9,0.9,No
+Mailbox,mailbox-036,26.0,0.5,No
+Mailbox,mailbox-037,25.3,0.2,No
+Mailbox,mailbox-038,6.7,0.7,No
+Mailbox,mailbox-039,14.9,0.9,No
+Mailbox,mailbox-040,16.2,0.9,No
+Mailbox,mailbox-041,13.3,1.1,No
+Mailbox,mailbox-042,27.3,0.3,No
+Mailbox,mailbox-043,11.1,0.3,No
+Mailbox,mailbox-044,22.0,1.4,No
+Mailbox,mailbox-045,11.7,1.0,No
+Mailbox,mailbox-046,26.7,0.6,No
+Mailbox,mailbox-047,22.5,1.2,No
+Mailbox,mailbox-048,24.5,0.4,No
+Mailbox,mailbox-049,8.5,0.9,No
+Mailbox,mailbox-050,9.9,0.3,No
+Mailbox,mailbox-051,3.7,1.2,No
+Mailbox,mailbox-052,18.9,0.4,No
+Mailbox,mailbox-053,1.2,0.7,No
+Mailbox,mailbox-054,15.1,0.6,No
+Mailbox,mailbox-055,15.7,1.5,No
+Mailbox,mailbox-056,23.3,1.0,No
+Mailbox,mailbox-057,1.9,0.6,No
+Mailbox,mailbox-058,8.5,0.9,No
+Mailbox,mailbox-059,19.9,0.5,No
+Mailbox,mailbox-060,15.3,0.8,No
+Mailbox,mailbox-061,23.9,0.8,No
+Mailbox,mailbox-062,26.8,1.4,No
+Mailbox,mailbox-063,15.8,0.1,No
+Mailbox,mailbox-064,18.7,0.9,No
+Mailbox,mailbox-065,22.0,1.5,No
+Mailbox,mailbox-066,5.0,0.2,No
+Mailbox,mailbox-067,21.4,1.1,No
+Mailbox,mailbox-068,7.9,1.0,No
+Mailbox,mailbox-069,13.9,1.2,No
+Mailbox,mailbox-070,9.2,0.4,No
+Mailbox,mailbox-071,22.6,1.4,No
+Mailbox,mailbox-072,29.4,0.7,No
+Mailbox,mailbox-073,20.5,1.1,No
+Mailbox,mailbox-074,27.3,1.3,No
+Mailbox,mailbox-075,12.1,0.3,No
+Mailbox,mailbox-076,29.5,1.2,No
+Mailbox,mailbox-077,18.3,0.1,No
+Mailbox,mailbox-078,23.3,1.3,No
+Mailbox,mailbox-079,25.4,1.2,No
+Mailbox,mailbox-080,13.6,0.1,No

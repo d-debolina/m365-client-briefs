@@ -1,0 +1,45 @@
+[
+  {
+    "policy": "DLP-A Student / staff ID numbers shared externally",
+    "stages": [
+      {
+        "mode": "simulation",
+        "days": 14
+      },
+      {
+        "mode": "policy tips",
+        "days": 14
+      },
+      {
+        "mode": "block with override",
+        "days": 0
+      }
+    ]
+  },
+  {
+    "policy": "DLP-B Payment card numbers",
+    "stages": [
+      {
+        "mode": "simulation",
+        "days": 14
+      },
+      {
+        "mode": "block",
+        "days": 0
+      }
+    ]
+  },
+  {
+    "policy": "DLP-C Highly confidential label leaving the tenant",
+    "stages": [
+      {
+        "mode": "simulation",
+        "days": 7
+      },
+      {
+        "mode": "block",
+        "days": 0
+      }
+    ]
+  }
+]

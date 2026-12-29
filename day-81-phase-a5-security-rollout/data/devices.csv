@@ -1,0 +1,751 @@
+device_id,platform,os_version,ownership,department,site,registered_for_zero_touch,primary_user,pilot_group
+FAB-W0001,Windows,Windows 11 25H2,Corporate,IT,City office,Yes,user491@fabrikam-learning.example,Yes
+FAB-W0002,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user367@fabrikam-learning.example,No
+FAB-W0003,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user306@fabrikam-learning.example,No
+FAB-W0004,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user240@fabrikam-learning.example,Yes
+FAB-W0005,Windows,Windows 10 22H2,Corporate,Library,North campus,Yes,user444@fabrikam-learning.example,No
+FAB-W0006,Windows,Windows 11 25H2,Corporate,IT,City office,No,user168@fabrikam-learning.example,Yes
+FAB-W0007,Windows,Windows 11 25H2,Corporate,Research,North campus,No,user230@fabrikam-learning.example,No
+FAB-W0008,Windows,Windows 11 24H2,Corporate,Admissions,City office,No,user391@fabrikam-learning.example,No
+FAB-W0009,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user391@fabrikam-learning.example,No
+FAB-W0010,Windows,Windows 11 25H2,Corporate,Finance,City office,Yes,user465@fabrikam-learning.example,No
+FAB-W0011,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user100@fabrikam-learning.example,Yes
+FAB-W0012,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user295@fabrikam-learning.example,No
+FAB-W0013,Windows,Windows 11 24H2,Corporate,Library,City office,No,user520@fabrikam-learning.example,No
+FAB-W0014,Windows,Windows 11 25H2,Personal,Facilities,South campus,No,user441@fabrikam-learning.example,No
+FAB-W0015,Windows,Windows 10 22H2,Corporate,Admissions,City office,No,user531@fabrikam-learning.example,No
+FAB-W0016,Windows,Windows 11 24H2,Corporate,Research,North campus,Yes,user312@fabrikam-learning.example,No
+FAB-W0017,Windows,Windows 11 25H2,Corporate,Admissions,City office,Yes,user591@fabrikam-learning.example,No
+FAB-W0018,Windows,Windows 11 24H2,Corporate,Teaching,North campus,Yes,user354@fabrikam-learning.example,No
+FAB-W0019,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user125@fabrikam-learning.example,No
+FAB-W0020,Windows,Windows 11 24H2,Corporate,Research,City office,Yes,user468@fabrikam-learning.example,No
+FAB-W0021,Windows,Windows 10 22H2,Personal,Finance,City office,No,user637@fabrikam-learning.example,No
+FAB-W0022,Windows,Windows 10 22H2,Corporate,Library,North campus,Yes,user178@fabrikam-learning.example,No
+FAB-W0023,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user454@fabrikam-learning.example,No
+FAB-W0024,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user318@fabrikam-learning.example,No
+FAB-W0025,Windows,Windows 11 24H2,Corporate,IT,City office,Yes,user177@fabrikam-learning.example,Yes
+FAB-W0026,Windows,Windows 11 24H2,Corporate,Admissions,South campus,No,user239@fabrikam-learning.example,No
+FAB-W0027,Windows,Windows 10 22H2,Corporate,Library,City office,No,user647@fabrikam-learning.example,No
+FAB-W0028,Windows,Windows 11 24H2,Corporate,Finance,South campus,Yes,user272@fabrikam-learning.example,No
+FAB-W0029,Windows,Windows 11 25H2,Corporate,Library,North campus,No,user676@fabrikam-learning.example,No
+FAB-W0030,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user653@fabrikam-learning.example,No
+FAB-W0031,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user657@fabrikam-learning.example,No
+FAB-W0032,Windows,Windows 11 24H2,Corporate,Facilities,North campus,No,user392@fabrikam-learning.example,No
+FAB-W0033,Windows,Windows 11 24H2,Corporate,Admissions,North campus,Yes,user336@fabrikam-learning.example,No
+FAB-W0034,Windows,Windows 10 22H2,Corporate,Library,North campus,No,user593@fabrikam-learning.example,No
+FAB-W0035,Windows,Windows 10 22H2,Corporate,Facilities,South campus,Yes,user190@fabrikam-learning.example,No
+FAB-W0036,Windows,Windows 11 24H2,Corporate,IT,North campus,No,user435@fabrikam-learning.example,Yes
+FAB-W0037,Windows,Windows 10 22H2,Corporate,Research,North campus,Yes,user243@fabrikam-learning.example,No
+FAB-W0038,Windows,Windows 11 24H2,Corporate,Finance,South campus,Yes,user349@fabrikam-learning.example,No
+FAB-W0039,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user468@fabrikam-learning.example,No
+FAB-W0040,Windows,Windows 10 22H2,Personal,Finance,North campus,No,user435@fabrikam-learning.example,No
+FAB-W0041,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user346@fabrikam-learning.example,No
+FAB-W0042,Windows,Windows 10 22H2,Corporate,Facilities,South campus,Yes,user132@fabrikam-learning.example,No
+FAB-W0043,Windows,Windows 11 25H2,Corporate,HR,North campus,Yes,user272@fabrikam-learning.example,No
+FAB-W0044,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user467@fabrikam-learning.example,No
+FAB-W0045,Windows,Windows 10 22H2,Corporate,Library,North campus,Yes,user279@fabrikam-learning.example,No
+FAB-W0046,Windows,Windows 11 25H2,Corporate,HR,City office,Yes,user245@fabrikam-learning.example,No
+FAB-W0047,Windows,Windows 11 24H2,Corporate,IT,North campus,No,user182@fabrikam-learning.example,Yes
+FAB-W0048,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user621@fabrikam-learning.example,Yes
+FAB-W0049,Windows,Windows 10 22H2,Corporate,Research,City office,Yes,user660@fabrikam-learning.example,No
+FAB-W0050,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user197@fabrikam-learning.example,No
+FAB-W0051,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user632@fabrikam-learning.example,No
+FAB-W0052,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user158@fabrikam-learning.example,No
+FAB-W0053,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user071@fabrikam-learning.example,No
+FAB-W0054,Windows,Windows 11 24H2,Corporate,Facilities,North campus,Yes,user300@fabrikam-learning.example,No
+FAB-W0055,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user243@fabrikam-learning.example,No
+FAB-W0056,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user378@fabrikam-learning.example,Yes
+FAB-W0057,Windows,Windows 10 22H2,Corporate,Facilities,South campus,Yes,user016@fabrikam-learning.example,No
+FAB-W0058,Windows,Windows 11 25H2,Corporate,IT,City office,No,user266@fabrikam-learning.example,Yes
+FAB-W0059,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user313@fabrikam-learning.example,No
+FAB-W0060,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user475@fabrikam-learning.example,No
+FAB-W0061,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user519@fabrikam-learning.example,No
+FAB-W0062,Windows,Windows 10 22H2,Personal,Finance,South campus,No,user368@fabrikam-learning.example,No
+FAB-W0063,Windows,Windows 10 22H2,Corporate,Library,North campus,No,user531@fabrikam-learning.example,No
+FAB-W0064,Windows,Windows 11 25H2,Corporate,Teaching,City office,Yes,user223@fabrikam-learning.example,No
+FAB-W0065,Windows,Windows 10 22H2,Corporate,Teaching,City office,No,user409@fabrikam-learning.example,No
+FAB-W0066,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user313@fabrikam-learning.example,Yes
+FAB-W0067,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user674@fabrikam-learning.example,No
+FAB-W0068,Windows,Windows 10 22H2,Corporate,Research,City office,Yes,user057@fabrikam-learning.example,No
+FAB-W0069,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user408@fabrikam-learning.example,Yes
+FAB-W0070,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user625@fabrikam-learning.example,No
+FAB-W0071,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user640@fabrikam-learning.example,No
+FAB-W0072,Windows,Windows 11 25H2,Corporate,Admissions,City office,No,user584@fabrikam-learning.example,No
+FAB-W0073,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user132@fabrikam-learning.example,No
+FAB-W0074,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user340@fabrikam-learning.example,Yes
+FAB-W0075,Windows,Windows 11 24H2,Personal,IT,City office,No,user015@fabrikam-learning.example,Yes
+FAB-W0076,Windows,Windows 11 24H2,Corporate,Facilities,South campus,No,user369@fabrikam-learning.example,No
+FAB-W0077,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user698@fabrikam-learning.example,No
+FAB-W0078,Windows,Windows 11 25H2,Personal,Library,South campus,No,user179@fabrikam-learning.example,No
+FAB-W0079,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user229@fabrikam-learning.example,No
+FAB-W0080,Windows,Windows 11 24H2,Corporate,IT,City office,No,user695@fabrikam-learning.example,Yes
+FAB-W0081,Windows,Windows 10 22H2,Corporate,IT,North campus,No,user163@fabrikam-learning.example,Yes
+FAB-W0082,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user384@fabrikam-learning.example,No
+FAB-W0083,Windows,Windows 11 25H2,Corporate,Admissions,South campus,No,user080@fabrikam-learning.example,No
+FAB-W0084,Windows,Windows 11 24H2,Corporate,Library,City office,Yes,user240@fabrikam-learning.example,No
+FAB-W0085,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user134@fabrikam-learning.example,No
+FAB-W0086,Windows,Windows 11 25H2,Corporate,Facilities,North campus,Yes,user070@fabrikam-learning.example,No
+FAB-W0087,Windows,Windows 11 25H2,Personal,HR,North campus,No,user373@fabrikam-learning.example,No
+FAB-W0088,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user406@fabrikam-learning.example,Yes
+FAB-W0089,Windows,Windows 11 25H2,Corporate,Teaching,City office,No,user410@fabrikam-learning.example,No
+FAB-W0090,Windows,Windows 11 24H2,Corporate,HR,South campus,Yes,user411@fabrikam-learning.example,No
+FAB-W0091,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user174@fabrikam-learning.example,No
+FAB-W0092,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user634@fabrikam-learning.example,No
+FAB-W0093,Windows,Windows 11 25H2,Corporate,Finance,City office,Yes,user170@fabrikam-learning.example,No
+FAB-W0094,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user018@fabrikam-learning.example,No
+FAB-W0095,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user320@fabrikam-learning.example,No
+FAB-W0096,Windows,Windows 11 25H2,Corporate,Admissions,South campus,No,user562@fabrikam-learning.example,No
+FAB-W0097,Windows,Windows 11 25H2,Corporate,HR,North campus,No,user246@fabrikam-learning.example,No
+FAB-W0098,Windows,Windows 11 24H2,Personal,Teaching,South campus,No,user456@fabrikam-learning.example,No
+FAB-W0099,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user325@fabrikam-learning.example,No
+FAB-W0100,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user132@fabrikam-learning.example,No
+FAB-W0101,Windows,Windows 10 22H2,Corporate,Teaching,North campus,No,user344@fabrikam-learning.example,No
+FAB-W0102,Windows,Windows 11 24H2,Corporate,Research,South campus,No,user361@fabrikam-learning.example,No
+FAB-W0103,Windows,Windows 11 24H2,Personal,Facilities,City office,No,user223@fabrikam-learning.example,No
+FAB-W0104,Windows,Windows 11 24H2,Corporate,Teaching,North campus,No,user643@fabrikam-learning.example,No
+FAB-W0105,Windows,Windows 11 24H2,Corporate,HR,North campus,Yes,user028@fabrikam-learning.example,No
+FAB-W0106,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user566@fabrikam-learning.example,No
+FAB-W0107,Windows,Windows 11 24H2,Corporate,Library,City office,No,user069@fabrikam-learning.example,No
+FAB-W0108,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user590@fabrikam-learning.example,Yes
+FAB-W0109,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user409@fabrikam-learning.example,Yes
+FAB-W0110,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user153@fabrikam-learning.example,No
+FAB-W0111,Windows,Windows 11 25H2,Corporate,Facilities,South campus,Yes,user636@fabrikam-learning.example,No
+FAB-W0112,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user224@fabrikam-learning.example,No
+FAB-W0113,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user051@fabrikam-learning.example,No
+FAB-W0114,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user092@fabrikam-learning.example,Yes
+FAB-W0115,Windows,Windows 11 24H2,Corporate,Research,North campus,Yes,user646@fabrikam-learning.example,No
+FAB-W0116,Windows,Windows 10 22H2,Corporate,Admissions,North campus,No,user092@fabrikam-learning.example,No
+FAB-W0117,Windows,Windows 10 22H2,Corporate,Teaching,North campus,Yes,user189@fabrikam-learning.example,No
+FAB-W0118,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user404@fabrikam-learning.example,No
+FAB-W0119,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user349@fabrikam-learning.example,No
+FAB-W0120,Windows,Windows 11 24H2,Corporate,Library,City office,Yes,user198@fabrikam-learning.example,No
+FAB-W0121,Windows,Windows 11 24H2,Corporate,Research,North campus,Yes,user602@fabrikam-learning.example,No
+FAB-W0122,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user165@fabrikam-learning.example,No
+FAB-W0123,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user641@fabrikam-learning.example,No
+FAB-W0124,Windows,Windows 11 24H2,Corporate,Research,South campus,Yes,user450@fabrikam-learning.example,No
+FAB-W0125,Windows,Windows 10 22H2,Corporate,HR,City office,Yes,user049@fabrikam-learning.example,No
+FAB-W0126,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user015@fabrikam-learning.example,No
+FAB-W0127,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user213@fabrikam-learning.example,No
+FAB-W0128,Windows,Windows 11 24H2,Personal,Teaching,North campus,No,user208@fabrikam-learning.example,Yes
+FAB-W0129,Windows,Windows 10 22H2,Corporate,Finance,South campus,Yes,user152@fabrikam-learning.example,No
+FAB-W0130,Windows,Windows 11 24H2,Corporate,IT,South campus,No,user631@fabrikam-learning.example,Yes
+FAB-W0131,Windows,Windows 11 24H2,Corporate,Facilities,North campus,No,user658@fabrikam-learning.example,No
+FAB-W0132,Windows,Windows 11 25H2,Corporate,Library,South campus,Yes,user512@fabrikam-learning.example,No
+FAB-W0133,Windows,Windows 11 24H2,Corporate,Library,South campus,No,user396@fabrikam-learning.example,No
+FAB-W0134,Windows,Windows 11 25H2,Personal,Research,North campus,No,user066@fabrikam-learning.example,No
+FAB-W0135,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user496@fabrikam-learning.example,No
+FAB-W0136,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user634@fabrikam-learning.example,No
+FAB-W0137,Windows,Windows 10 22H2,Corporate,Library,North campus,Yes,user536@fabrikam-learning.example,No
+FAB-W0138,Windows,Windows 11 24H2,Corporate,Library,City office,Yes,user297@fabrikam-learning.example,No
+FAB-W0139,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user602@fabrikam-learning.example,Yes
+FAB-W0140,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user573@fabrikam-learning.example,Yes
+FAB-W0141,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user556@fabrikam-learning.example,No
+FAB-W0142,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user355@fabrikam-learning.example,No
+FAB-W0143,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user180@fabrikam-learning.example,Yes
+FAB-W0144,Windows,Windows 11 24H2,Corporate,Finance,South campus,Yes,user416@fabrikam-learning.example,No
+FAB-W0145,Windows,Windows 10 22H2,Corporate,Admissions,South campus,No,user066@fabrikam-learning.example,No
+FAB-W0146,Windows,Windows 10 22H2,Corporate,Teaching,South campus,Yes,user176@fabrikam-learning.example,No
+FAB-W0147,Windows,Windows 11 25H2,Corporate,Library,South campus,Yes,user561@fabrikam-learning.example,No
+FAB-W0148,Windows,Windows 11 25H2,Corporate,IT,North campus,No,user012@fabrikam-learning.example,Yes
+FAB-W0149,Windows,Windows 11 25H2,Corporate,Facilities,North campus,No,user363@fabrikam-learning.example,No
+FAB-W0150,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user163@fabrikam-learning.example,No
+FAB-W0151,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user568@fabrikam-learning.example,No
+FAB-W0152,Windows,Windows 10 22H2,Corporate,Research,City office,Yes,user494@fabrikam-learning.example,No
+FAB-W0153,Windows,Windows 11 24H2,Corporate,Facilities,City office,Yes,user088@fabrikam-learning.example,No
+FAB-W0154,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user179@fabrikam-learning.example,No
+FAB-W0155,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user315@fabrikam-learning.example,No
+FAB-W0156,Windows,Windows 11 25H2,Corporate,Finance,North campus,Yes,user245@fabrikam-learning.example,No
+FAB-W0157,Windows,Windows 11 25H2,Corporate,Finance,City office,Yes,user365@fabrikam-learning.example,No
+FAB-W0158,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user045@fabrikam-learning.example,No
+FAB-W0159,Windows,Windows 10 22H2,Corporate,HR,North campus,No,user636@fabrikam-learning.example,No
+FAB-W0160,Windows,Windows 11 25H2,Corporate,IT,North campus,Yes,user654@fabrikam-learning.example,Yes
+FAB-W0161,Windows,Windows 11 24H2,Corporate,Facilities,North campus,Yes,user470@fabrikam-learning.example,No
+FAB-W0162,Windows,Windows 10 22H2,Corporate,Research,North campus,Yes,user348@fabrikam-learning.example,No
+FAB-W0163,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user482@fabrikam-learning.example,No
+FAB-W0164,Windows,Windows 11 25H2,Corporate,Finance,City office,Yes,user475@fabrikam-learning.example,No
+FAB-W0165,Windows,Windows 10 22H2,Corporate,Teaching,South campus,No,user190@fabrikam-learning.example,No
+FAB-W0166,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user035@fabrikam-learning.example,No
+FAB-W0167,Windows,Windows 10 22H2,Corporate,Facilities,North campus,No,user140@fabrikam-learning.example,No
+FAB-W0168,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user520@fabrikam-learning.example,No
+FAB-W0169,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user298@fabrikam-learning.example,No
+FAB-W0170,Windows,Windows 11 25H2,Corporate,Library,North campus,Yes,user048@fabrikam-learning.example,No
+FAB-W0171,Windows,Windows 11 24H2,Personal,Finance,South campus,No,user391@fabrikam-learning.example,No
+FAB-W0172,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user303@fabrikam-learning.example,No
+FAB-W0173,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user339@fabrikam-learning.example,No
+FAB-W0174,Windows,Windows 10 22H2,Corporate,Facilities,City office,No,user036@fabrikam-learning.example,No
+FAB-W0175,Windows,Windows 11 24H2,Corporate,Library,City office,No,user494@fabrikam-learning.example,No
+FAB-W0176,Windows,Windows 10 22H2,Corporate,IT,City office,No,user652@fabrikam-learning.example,Yes
+FAB-W0177,Windows,Windows 10 22H2,Corporate,Admissions,North campus,No,user581@fabrikam-learning.example,No
+FAB-W0178,Windows,Windows 11 25H2,Corporate,Library,North campus,Yes,user617@fabrikam-learning.example,No
+FAB-W0179,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user236@fabrikam-learning.example,No
+FAB-W0180,Windows,Windows 11 24H2,Corporate,Admissions,North campus,Yes,user494@fabrikam-learning.example,No
+FAB-W0181,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user323@fabrikam-learning.example,No
+FAB-W0182,Windows,Windows 11 25H2,Corporate,Teaching,North campus,No,user267@fabrikam-learning.example,No
+FAB-W0183,Windows,Windows 11 25H2,Corporate,Facilities,North campus,Yes,user480@fabrikam-learning.example,No
+FAB-W0184,Windows,Windows 11 24H2,Corporate,Finance,North campus,Yes,user538@fabrikam-learning.example,No
+FAB-W0185,Windows,Windows 11 24H2,Corporate,Facilities,City office,No,user564@fabrikam-learning.example,No
+FAB-W0186,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user416@fabrikam-learning.example,No
+FAB-W0187,Windows,Windows 11 24H2,Corporate,IT,City office,No,user200@fabrikam-learning.example,Yes
+FAB-W0188,Windows,Windows 11 25H2,Corporate,Library,North campus,No,user466@fabrikam-learning.example,No
+FAB-W0189,Windows,Windows 11 25H2,Corporate,Teaching,City office,No,user431@fabrikam-learning.example,No
+FAB-W0190,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user503@fabrikam-learning.example,No
+FAB-W0191,Windows,Windows 11 24H2,Corporate,Admissions,North campus,Yes,user119@fabrikam-learning.example,No
+FAB-W0192,Windows,Windows 11 24H2,Corporate,Research,City office,Yes,user532@fabrikam-learning.example,No
+FAB-W0193,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user662@fabrikam-learning.example,No
+FAB-W0194,Windows,Windows 10 22H2,Corporate,Research,City office,Yes,user439@fabrikam-learning.example,No
+FAB-W0195,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user356@fabrikam-learning.example,No
+FAB-W0196,Windows,Windows 11 24H2,Personal,Finance,South campus,No,user434@fabrikam-learning.example,No
+FAB-W0197,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user352@fabrikam-learning.example,No
+FAB-W0198,Windows,Windows 11 25H2,Personal,Teaching,City office,No,user541@fabrikam-learning.example,No
+FAB-W0199,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user671@fabrikam-learning.example,No
+FAB-W0200,Windows,Windows 10 22H2,Corporate,HR,North campus,No,user227@fabrikam-learning.example,Yes
+FAB-W0201,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user374@fabrikam-learning.example,No
+FAB-W0202,Windows,Windows 10 22H2,Corporate,Research,South campus,No,user432@fabrikam-learning.example,No
+FAB-W0203,Windows,Windows 10 22H2,Personal,IT,South campus,No,user338@fabrikam-learning.example,Yes
+FAB-W0204,Windows,Windows 11 25H2,Corporate,Teaching,South campus,Yes,user352@fabrikam-learning.example,No
+FAB-W0205,Windows,Windows 10 22H2,Corporate,Research,South campus,No,user229@fabrikam-learning.example,No
+FAB-W0206,Windows,Windows 11 24H2,Corporate,Finance,North campus,Yes,user612@fabrikam-learning.example,No
+FAB-W0207,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user581@fabrikam-learning.example,No
+FAB-W0208,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user329@fabrikam-learning.example,Yes
+FAB-W0209,Windows,Windows 11 25H2,Corporate,HR,City office,Yes,user452@fabrikam-learning.example,No
+FAB-W0210,Windows,Windows 11 24H2,Corporate,IT,City office,No,user681@fabrikam-learning.example,Yes
+FAB-W0211,Windows,Windows 11 25H2,Corporate,Finance,North campus,Yes,user276@fabrikam-learning.example,No
+FAB-W0212,Windows,Windows 11 25H2,Corporate,Facilities,City office,No,user336@fabrikam-learning.example,No
+FAB-W0213,Windows,Windows 11 24H2,Corporate,IT,South campus,Yes,user073@fabrikam-learning.example,Yes
+FAB-W0214,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user041@fabrikam-learning.example,No
+FAB-W0215,Windows,Windows 10 22H2,Corporate,Library,North campus,No,user132@fabrikam-learning.example,No
+FAB-W0216,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user593@fabrikam-learning.example,No
+FAB-W0217,Windows,Windows 11 24H2,Corporate,Research,City office,No,user320@fabrikam-learning.example,No
+FAB-W0218,Windows,Windows 11 25H2,Corporate,IT,City office,Yes,user228@fabrikam-learning.example,Yes
+FAB-W0219,Windows,Windows 11 24H2,Personal,Admissions,South campus,No,user361@fabrikam-learning.example,No
+FAB-W0220,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user264@fabrikam-learning.example,No
+FAB-W0221,Windows,Windows 11 25H2,Corporate,Finance,City office,No,user095@fabrikam-learning.example,No
+FAB-W0222,Windows,Windows 11 24H2,Corporate,Finance,North campus,Yes,user573@fabrikam-learning.example,No
+FAB-W0223,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user343@fabrikam-learning.example,No
+FAB-W0224,Windows,Windows 11 25H2,Corporate,IT,City office,No,user034@fabrikam-learning.example,Yes
+FAB-W0225,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user161@fabrikam-learning.example,No
+FAB-W0226,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user227@fabrikam-learning.example,No
+FAB-W0227,Windows,Windows 11 25H2,Corporate,Finance,South campus,No,user402@fabrikam-learning.example,No
+FAB-W0228,Windows,Windows 10 22H2,Corporate,IT,City office,No,user504@fabrikam-learning.example,Yes
+FAB-W0229,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user174@fabrikam-learning.example,No
+FAB-W0230,Windows,Windows 11 25H2,Corporate,Library,South campus,Yes,user135@fabrikam-learning.example,No
+FAB-W0231,Windows,Windows 10 22H2,Corporate,Finance,North campus,No,user133@fabrikam-learning.example,No
+FAB-W0232,Windows,Windows 10 22H2,Corporate,Admissions,South campus,No,user546@fabrikam-learning.example,No
+FAB-W0233,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user616@fabrikam-learning.example,No
+FAB-W0234,Windows,Windows 11 25H2,Corporate,IT,City office,No,user446@fabrikam-learning.example,Yes
+FAB-W0235,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user142@fabrikam-learning.example,Yes
+FAB-W0236,Windows,Windows 11 24H2,Corporate,Teaching,North campus,No,user002@fabrikam-learning.example,No
+FAB-W0237,Windows,Windows 11 24H2,Corporate,IT,South campus,Yes,user106@fabrikam-learning.example,Yes
+FAB-W0238,Windows,Windows 11 25H2,Corporate,HR,City office,No,user040@fabrikam-learning.example,No
+FAB-W0239,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user245@fabrikam-learning.example,No
+FAB-W0240,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user346@fabrikam-learning.example,No
+FAB-W0241,Windows,Windows 11 25H2,Corporate,Teaching,North campus,Yes,user123@fabrikam-learning.example,No
+FAB-W0242,Windows,Windows 11 24H2,Corporate,IT,North campus,No,user022@fabrikam-learning.example,Yes
+FAB-W0243,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user151@fabrikam-learning.example,No
+FAB-W0244,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user466@fabrikam-learning.example,No
+FAB-W0245,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user122@fabrikam-learning.example,No
+FAB-W0246,Windows,Windows 10 22H2,Corporate,Research,City office,No,user196@fabrikam-learning.example,No
+FAB-W0247,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user285@fabrikam-learning.example,No
+FAB-W0248,Windows,Windows 11 25H2,Corporate,Research,City office,No,user220@fabrikam-learning.example,No
+FAB-W0249,Windows,Windows 10 22H2,Corporate,Research,North campus,No,user027@fabrikam-learning.example,No
+FAB-W0250,Windows,Windows 11 25H2,Corporate,Facilities,South campus,No,user320@fabrikam-learning.example,No
+FAB-W0251,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user188@fabrikam-learning.example,Yes
+FAB-W0252,Windows,Windows 10 22H2,Corporate,Teaching,North campus,Yes,user285@fabrikam-learning.example,No
+FAB-W0253,Windows,Windows 11 25H2,Corporate,HR,North campus,No,user140@fabrikam-learning.example,No
+FAB-W0254,Windows,Windows 11 24H2,Personal,Teaching,City office,No,user484@fabrikam-learning.example,No
+FAB-W0255,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user361@fabrikam-learning.example,Yes
+FAB-W0256,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user623@fabrikam-learning.example,Yes
+FAB-W0257,Windows,Windows 10 22H2,Corporate,Facilities,South campus,No,user023@fabrikam-learning.example,No
+FAB-W0258,Windows,Windows 11 24H2,Corporate,Research,City office,Yes,user051@fabrikam-learning.example,No
+FAB-W0259,Windows,Windows 10 22H2,Corporate,Library,City office,No,user071@fabrikam-learning.example,No
+FAB-W0260,Windows,Windows 11 25H2,Corporate,HR,City office,Yes,user389@fabrikam-learning.example,No
+FAB-W0261,Windows,Windows 11 25H2,Corporate,Teaching,South campus,No,user434@fabrikam-learning.example,No
+FAB-W0262,Windows,Windows 11 24H2,Corporate,Research,North campus,No,user359@fabrikam-learning.example,No
+FAB-W0263,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user480@fabrikam-learning.example,No
+FAB-W0264,Windows,Windows 10 22H2,Personal,IT,South campus,No,user681@fabrikam-learning.example,Yes
+FAB-W0265,Windows,Windows 11 24H2,Corporate,IT,City office,Yes,user366@fabrikam-learning.example,Yes
+FAB-W0266,Windows,Windows 10 22H2,Corporate,Admissions,North campus,No,user475@fabrikam-learning.example,No
+FAB-W0267,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user075@fabrikam-learning.example,No
+FAB-W0268,Windows,Windows 11 24H2,Corporate,Admissions,North campus,Yes,user598@fabrikam-learning.example,No
+FAB-W0269,Windows,Windows 11 25H2,Personal,Facilities,North campus,No,user579@fabrikam-learning.example,No
+FAB-W0270,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user547@fabrikam-learning.example,No
+FAB-W0271,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user372@fabrikam-learning.example,No
+FAB-W0272,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user430@fabrikam-learning.example,No
+FAB-W0273,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user231@fabrikam-learning.example,No
+FAB-W0274,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user505@fabrikam-learning.example,No
+FAB-W0275,Windows,Windows 10 22H2,Corporate,Facilities,South campus,No,user127@fabrikam-learning.example,No
+FAB-W0276,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user325@fabrikam-learning.example,No
+FAB-W0277,Windows,Windows 10 22H2,Corporate,Teaching,City office,No,user464@fabrikam-learning.example,No
+FAB-W0278,Windows,Windows 10 22H2,Personal,Facilities,North campus,No,user608@fabrikam-learning.example,No
+FAB-W0279,Windows,Windows 11 24H2,Corporate,IT,South campus,No,user559@fabrikam-learning.example,Yes
+FAB-W0280,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user174@fabrikam-learning.example,No
+FAB-W0281,Windows,Windows 11 25H2,Corporate,Facilities,North campus,Yes,user274@fabrikam-learning.example,No
+FAB-W0282,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user158@fabrikam-learning.example,No
+FAB-W0283,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user058@fabrikam-learning.example,No
+FAB-W0284,Windows,Windows 11 25H2,Corporate,IT,North campus,Yes,user145@fabrikam-learning.example,Yes
+FAB-W0285,Windows,Windows 10 22H2,Corporate,Library,City office,No,user202@fabrikam-learning.example,No
+FAB-W0286,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user468@fabrikam-learning.example,No
+FAB-W0287,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user592@fabrikam-learning.example,Yes
+FAB-W0288,Windows,Windows 11 24H2,Corporate,Admissions,South campus,No,user496@fabrikam-learning.example,No
+FAB-W0289,Windows,Windows 11 25H2,Corporate,Library,North campus,Yes,user022@fabrikam-learning.example,No
+FAB-W0290,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user471@fabrikam-learning.example,No
+FAB-W0291,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user105@fabrikam-learning.example,No
+FAB-W0292,Windows,Windows 11 24H2,Corporate,Teaching,North campus,Yes,user493@fabrikam-learning.example,No
+FAB-W0293,Windows,Windows 10 22H2,Corporate,Research,North campus,Yes,user103@fabrikam-learning.example,No
+FAB-W0294,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user390@fabrikam-learning.example,Yes
+FAB-W0295,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user214@fabrikam-learning.example,No
+FAB-W0296,Windows,Windows 11 25H2,Corporate,Finance,City office,No,user574@fabrikam-learning.example,No
+FAB-W0297,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user651@fabrikam-learning.example,No
+FAB-W0298,Windows,Windows 11 25H2,Corporate,Admissions,North campus,No,user166@fabrikam-learning.example,Yes
+FAB-W0299,Windows,Windows 11 25H2,Corporate,HR,North campus,No,user106@fabrikam-learning.example,No
+FAB-W0300,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user509@fabrikam-learning.example,No
+FAB-W0301,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user665@fabrikam-learning.example,No
+FAB-W0302,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user632@fabrikam-learning.example,No
+FAB-W0303,Windows,Windows 11 24H2,Corporate,Teaching,North campus,Yes,user157@fabrikam-learning.example,No
+FAB-W0304,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user639@fabrikam-learning.example,No
+FAB-W0305,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user344@fabrikam-learning.example,No
+FAB-W0306,Windows,Windows 11 25H2,Corporate,Teaching,City office,Yes,user003@fabrikam-learning.example,No
+FAB-W0307,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user424@fabrikam-learning.example,No
+FAB-W0308,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user464@fabrikam-learning.example,No
+FAB-W0309,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user014@fabrikam-learning.example,No
+FAB-W0310,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user508@fabrikam-learning.example,No
+FAB-W0311,Windows,Windows 11 25H2,Corporate,HR,North campus,No,user415@fabrikam-learning.example,No
+FAB-W0312,Windows,Windows 10 22H2,Personal,Research,South campus,No,user100@fabrikam-learning.example,No
+FAB-W0313,Windows,Windows 10 22H2,Corporate,Finance,North campus,No,user049@fabrikam-learning.example,No
+FAB-W0314,Windows,Windows 10 22H2,Corporate,IT,South campus,Yes,user451@fabrikam-learning.example,Yes
+FAB-W0315,Windows,Windows 11 25H2,Personal,Facilities,North campus,No,user700@fabrikam-learning.example,No
+FAB-W0316,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user410@fabrikam-learning.example,No
+FAB-W0317,Windows,Windows 11 24H2,Corporate,HR,North campus,Yes,user458@fabrikam-learning.example,No
+FAB-W0318,Windows,Windows 11 24H2,Corporate,Admissions,North campus,Yes,user029@fabrikam-learning.example,No
+FAB-W0319,Windows,Windows 10 22H2,Corporate,Library,South campus,No,user048@fabrikam-learning.example,No
+FAB-W0320,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user582@fabrikam-learning.example,No
+FAB-W0321,Windows,Windows 10 22H2,Corporate,Finance,South campus,Yes,user437@fabrikam-learning.example,No
+FAB-W0322,Windows,Windows 11 24H2,Corporate,IT,South campus,Yes,user632@fabrikam-learning.example,Yes
+FAB-W0323,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user204@fabrikam-learning.example,No
+FAB-W0324,Windows,Windows 11 25H2,Corporate,Facilities,North campus,No,user531@fabrikam-learning.example,No
+FAB-W0325,Windows,Windows 11 24H2,Corporate,HR,North campus,No,user191@fabrikam-learning.example,No
+FAB-W0326,Windows,Windows 11 25H2,Corporate,Finance,City office,Yes,user368@fabrikam-learning.example,No
+FAB-W0327,Windows,Windows 11 24H2,Corporate,Research,South campus,Yes,user649@fabrikam-learning.example,No
+FAB-W0328,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user214@fabrikam-learning.example,No
+FAB-W0329,Windows,Windows 11 24H2,Corporate,Teaching,North campus,Yes,user225@fabrikam-learning.example,No
+FAB-W0330,Windows,Windows 11 25H2,Corporate,IT,South campus,No,user542@fabrikam-learning.example,Yes
+FAB-W0331,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user344@fabrikam-learning.example,No
+FAB-W0332,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user015@fabrikam-learning.example,No
+FAB-W0333,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user673@fabrikam-learning.example,Yes
+FAB-W0334,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user180@fabrikam-learning.example,No
+FAB-W0335,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user199@fabrikam-learning.example,No
+FAB-W0336,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user454@fabrikam-learning.example,Yes
+FAB-W0337,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user090@fabrikam-learning.example,Yes
+FAB-W0338,Windows,Windows 11 24H2,Corporate,Admissions,North campus,No,user654@fabrikam-learning.example,No
+FAB-W0339,Windows,Windows 10 22H2,Corporate,IT,North campus,No,user305@fabrikam-learning.example,Yes
+FAB-W0340,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user245@fabrikam-learning.example,Yes
+FAB-W0341,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user105@fabrikam-learning.example,Yes
+FAB-W0342,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user554@fabrikam-learning.example,Yes
+FAB-W0343,Windows,Windows 11 24H2,Corporate,IT,North campus,No,user475@fabrikam-learning.example,Yes
+FAB-W0344,Windows,Windows 10 22H2,Personal,Library,North campus,No,user239@fabrikam-learning.example,No
+FAB-W0345,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user329@fabrikam-learning.example,No
+FAB-W0346,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user688@fabrikam-learning.example,No
+FAB-W0347,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user134@fabrikam-learning.example,No
+FAB-W0348,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user556@fabrikam-learning.example,No
+FAB-W0349,Windows,Windows 11 24H2,Corporate,Admissions,South campus,Yes,user055@fabrikam-learning.example,No
+FAB-W0350,Windows,Windows 10 22H2,Corporate,Finance,North campus,No,user188@fabrikam-learning.example,No
+FAB-W0351,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user590@fabrikam-learning.example,No
+FAB-W0352,Windows,Windows 11 25H2,Corporate,Research,City office,No,user697@fabrikam-learning.example,No
+FAB-W0353,Windows,Windows 11 25H2,Corporate,IT,South campus,No,user170@fabrikam-learning.example,Yes
+FAB-W0354,Windows,Windows 10 22H2,Corporate,IT,South campus,Yes,user205@fabrikam-learning.example,Yes
+FAB-W0355,Windows,Windows 11 25H2,Corporate,Admissions,City office,Yes,user552@fabrikam-learning.example,No
+FAB-W0356,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user309@fabrikam-learning.example,No
+FAB-W0357,Windows,Windows 10 22H2,Corporate,Teaching,North campus,Yes,user184@fabrikam-learning.example,No
+FAB-W0358,Windows,Windows 10 22H2,Corporate,Finance,South campus,Yes,user422@fabrikam-learning.example,No
+FAB-W0359,Windows,Windows 11 24H2,Corporate,Finance,South campus,Yes,user312@fabrikam-learning.example,No
+FAB-W0360,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user175@fabrikam-learning.example,No
+FAB-W0361,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user397@fabrikam-learning.example,No
+FAB-W0362,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user098@fabrikam-learning.example,No
+FAB-W0363,Windows,Windows 11 24H2,Corporate,HR,North campus,Yes,user303@fabrikam-learning.example,No
+FAB-W0364,Windows,Windows 10 22H2,Corporate,Research,City office,No,user629@fabrikam-learning.example,No
+FAB-W0365,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user063@fabrikam-learning.example,No
+FAB-W0366,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user375@fabrikam-learning.example,Yes
+FAB-W0367,Windows,Windows 10 22H2,Corporate,IT,North campus,No,user402@fabrikam-learning.example,Yes
+FAB-W0368,Windows,Windows 11 24H2,Corporate,Facilities,North campus,Yes,user324@fabrikam-learning.example,No
+FAB-W0369,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user593@fabrikam-learning.example,Yes
+FAB-W0370,Windows,Windows 10 22H2,Corporate,HR,City office,No,user406@fabrikam-learning.example,No
+FAB-W0371,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user279@fabrikam-learning.example,No
+FAB-W0372,Windows,Windows 11 25H2,Corporate,Library,City office,Yes,user363@fabrikam-learning.example,No
+FAB-W0373,Windows,Windows 11 25H2,Corporate,Finance,South campus,No,user504@fabrikam-learning.example,No
+FAB-W0374,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user212@fabrikam-learning.example,No
+FAB-W0375,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user699@fabrikam-learning.example,No
+FAB-W0376,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user250@fabrikam-learning.example,No
+FAB-W0377,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user093@fabrikam-learning.example,Yes
+FAB-W0378,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user024@fabrikam-learning.example,Yes
+FAB-W0379,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user060@fabrikam-learning.example,No
+FAB-W0380,Windows,Windows 11 24H2,Personal,Facilities,North campus,No,user141@fabrikam-learning.example,No
+FAB-W0381,Windows,Windows 11 25H2,Personal,HR,North campus,No,user001@fabrikam-learning.example,No
+FAB-W0382,Windows,Windows 10 22H2,Corporate,Facilities,City office,No,user261@fabrikam-learning.example,No
+FAB-W0383,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user406@fabrikam-learning.example,No
+FAB-W0384,Windows,Windows 11 24H2,Corporate,Finance,South campus,Yes,user505@fabrikam-learning.example,No
+FAB-W0385,Windows,Windows 11 24H2,Corporate,HR,City office,No,user040@fabrikam-learning.example,No
+FAB-W0386,Windows,Windows 11 25H2,Corporate,Finance,North campus,Yes,user501@fabrikam-learning.example,Yes
+FAB-W0387,Windows,Windows 10 22H2,Personal,IT,City office,No,user358@fabrikam-learning.example,Yes
+FAB-W0388,Windows,Windows 10 22H2,Personal,Research,City office,No,user385@fabrikam-learning.example,No
+FAB-W0389,Windows,Windows 11 25H2,Corporate,Teaching,City office,Yes,user552@fabrikam-learning.example,No
+FAB-W0390,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user015@fabrikam-learning.example,No
+FAB-W0391,Windows,Windows 10 22H2,Personal,IT,South campus,No,user201@fabrikam-learning.example,Yes
+FAB-W0392,Windows,Windows 11 25H2,Personal,Research,North campus,No,user026@fabrikam-learning.example,No
+FAB-W0393,Windows,Windows 10 22H2,Corporate,IT,City office,No,user414@fabrikam-learning.example,Yes
+FAB-W0394,Windows,Windows 10 22H2,Personal,Finance,City office,No,user188@fabrikam-learning.example,No
+FAB-W0395,Windows,Windows 10 22H2,Personal,Facilities,South campus,No,user614@fabrikam-learning.example,No
+FAB-W0396,Windows,Windows 11 24H2,Corporate,Admissions,North campus,No,user331@fabrikam-learning.example,No
+FAB-W0397,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user227@fabrikam-learning.example,Yes
+FAB-W0398,Windows,Windows 10 22H2,Corporate,Research,City office,No,user693@fabrikam-learning.example,No
+FAB-W0399,Windows,Windows 11 24H2,Corporate,Finance,City office,No,user689@fabrikam-learning.example,No
+FAB-W0400,Windows,Windows 10 22H2,Corporate,Facilities,South campus,No,user634@fabrikam-learning.example,No
+FAB-W0401,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user493@fabrikam-learning.example,No
+FAB-W0402,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user691@fabrikam-learning.example,No
+FAB-W0403,Windows,Windows 11 24H2,Corporate,Admissions,South campus,No,user645@fabrikam-learning.example,No
+FAB-W0404,Windows,Windows 10 22H2,Corporate,Teaching,City office,No,user686@fabrikam-learning.example,No
+FAB-W0405,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user318@fabrikam-learning.example,No
+FAB-W0406,Windows,Windows 11 24H2,Corporate,HR,North campus,Yes,user457@fabrikam-learning.example,No
+FAB-W0407,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user425@fabrikam-learning.example,No
+FAB-W0408,Windows,Windows 10 22H2,Corporate,Teaching,South campus,No,user397@fabrikam-learning.example,No
+FAB-W0409,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user551@fabrikam-learning.example,No
+FAB-W0410,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user485@fabrikam-learning.example,No
+FAB-W0411,Windows,Windows 11 25H2,Corporate,Teaching,North campus,Yes,user316@fabrikam-learning.example,No
+FAB-W0412,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user504@fabrikam-learning.example,No
+FAB-W0413,Windows,Windows 11 25H2,Corporate,IT,South campus,No,user212@fabrikam-learning.example,Yes
+FAB-W0414,Windows,Windows 11 25H2,Corporate,Finance,North campus,No,user347@fabrikam-learning.example,No
+FAB-W0415,Windows,Windows 11 24H2,Corporate,Research,City office,Yes,user276@fabrikam-learning.example,No
+FAB-W0416,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user154@fabrikam-learning.example,No
+FAB-W0417,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user407@fabrikam-learning.example,No
+FAB-W0418,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user388@fabrikam-learning.example,No
+FAB-W0419,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user548@fabrikam-learning.example,No
+FAB-W0420,Windows,Windows 10 22H2,Corporate,Admissions,South campus,No,user522@fabrikam-learning.example,No
+FAB-W0421,Windows,Windows 11 24H2,Corporate,Facilities,City office,Yes,user210@fabrikam-learning.example,No
+FAB-W0422,Windows,Windows 11 25H2,Corporate,IT,South campus,No,user632@fabrikam-learning.example,Yes
+FAB-W0423,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user385@fabrikam-learning.example,No
+FAB-W0424,Windows,Windows 11 25H2,Corporate,IT,North campus,No,user651@fabrikam-learning.example,Yes
+FAB-W0425,Windows,Windows 11 24H2,Corporate,IT,City office,Yes,user517@fabrikam-learning.example,Yes
+FAB-W0426,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user111@fabrikam-learning.example,No
+FAB-W0427,Windows,Windows 11 25H2,Corporate,Teaching,North campus,Yes,user546@fabrikam-learning.example,No
+FAB-W0428,Windows,Windows 10 22H2,Personal,Facilities,City office,No,user499@fabrikam-learning.example,No
+FAB-W0429,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user424@fabrikam-learning.example,No
+FAB-W0430,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user599@fabrikam-learning.example,No
+FAB-W0431,Windows,Windows 11 25H2,Corporate,Finance,South campus,No,user569@fabrikam-learning.example,No
+FAB-W0432,Windows,Windows 11 24H2,Corporate,Library,City office,Yes,user400@fabrikam-learning.example,Yes
+FAB-W0433,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user660@fabrikam-learning.example,No
+FAB-W0434,Windows,Windows 11 25H2,Corporate,IT,South campus,Yes,user488@fabrikam-learning.example,Yes
+FAB-W0435,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user178@fabrikam-learning.example,No
+FAB-W0436,Windows,Windows 11 24H2,Corporate,Finance,City office,No,user569@fabrikam-learning.example,No
+FAB-W0437,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user697@fabrikam-learning.example,No
+FAB-W0438,Windows,Windows 11 25H2,Corporate,HR,North campus,Yes,user339@fabrikam-learning.example,No
+FAB-W0439,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user422@fabrikam-learning.example,No
+FAB-W0440,Windows,Windows 11 25H2,Personal,HR,South campus,No,user098@fabrikam-learning.example,No
+FAB-W0441,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user543@fabrikam-learning.example,No
+FAB-W0442,Windows,Windows 10 22H2,Corporate,Finance,South campus,No,user406@fabrikam-learning.example,No
+FAB-W0443,Windows,Windows 11 24H2,Corporate,Finance,South campus,No,user454@fabrikam-learning.example,No
+FAB-W0444,Windows,Windows 10 22H2,Corporate,IT,South campus,Yes,user057@fabrikam-learning.example,Yes
+FAB-W0445,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user594@fabrikam-learning.example,No
+FAB-W0446,Windows,Windows 10 22H2,Corporate,Facilities,South campus,No,user131@fabrikam-learning.example,No
+FAB-W0447,Windows,Windows 11 24H2,Personal,Facilities,North campus,No,user193@fabrikam-learning.example,No
+FAB-W0448,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user338@fabrikam-learning.example,No
+FAB-W0449,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user420@fabrikam-learning.example,No
+FAB-W0450,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user515@fabrikam-learning.example,No
+FAB-W0451,Windows,Windows 11 24H2,Corporate,Facilities,South campus,Yes,user698@fabrikam-learning.example,No
+FAB-W0452,Windows,Windows 11 24H2,Corporate,Admissions,North campus,No,user506@fabrikam-learning.example,No
+FAB-W0453,Windows,Windows 11 25H2,Corporate,Research,City office,No,user541@fabrikam-learning.example,No
+FAB-W0454,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user575@fabrikam-learning.example,No
+FAB-W0455,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user695@fabrikam-learning.example,No
+FAB-W0456,Windows,Windows 11 25H2,Personal,Library,North campus,No,user507@fabrikam-learning.example,No
+FAB-W0457,Windows,Windows 10 22H2,Corporate,HR,South campus,Yes,user654@fabrikam-learning.example,No
+FAB-W0458,Windows,Windows 11 25H2,Corporate,Teaching,South campus,No,user605@fabrikam-learning.example,No
+FAB-W0459,Windows,Windows 10 22H2,Corporate,Research,City office,No,user423@fabrikam-learning.example,No
+FAB-W0460,Windows,Windows 11 24H2,Corporate,Teaching,South campus,Yes,user023@fabrikam-learning.example,No
+FAB-W0461,Windows,Windows 11 24H2,Corporate,Library,South campus,Yes,user059@fabrikam-learning.example,No
+FAB-W0462,Windows,Windows 11 24H2,Corporate,Library,South campus,No,user204@fabrikam-learning.example,No
+FAB-W0463,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user089@fabrikam-learning.example,No
+FAB-W0464,Windows,Windows 11 25H2,Corporate,IT,City office,No,user560@fabrikam-learning.example,Yes
+FAB-W0465,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user603@fabrikam-learning.example,No
+FAB-W0466,Windows,Windows 11 25H2,Corporate,HR,North campus,Yes,user040@fabrikam-learning.example,No
+FAB-W0467,Windows,Windows 11 25H2,Corporate,Finance,South campus,Yes,user269@fabrikam-learning.example,No
+FAB-W0468,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user402@fabrikam-learning.example,No
+FAB-W0469,Windows,Windows 10 22H2,Corporate,IT,North campus,Yes,user300@fabrikam-learning.example,Yes
+FAB-W0470,Windows,Windows 11 24H2,Personal,Research,City office,No,user270@fabrikam-learning.example,No
+FAB-W0471,Windows,Windows 11 24H2,Corporate,Finance,South campus,No,user622@fabrikam-learning.example,No
+FAB-W0472,Windows,Windows 10 22H2,Corporate,Library,North campus,Yes,user188@fabrikam-learning.example,No
+FAB-W0473,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user512@fabrikam-learning.example,No
+FAB-W0474,Windows,Windows 11 24H2,Corporate,Finance,South campus,No,user274@fabrikam-learning.example,No
+FAB-W0475,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user033@fabrikam-learning.example,No
+FAB-W0476,Windows,Windows 11 25H2,Corporate,Facilities,North campus,Yes,user495@fabrikam-learning.example,No
+FAB-W0477,Windows,Windows 11 25H2,Personal,Teaching,North campus,No,user225@fabrikam-learning.example,No
+FAB-W0478,Windows,Windows 11 25H2,Corporate,Research,South campus,No,user374@fabrikam-learning.example,No
+FAB-W0479,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user593@fabrikam-learning.example,No
+FAB-W0480,Windows,Windows 11 25H2,Corporate,Research,City office,Yes,user236@fabrikam-learning.example,No
+FAB-W0481,Windows,Windows 11 25H2,Corporate,IT,City office,Yes,user682@fabrikam-learning.example,Yes
+FAB-W0482,Windows,Windows 11 25H2,Personal,Library,North campus,No,user520@fabrikam-learning.example,No
+FAB-W0483,Windows,Windows 11 24H2,Corporate,Teaching,South campus,No,user147@fabrikam-learning.example,No
+FAB-W0484,Windows,Windows 11 24H2,Personal,HR,South campus,No,user529@fabrikam-learning.example,No
+FAB-W0485,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user119@fabrikam-learning.example,No
+FAB-W0486,Windows,Windows 10 22H2,Personal,Finance,City office,No,user044@fabrikam-learning.example,No
+FAB-W0487,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user395@fabrikam-learning.example,Yes
+FAB-W0488,Windows,Windows 10 22H2,Corporate,Admissions,North campus,Yes,user509@fabrikam-learning.example,No
+FAB-W0489,Windows,Windows 10 22H2,Personal,Teaching,City office,No,user289@fabrikam-learning.example,No
+FAB-W0490,Windows,Windows 11 24H2,Corporate,Finance,City office,No,user674@fabrikam-learning.example,No
+FAB-W0491,Windows,Windows 11 24H2,Corporate,Research,North campus,Yes,user411@fabrikam-learning.example,No
+FAB-W0492,Windows,Windows 11 25H2,Corporate,HR,South campus,Yes,user684@fabrikam-learning.example,Yes
+FAB-W0493,Windows,Windows 10 22H2,Corporate,Admissions,City office,No,user008@fabrikam-learning.example,No
+FAB-W0494,Windows,Windows 11 25H2,Corporate,Research,City office,No,user589@fabrikam-learning.example,No
+FAB-W0495,Windows,Windows 10 22H2,Corporate,Teaching,South campus,No,user453@fabrikam-learning.example,No
+FAB-W0496,Windows,Windows 11 25H2,Corporate,HR,South campus,No,user121@fabrikam-learning.example,No
+FAB-W0497,Windows,Windows 11 25H2,Corporate,Finance,South campus,No,user477@fabrikam-learning.example,No
+FAB-W0498,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user508@fabrikam-learning.example,No
+FAB-W0499,Windows,Windows 11 25H2,Corporate,Teaching,City office,No,user144@fabrikam-learning.example,No
+FAB-W0500,Windows,Windows 11 24H2,Personal,Library,South campus,No,user469@fabrikam-learning.example,No
+FAB-W0501,Windows,Windows 11 25H2,Corporate,Library,North campus,No,user235@fabrikam-learning.example,No
+FAB-W0502,Windows,Windows 10 22H2,Personal,Admissions,City office,No,user057@fabrikam-learning.example,No
+FAB-W0503,Windows,Windows 10 22H2,Corporate,IT,City office,Yes,user272@fabrikam-learning.example,Yes
+FAB-W0504,Windows,Windows 10 22H2,Corporate,Facilities,South campus,No,user379@fabrikam-learning.example,No
+FAB-W0505,Windows,Windows 10 22H2,Corporate,Teaching,South campus,Yes,user147@fabrikam-learning.example,No
+FAB-W0506,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user214@fabrikam-learning.example,Yes
+FAB-W0507,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user669@fabrikam-learning.example,No
+FAB-W0508,Windows,Windows 11 25H2,Corporate,HR,City office,Yes,user693@fabrikam-learning.example,No
+FAB-W0509,Windows,Windows 11 24H2,Corporate,Library,City office,Yes,user650@fabrikam-learning.example,No
+FAB-W0510,Windows,Windows 10 22H2,Corporate,Library,South campus,Yes,user238@fabrikam-learning.example,No
+FAB-W0511,Windows,Windows 11 24H2,Corporate,Library,North campus,Yes,user677@fabrikam-learning.example,No
+FAB-W0512,Windows,Windows 11 24H2,Corporate,Teaching,South campus,No,user536@fabrikam-learning.example,No
+FAB-W0513,Windows,Windows 11 25H2,Corporate,IT,City office,Yes,user153@fabrikam-learning.example,Yes
+FAB-W0514,Windows,Windows 11 24H2,Corporate,IT,City office,Yes,user460@fabrikam-learning.example,Yes
+FAB-W0515,Windows,Windows 11 24H2,Corporate,Finance,South campus,No,user617@fabrikam-learning.example,No
+FAB-W0516,Windows,Windows 11 25H2,Corporate,Library,North campus,No,user617@fabrikam-learning.example,No
+FAB-W0517,Windows,Windows 11 24H2,Corporate,Teaching,South campus,No,user436@fabrikam-learning.example,No
+FAB-W0518,Windows,Windows 11 25H2,Corporate,Finance,North campus,Yes,user122@fabrikam-learning.example,No
+FAB-W0519,Windows,Windows 10 22H2,Corporate,Library,South campus,No,user101@fabrikam-learning.example,No
+FAB-W0520,Windows,Windows 11 24H2,Corporate,Research,North campus,Yes,user044@fabrikam-learning.example,No
+FAB-W0521,Windows,Windows 11 24H2,Corporate,Teaching,South campus,No,user421@fabrikam-learning.example,No
+FAB-W0522,Windows,Windows 10 22H2,Corporate,Research,City office,Yes,user696@fabrikam-learning.example,No
+FAB-W0523,Windows,Windows 10 22H2,Personal,Facilities,South campus,No,user658@fabrikam-learning.example,No
+FAB-W0524,Windows,Windows 11 24H2,Corporate,Research,South campus,Yes,user378@fabrikam-learning.example,No
+FAB-W0525,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user394@fabrikam-learning.example,No
+FAB-W0526,Windows,Windows 10 22H2,Corporate,Library,North campus,No,user516@fabrikam-learning.example,No
+FAB-W0527,Windows,Windows 10 22H2,Corporate,Admissions,North campus,No,user011@fabrikam-learning.example,No
+FAB-W0528,Windows,Windows 11 25H2,Corporate,HR,North campus,No,user599@fabrikam-learning.example,No
+FAB-W0529,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user426@fabrikam-learning.example,No
+FAB-W0530,Windows,Windows 10 22H2,Corporate,Teaching,North campus,Yes,user042@fabrikam-learning.example,No
+FAB-W0531,Windows,Windows 10 22H2,Corporate,Teaching,North campus,Yes,user218@fabrikam-learning.example,No
+FAB-W0532,Windows,Windows 11 24H2,Corporate,IT,City office,No,user376@fabrikam-learning.example,Yes
+FAB-W0533,Windows,Windows 10 22H2,Corporate,Teaching,City office,Yes,user607@fabrikam-learning.example,No
+FAB-W0534,Windows,Windows 11 25H2,Corporate,Finance,South campus,No,user483@fabrikam-learning.example,No
+FAB-W0535,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user687@fabrikam-learning.example,No
+FAB-W0536,Windows,Windows 11 24H2,Corporate,Facilities,South campus,Yes,user195@fabrikam-learning.example,No
+FAB-W0537,Windows,Windows 11 25H2,Corporate,Research,North campus,Yes,user402@fabrikam-learning.example,No
+FAB-W0538,Windows,Windows 10 22H2,Corporate,Admissions,City office,Yes,user236@fabrikam-learning.example,No
+FAB-W0539,Windows,Windows 10 22H2,Corporate,Teaching,South campus,No,user659@fabrikam-learning.example,No
+FAB-W0540,Windows,Windows 11 25H2,Corporate,Finance,North campus,Yes,user192@fabrikam-learning.example,No
+FAB-W0541,Windows,Windows 11 24H2,Corporate,Finance,City office,Yes,user040@fabrikam-learning.example,No
+FAB-W0542,Windows,Windows 11 25H2,Corporate,Library,South campus,Yes,user506@fabrikam-learning.example,No
+FAB-W0543,Windows,Windows 10 22H2,Corporate,Facilities,South campus,Yes,user511@fabrikam-learning.example,No
+FAB-W0544,Windows,Windows 11 25H2,Corporate,Library,North campus,Yes,user134@fabrikam-learning.example,No
+FAB-W0545,Windows,Windows 10 22H2,Corporate,Finance,City office,Yes,user566@fabrikam-learning.example,No
+FAB-W0546,Windows,Windows 10 22H2,Corporate,Finance,North campus,No,user503@fabrikam-learning.example,No
+FAB-W0547,Windows,Windows 11 25H2,Corporate,HR,South campus,Yes,user015@fabrikam-learning.example,No
+FAB-W0548,Windows,Windows 11 25H2,Corporate,HR,South campus,Yes,user561@fabrikam-learning.example,No
+FAB-W0549,Windows,Windows 11 24H2,Corporate,IT,South campus,Yes,user457@fabrikam-learning.example,Yes
+FAB-W0550,Windows,Windows 10 22H2,Corporate,Research,City office,No,user411@fabrikam-learning.example,No
+FAB-W0551,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user549@fabrikam-learning.example,No
+FAB-W0552,Windows,Windows 10 22H2,Corporate,Facilities,City office,Yes,user679@fabrikam-learning.example,No
+FAB-W0553,Windows,Windows 11 24H2,Personal,Teaching,North campus,No,user074@fabrikam-learning.example,No
+FAB-W0554,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user396@fabrikam-learning.example,No
+FAB-W0555,Windows,Windows 10 22H2,Personal,HR,North campus,No,user346@fabrikam-learning.example,No
+FAB-W0556,Windows,Windows 11 25H2,Corporate,IT,North campus,Yes,user489@fabrikam-learning.example,Yes
+FAB-W0557,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user583@fabrikam-learning.example,No
+FAB-W0558,Windows,Windows 10 22H2,Corporate,Facilities,North campus,Yes,user316@fabrikam-learning.example,No
+FAB-W0559,Windows,Windows 10 22H2,Personal,HR,North campus,No,user221@fabrikam-learning.example,No
+FAB-W0560,Windows,Windows 11 25H2,Corporate,IT,North campus,No,user298@fabrikam-learning.example,Yes
+FAB-W0561,Windows,Windows 11 24H2,Corporate,Facilities,South campus,No,user640@fabrikam-learning.example,No
+FAB-W0562,Windows,Windows 11 24H2,Personal,Research,South campus,No,user407@fabrikam-learning.example,No
+FAB-W0563,Windows,Windows 11 24H2,Personal,Admissions,South campus,No,user121@fabrikam-learning.example,No
+FAB-W0564,Windows,Windows 11 25H2,Corporate,IT,North campus,No,user655@fabrikam-learning.example,Yes
+FAB-W0565,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user300@fabrikam-learning.example,No
+FAB-W0566,Windows,Windows 11 25H2,Corporate,Research,South campus,Yes,user700@fabrikam-learning.example,No
+FAB-W0567,Windows,Windows 10 22H2,Corporate,Library,City office,Yes,user593@fabrikam-learning.example,No
+FAB-W0568,Windows,Windows 11 25H2,Corporate,HR,South campus,Yes,user276@fabrikam-learning.example,No
+FAB-W0569,Windows,Windows 10 22H2,Corporate,Finance,North campus,Yes,user239@fabrikam-learning.example,No
+FAB-W0570,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user507@fabrikam-learning.example,No
+FAB-W0571,Windows,Windows 11 25H2,Corporate,Facilities,South campus,Yes,user194@fabrikam-learning.example,No
+FAB-W0572,Windows,Windows 11 24H2,Corporate,Admissions,City office,Yes,user059@fabrikam-learning.example,No
+FAB-W0573,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user386@fabrikam-learning.example,No
+FAB-W0574,Windows,Windows 11 24H2,Corporate,Teaching,North campus,No,user599@fabrikam-learning.example,No
+FAB-W0575,Windows,Windows 11 24H2,Corporate,Finance,North campus,Yes,user528@fabrikam-learning.example,No
+FAB-W0576,Windows,Windows 10 22H2,Corporate,HR,North campus,Yes,user631@fabrikam-learning.example,No
+FAB-W0577,Windows,Windows 10 22H2,Corporate,IT,South campus,No,user002@fabrikam-learning.example,Yes
+FAB-W0578,Windows,Windows 11 24H2,Corporate,Finance,North campus,Yes,user229@fabrikam-learning.example,No
+FAB-W0579,Windows,Windows 11 25H2,Corporate,IT,City office,No,user214@fabrikam-learning.example,Yes
+FAB-W0580,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user041@fabrikam-learning.example,No
+FAB-W0581,Windows,Windows 11 25H2,Corporate,HR,City office,No,user401@fabrikam-learning.example,No
+FAB-W0582,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user006@fabrikam-learning.example,No
+FAB-W0583,Windows,Windows 11 25H2,Corporate,HR,South campus,Yes,user364@fabrikam-learning.example,Yes
+FAB-W0584,Windows,Windows 11 25H2,Corporate,Facilities,South campus,Yes,user440@fabrikam-learning.example,No
+FAB-W0585,Windows,Windows 11 24H2,Corporate,Facilities,City office,Yes,user593@fabrikam-learning.example,No
+FAB-W0586,Windows,Windows 11 25H2,Corporate,Facilities,City office,Yes,user315@fabrikam-learning.example,No
+FAB-W0587,Windows,Windows 11 24H2,Corporate,Admissions,North campus,No,user085@fabrikam-learning.example,No
+FAB-W0588,Windows,Windows 11 25H2,Corporate,Research,South campus,No,user188@fabrikam-learning.example,No
+FAB-W0589,Windows,Windows 11 24H2,Corporate,Facilities,City office,Yes,user122@fabrikam-learning.example,No
+FAB-W0590,Windows,Windows 10 22H2,Personal,Facilities,South campus,No,user301@fabrikam-learning.example,Yes
+FAB-W0591,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user054@fabrikam-learning.example,No
+FAB-W0592,Windows,Windows 10 22H2,Corporate,Research,South campus,Yes,user116@fabrikam-learning.example,No
+FAB-W0593,Windows,Windows 11 24H2,Corporate,IT,South campus,No,user570@fabrikam-learning.example,Yes
+FAB-W0594,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user324@fabrikam-learning.example,No
+FAB-W0595,Windows,Windows 11 24H2,Corporate,IT,North campus,Yes,user378@fabrikam-learning.example,Yes
+FAB-W0596,Windows,Windows 11 24H2,Corporate,Teaching,City office,Yes,user600@fabrikam-learning.example,No
+FAB-W0597,Windows,Windows 11 25H2,Corporate,Library,North campus,No,user653@fabrikam-learning.example,No
+FAB-W0598,Windows,Windows 11 25H2,Corporate,Teaching,South campus,No,user186@fabrikam-learning.example,No
+FAB-W0599,Windows,Windows 11 24H2,Corporate,HR,City office,No,user418@fabrikam-learning.example,No
+FAB-W0600,Windows,Windows 10 22H2,Corporate,Admissions,South campus,Yes,user531@fabrikam-learning.example,No
+FAB-W0601,Windows,Windows 11 25H2,Corporate,Admissions,North campus,Yes,user100@fabrikam-learning.example,No
+FAB-W0602,Windows,Windows 11 24H2,Corporate,HR,City office,Yes,user077@fabrikam-learning.example,No
+FAB-W0603,Windows,Windows 10 22H2,Personal,Facilities,North campus,No,user400@fabrikam-learning.example,No
+FAB-W0604,Windows,Windows 11 24H2,Corporate,Research,South campus,Yes,user090@fabrikam-learning.example,No
+FAB-W0605,Windows,Windows 11 25H2,Corporate,Library,City office,No,user477@fabrikam-learning.example,No
+FAB-W0606,Windows,Windows 10 22H2,Corporate,HR,South campus,No,user144@fabrikam-learning.example,No
+FAB-W0607,Windows,Windows 11 25H2,Corporate,Research,North campus,No,user369@fabrikam-learning.example,No
+FAB-W0608,Windows,Windows 10 22H2,Corporate,IT,South campus,Yes,user286@fabrikam-learning.example,Yes
+FAB-W0609,Windows,Windows 11 25H2,Corporate,Admissions,South campus,Yes,user319@fabrikam-learning.example,No
+FAB-W0610,Windows,Windows 11 24H2,Corporate,Research,South campus,Yes,user459@fabrikam-learning.example,No
+FAB-M0611,macOS,macOS 15,Personal,Admissions,North campus,No,user110@fabrikam-learning.example,No
+FAB-M0612,macOS,macOS 14,Corporate,Admissions,City office,Yes,user661@fabrikam-learning.example,No
+FAB-M0613,macOS,macOS 14,Corporate,HR,South campus,Yes,user288@fabrikam-learning.example,No
+FAB-M0614,macOS,macOS 14,Corporate,HR,South campus,Yes,user151@fabrikam-learning.example,No
+FAB-M0615,macOS,macOS 14,Corporate,Finance,North campus,Yes,user523@fabrikam-learning.example,No
+FAB-M0616,macOS,macOS 14,Corporate,Teaching,North campus,Yes,user290@fabrikam-learning.example,No
+FAB-M0617,macOS,macOS 15,Corporate,Library,City office,No,user068@fabrikam-learning.example,No
+FAB-M0618,macOS,macOS 14,Corporate,HR,North campus,No,user491@fabrikam-learning.example,No
+FAB-M0619,macOS,macOS 14,Corporate,Facilities,South campus,No,user534@fabrikam-learning.example,No
+FAB-M0620,macOS,macOS 26,Personal,Finance,North campus,No,user246@fabrikam-learning.example,No
+FAB-M0621,macOS,macOS 15,Corporate,Admissions,City office,Yes,user225@fabrikam-learning.example,No
+FAB-M0622,macOS,macOS 26,Corporate,Finance,South campus,Yes,user636@fabrikam-learning.example,No
+FAB-M0623,macOS,macOS 26,Corporate,Facilities,North campus,Yes,user199@fabrikam-learning.example,No
+FAB-M0624,macOS,macOS 14,Corporate,IT,North campus,No,user167@fabrikam-learning.example,Yes
+FAB-M0625,macOS,macOS 26,Personal,Finance,North campus,No,user155@fabrikam-learning.example,No
+FAB-M0626,macOS,macOS 14,Corporate,Finance,South campus,Yes,user219@fabrikam-learning.example,No
+FAB-M0627,macOS,macOS 14,Corporate,Library,North campus,Yes,user501@fabrikam-learning.example,No
+FAB-M0628,macOS,macOS 14,Corporate,HR,City office,Yes,user640@fabrikam-learning.example,No
+FAB-M0629,macOS,macOS 26,Corporate,HR,South campus,Yes,user530@fabrikam-learning.example,No
+FAB-M0630,macOS,macOS 14,Personal,IT,North campus,No,user679@fabrikam-learning.example,Yes
+FAB-M0631,macOS,macOS 15,Corporate,Research,City office,No,user131@fabrikam-learning.example,No
+FAB-M0632,macOS,macOS 15,Corporate,IT,City office,Yes,user118@fabrikam-learning.example,Yes
+FAB-M0633,macOS,macOS 15,Corporate,IT,City office,Yes,user008@fabrikam-learning.example,Yes
+FAB-M0634,macOS,macOS 14,Corporate,Teaching,South campus,Yes,user650@fabrikam-learning.example,No
+FAB-M0635,macOS,macOS 26,Corporate,HR,South campus,Yes,user391@fabrikam-learning.example,No
+FAB-M0636,macOS,macOS 14,Corporate,Finance,City office,Yes,user221@fabrikam-learning.example,Yes
+FAB-M0637,macOS,macOS 26,Corporate,Library,South campus,Yes,user020@fabrikam-learning.example,No
+FAB-M0638,macOS,macOS 14,Corporate,IT,South campus,Yes,user481@fabrikam-learning.example,Yes
+FAB-M0639,macOS,macOS 26,Corporate,IT,South campus,No,user384@fabrikam-learning.example,Yes
+FAB-M0640,macOS,macOS 14,Corporate,Facilities,City office,Yes,user332@fabrikam-learning.example,No
+FAB-M0641,macOS,macOS 26,Corporate,IT,North campus,Yes,user628@fabrikam-learning.example,Yes
+FAB-M0642,macOS,macOS 14,Corporate,IT,North campus,Yes,user314@fabrikam-learning.example,Yes
+FAB-M0643,macOS,macOS 14,Corporate,Teaching,City office,Yes,user583@fabrikam-learning.example,No
+FAB-M0644,macOS,macOS 15,Corporate,Teaching,City office,Yes,user247@fabrikam-learning.example,No
+FAB-M0645,macOS,macOS 14,Corporate,Library,North campus,Yes,user548@fabrikam-learning.example,No
+FAB-M0646,macOS,macOS 26,Corporate,Finance,South campus,Yes,user340@fabrikam-learning.example,No
+FAB-M0647,macOS,macOS 15,Corporate,HR,North campus,No,user308@fabrikam-learning.example,No
+FAB-M0648,macOS,macOS 15,Corporate,Facilities,South campus,Yes,user308@fabrikam-learning.example,No
+FAB-M0649,macOS,macOS 14,Corporate,HR,South campus,Yes,user624@fabrikam-learning.example,No
+FAB-M0650,macOS,macOS 26,Corporate,Library,South campus,No,user266@fabrikam-learning.example,No
+FAB-M0651,macOS,macOS 14,Corporate,HR,North campus,Yes,user247@fabrikam-learning.example,No
+FAB-M0652,macOS,macOS 15,Corporate,HR,City office,Yes,user267@fabrikam-learning.example,No
+FAB-M0653,macOS,macOS 26,Corporate,Teaching,North campus,Yes,user322@fabrikam-learning.example,No
+FAB-M0654,macOS,macOS 15,Corporate,Facilities,South campus,Yes,user504@fabrikam-learning.example,No
+FAB-M0655,macOS,macOS 15,Personal,Facilities,North campus,No,user118@fabrikam-learning.example,No
+FAB-M0656,macOS,macOS 15,Corporate,Teaching,South campus,Yes,user597@fabrikam-learning.example,No
+FAB-M0657,macOS,macOS 15,Personal,Research,City office,No,user543@fabrikam-learning.example,No
+FAB-M0658,macOS,macOS 14,Personal,Finance,City office,No,user166@fabrikam-learning.example,No
+FAB-M0659,macOS,macOS 14,Corporate,IT,South campus,Yes,user258@fabrikam-learning.example,Yes
+FAB-M0660,macOS,macOS 15,Corporate,Finance,South campus,Yes,user353@fabrikam-learning.example,No
+FAB-M0661,macOS,macOS 14,Corporate,Teaching,North campus,Yes,user086@fabrikam-learning.example,No
+FAB-M0662,macOS,macOS 26,Corporate,Teaching,North campus,No,user492@fabrikam-learning.example,No
+FAB-M0663,macOS,macOS 15,Corporate,IT,City office,No,user436@fabrikam-learning.example,Yes
+FAB-M0664,macOS,macOS 26,Corporate,Library,City office,Yes,user198@fabrikam-learning.example,No
+FAB-M0665,macOS,macOS 26,Corporate,Facilities,North campus,No,user388@fabrikam-learning.example,No
+FAB-M0666,macOS,macOS 14,Corporate,HR,North campus,No,user107@fabrikam-learning.example,Yes
+FAB-M0667,macOS,macOS 14,Corporate,Research,North campus,No,user069@fabrikam-learning.example,No
+FAB-M0668,macOS,macOS 14,Personal,Admissions,South campus,No,user622@fabrikam-learning.example,No
+FAB-M0669,macOS,macOS 26,Corporate,Admissions,South campus,Yes,user303@fabrikam-learning.example,No
+FAB-M0670,macOS,macOS 14,Personal,IT,City office,No,user022@fabrikam-learning.example,Yes
+FAB-M0671,macOS,macOS 14,Corporate,Admissions,North campus,No,user694@fabrikam-learning.example,No
+FAB-M0672,macOS,macOS 15,Corporate,Admissions,South campus,No,user172@fabrikam-learning.example,No
+FAB-M0673,macOS,macOS 26,Corporate,Admissions,South campus,Yes,user540@fabrikam-learning.example,No
+FAB-M0674,macOS,macOS 15,Corporate,Facilities,South campus,Yes,user474@fabrikam-learning.example,No
+FAB-M0675,macOS,macOS 26,Corporate,Admissions,North campus,Yes,user355@fabrikam-learning.example,No
+FAB-M0676,macOS,macOS 26,Corporate,Finance,North campus,Yes,user530@fabrikam-learning.example,No
+FAB-M0677,macOS,macOS 14,Corporate,Library,South campus,Yes,user314@fabrikam-learning.example,No
+FAB-M0678,macOS,macOS 15,Corporate,Library,City office,No,user340@fabrikam-learning.example,No
+FAB-M0679,macOS,macOS 26,Corporate,Research,South campus,Yes,user676@fabrikam-learning.example,No
+FAB-M0680,macOS,macOS 14,Corporate,Teaching,City office,Yes,user603@fabrikam-learning.example,No
+FAB-M0681,macOS,macOS 14,Corporate,Finance,South campus,No,user103@fabrikam-learning.example,Yes
+FAB-M0682,macOS,macOS 26,Corporate,HR,South campus,No,user355@fabrikam-learning.example,No
+FAB-M0683,macOS,macOS 26,Corporate,Finance,South campus,No,user495@fabrikam-learning.example,No
+FAB-M0684,macOS,macOS 26,Corporate,Research,South campus,Yes,user225@fabrikam-learning.example,No
+FAB-M0685,macOS,macOS 14,Corporate,HR,South campus,No,user526@fabrikam-learning.example,No
+FAB-M0686,macOS,macOS 15,Corporate,IT,North campus,Yes,user506@fabrikam-learning.example,Yes
+FAB-M0687,macOS,macOS 26,Corporate,HR,North campus,No,user489@fabrikam-learning.example,No
+FAB-M0688,macOS,macOS 15,Corporate,Library,City office,Yes,user210@fabrikam-learning.example,No
+FAB-M0689,macOS,macOS 26,Personal,Facilities,North campus,No,user305@fabrikam-learning.example,No
+FAB-M0690,macOS,macOS 15,Corporate,IT,City office,Yes,user401@fabrikam-learning.example,Yes
+FAB-M0691,macOS,macOS 26,Corporate,IT,North campus,Yes,user679@fabrikam-learning.example,Yes
+FAB-M0692,macOS,macOS 15,Corporate,Research,North campus,No,user385@fabrikam-learning.example,No
+FAB-M0693,macOS,macOS 15,Corporate,Finance,City office,No,user096@fabrikam-learning.example,No
+FAB-M0694,macOS,macOS 26,Corporate,Finance,South campus,No,user070@fabrikam-learning.example,No
+FAB-M0695,macOS,macOS 26,Corporate,Facilities,South campus,Yes,user158@fabrikam-learning.example,No
+FAB-M0696,macOS,macOS 14,Corporate,Teaching,South campus,No,user220@fabrikam-learning.example,No
+FAB-M0697,macOS,macOS 15,Corporate,IT,City office,Yes,user691@fabrikam-learning.example,Yes
+FAB-M0698,macOS,macOS 15,Corporate,HR,City office,No,user553@fabrikam-learning.example,No
+FAB-M0699,macOS,macOS 26,Corporate,Library,North campus,Yes,user238@fabrikam-learning.example,No
+FAB-M0700,macOS,macOS 26,Corporate,Finance,North campus,Yes,user239@fabrikam-learning.example,No
+FAB-M0701,macOS,macOS 15,Corporate,Research,South campus,Yes,user458@fabrikam-learning.example,No
+FAB-M0702,macOS,macOS 15,Corporate,Library,City office,No,user372@fabrikam-learning.example,No
+FAB-M0703,macOS,macOS 15,Corporate,Facilities,City office,Yes,user680@fabrikam-learning.example,No
+FAB-M0704,macOS,macOS 15,Corporate,Teaching,South campus,Yes,user014@fabrikam-learning.example,No
+FAB-M0705,macOS,macOS 26,Corporate,Facilities,City office,No,user213@fabrikam-learning.example,No
+FAB-M0706,macOS,macOS 26,Corporate,IT,City office,Yes,user632@fabrikam-learning.example,Yes
+FAB-M0707,macOS,macOS 15,Corporate,Teaching,South campus,Yes,user323@fabrikam-learning.example,No
+FAB-M0708,macOS,macOS 14,Corporate,Facilities,South campus,No,user141@fabrikam-learning.example,No
+FAB-M0709,macOS,macOS 15,Corporate,Research,North campus,Yes,user108@fabrikam-learning.example,No
+FAB-M0710,macOS,macOS 26,Corporate,Finance,North campus,Yes,user110@fabrikam-learning.example,Yes
+FAB-M0711,macOS,macOS 26,Corporate,HR,South campus,Yes,user297@fabrikam-learning.example,No
+FAB-M0712,macOS,macOS 26,Corporate,Library,South campus,Yes,user107@fabrikam-learning.example,No
+FAB-M0713,macOS,macOS 26,Corporate,Research,North campus,No,user151@fabrikam-learning.example,No
+FAB-M0714,macOS,macOS 15,Corporate,Finance,City office,Yes,user663@fabrikam-learning.example,Yes
+FAB-M0715,macOS,macOS 14,Corporate,Admissions,South campus,Yes,user091@fabrikam-learning.example,Yes
+FAB-M0716,macOS,macOS 14,Corporate,Finance,North campus,Yes,user009@fabrikam-learning.example,No
+FAB-M0717,macOS,macOS 14,Corporate,Teaching,North campus,Yes,user573@fabrikam-learning.example,No
+FAB-M0718,macOS,macOS 14,Corporate,Finance,City office,Yes,user623@fabrikam-learning.example,No
+FAB-M0719,macOS,macOS 15,Corporate,IT,City office,No,user078@fabrikam-learning.example,Yes
+FAB-M0720,macOS,macOS 15,Corporate,Admissions,South campus,Yes,user222@fabrikam-learning.example,No
+FAB-M0721,macOS,macOS 26,Personal,Finance,City office,No,user510@fabrikam-learning.example,No
+FAB-M0722,macOS,macOS 14,Corporate,Facilities,South campus,Yes,user439@fabrikam-learning.example,No
+FAB-M0723,macOS,macOS 26,Corporate,Research,City office,Yes,user602@fabrikam-learning.example,No
+FAB-M0724,macOS,macOS 14,Corporate,Facilities,North campus,Yes,user355@fabrikam-learning.example,No
+FAB-M0725,macOS,macOS 26,Corporate,Teaching,City office,Yes,user621@fabrikam-learning.example,No
+FAB-M0726,macOS,macOS 15,Personal,Facilities,North campus,No,user012@fabrikam-learning.example,No
+FAB-M0727,macOS,macOS 14,Corporate,IT,South campus,Yes,user335@fabrikam-learning.example,Yes
+FAB-M0728,macOS,macOS 15,Corporate,Teaching,City office,Yes,user385@fabrikam-learning.example,No
+FAB-M0729,macOS,macOS 14,Corporate,HR,City office,No,user103@fabrikam-learning.example,No
+FAB-M0730,macOS,macOS 15,Corporate,Facilities,North campus,No,user374@fabrikam-learning.example,No
+FAB-M0731,macOS,macOS 14,Corporate,Facilities,North campus,Yes,user526@fabrikam-learning.example,No
+FAB-M0732,macOS,macOS 26,Corporate,Teaching,City office,No,user372@fabrikam-learning.example,No
+FAB-M0733,macOS,macOS 14,Personal,Facilities,City office,No,user512@fabrikam-learning.example,No
+FAB-M0734,macOS,macOS 15,Personal,Finance,City office,No,user534@fabrikam-learning.example,Yes
+FAB-M0735,macOS,macOS 26,Personal,Finance,North campus,No,user132@fabrikam-learning.example,No
+FAB-M0736,macOS,macOS 15,Corporate,Admissions,City office,Yes,user243@fabrikam-learning.example,No
+FAB-M0737,macOS,macOS 15,Corporate,IT,South campus,Yes,user094@fabrikam-learning.example,Yes
+FAB-M0738,macOS,macOS 26,Corporate,Research,City office,No,user445@fabrikam-learning.example,No
+FAB-M0739,macOS,macOS 26,Corporate,Finance,North campus,Yes,user404@fabrikam-learning.example,No
+FAB-M0740,macOS,macOS 26,Corporate,Finance,North campus,No,user434@fabrikam-learning.example,No
+FAB-M0741,macOS,macOS 15,Corporate,Facilities,South campus,Yes,user157@fabrikam-learning.example,No
+FAB-M0742,macOS,macOS 14,Corporate,Teaching,City office,Yes,user503@fabrikam-learning.example,No
+FAB-M0743,macOS,macOS 15,Corporate,Facilities,South campus,Yes,user125@fabrikam-learning.example,No
+FAB-M0744,macOS,macOS 15,Personal,HR,South campus,No,user550@fabrikam-learning.example,No
+FAB-M0745,macOS,macOS 14,Corporate,Admissions,North campus,Yes,user565@fabrikam-learning.example,No
+FAB-M0746,macOS,macOS 26,Corporate,Teaching,South campus,Yes,user543@fabrikam-learning.example,No
+FAB-M0747,macOS,macOS 14,Corporate,IT,City office,Yes,user569@fabrikam-learning.example,Yes
+FAB-M0748,macOS,macOS 26,Corporate,Library,City office,Yes,user203@fabrikam-learning.example,No
+FAB-M0749,macOS,macOS 15,Corporate,Facilities,City office,Yes,user572@fabrikam-learning.example,No
+FAB-M0750,macOS,macOS 14,Corporate,Admissions,North campus,Yes,user330@fabrikam-learning.example,No
