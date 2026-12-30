@@ -1,0 +1,8 @@
+SupplierId,Name,EmailDomain,Department
+SUP-001,Fabrikam Linen Services,fabrikam-linen.example,Housekeeping
+SUP-002,Northwind Fresh Produce,northwind-produce.example,Kitchen
+SUP-003,Tailspin Beverages,tailspin-drinks.example,Restaurant
+SUP-004,Adatum Event Hire,adatum-events.example,Events
+SUP-005,Proseware Cleaning Supplies,proseware-clean.example,Housekeeping
+SUP-006,Litware Maintenance,litware-maint.example,Facilities
+SUP-007,Wingtip Print & Signage,wingtip-print.example,Events

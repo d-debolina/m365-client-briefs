@@ -1,0 +1,6 @@
+Department,Approver,SecondApprover,SecondApprovalAbove
+Housekeeping,ana.housekeeping@contoso-hotel.example,gm@contoso-hotel.example,1500
+Kitchen,chef@contoso-hotel.example,gm@contoso-hotel.example,2500
+Restaurant,restaurant.manager@contoso-hotel.example,gm@contoso-hotel.example,2000
+Events,events.lead@contoso-hotel.example,gm@contoso-hotel.example,3000
+Facilities,facilities@contoso-hotel.example,gm@contoso-hotel.example,1000

@@ -1,0 +1,32 @@
+InternetMessageId,Action,Reason,Supplier,Approvers,Reference (if approved)
+<msg-1001@mail.example>,review,attachment is not a PDF,,,
+<msg-1002@mail.example>,approve,ok,Proseware Cleaning Supplies,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00002
+<msg-1003@mail.example>,review,attachment is not a PDF,,,
+<msg-1004@mail.example>,approve,ok,Litware Maintenance,facilities@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00004
+<msg-1005@mail.example>,approve,ok,Fabrikam Linen Services,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00005
+<msg-1006@mail.example>,approve,ok,Fabrikam Linen Services,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00006
+<msg-1007@mail.example>,approve,ok,Northwind Fresh Produce,chef@contoso-hotel.example,PR-2027-00007
+<msg-1008@mail.example>,review,attachment is not a PDF,,,
+<msg-1009@mail.example>,approve,ok,Wingtip Print & Signage,events.lead@contoso-hotel.example,PR-2027-00009
+<msg-1010@mail.example>,review,attachment is not a PDF,,,
+<msg-1011@mail.example>,approve,ok,Northwind Fresh Produce,chef@contoso-hotel.example,PR-2027-00011
+<msg-1012@mail.example>,approve,ok,Proseware Cleaning Supplies,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00012
+<msg-1013@mail.example>,approve,ok,Wingtip Print & Signage,events.lead@contoso-hotel.example,PR-2027-00013
+<msg-1014@mail.example>,approve,ok,Litware Maintenance,facilities@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00014
+<msg-1015@mail.example>,approve,ok,Tailspin Beverages,restaurant.manager@contoso-hotel.example,PR-2027-00015
+<msg-1016@mail.example>,review,unknown supplier domain,,,
+<msg-1017@mail.example>,review,attachment is not a PDF,,,
+<msg-1018@mail.example>,approve,ok,Tailspin Beverages,restaurant.manager@contoso-hotel.example,PR-2027-00018
+<msg-1019@mail.example>,review,unknown supplier domain,,,
+<msg-1020@mail.example>,approve,ok,Fabrikam Linen Services,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00020
+<msg-1021@mail.example>,review,unknown supplier domain,,,
+<msg-1022@mail.example>,approve,ok,Wingtip Print & Signage,events.lead@contoso-hotel.example,PR-2027-00022
+<msg-1023@mail.example>,review,no attachment,,,
+<msg-1024@mail.example>,review,unknown supplier domain,,,
+<msg-1025@mail.example>,approve,ok,Fabrikam Linen Services,ana.housekeeping@contoso-hotel.example → gm@contoso-hotel.example,PR-2027-00025
+<msg-1026@mail.example>,approve,ok,Tailspin Beverages,restaurant.manager@contoso-hotel.example,PR-2027-00026
+<msg-1027@mail.example>,approve,ok,Tailspin Beverages,restaurant.manager@contoso-hotel.example,PR-2027-00027
+<msg-1028@mail.example>,approve,ok,Adatum Event Hire,events.lead@contoso-hotel.example,PR-2027-00028
+<msg-1029@mail.example>,review,no attachment,,,
+<msg-1030@mail.example>,review,no attachment,,,
+<msg-1004@mail.example>,skip,duplicate: message already processed,,,

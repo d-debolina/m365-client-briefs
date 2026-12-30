@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 82 · LOBBY — Log, Obtain approval, Book a reference, Brief the team, Yield a handover</b><br/><font point-size="13" color="#6B7280">Supplier PDFs from a shared mailbox to a tracked, approved and filed purchase request, plus Teams briefings<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  sup [label=<<b>Supplier</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  appr [label=<<b>Department approver</b><br/><font point-size="10">+ GM above threshold</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  desk [label=<<b>Purchasing desk</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mbx [label=<<b>Shared mailbox</b><br/><font point-size="10">purchasing@</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  list [label=<<b>Purchase Requests list</b><br/><font point-size="10">status · reference · MessageId</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cfg [label=<<b>Suppliers + Approvers lists</b><br/><font point-size="10">who approves, thresholds</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  lib [label=<<b>Purchase Requests library</b><br/><font point-size="10">Incoming → Approved/yyyy/MM/supplier</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams channels</b><br/><font point-size="10">approvals · daily briefing</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  ev [label=<<b>Events list</b><br/><font point-size="10">kept by the events team</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Automate (standard connectors)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  f1 [label=<<b>LOBBY-1 Intake</b><br/><font point-size="10">duplicate guard · PDF + supplier check</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f2 [label=<<b>LOBBY-2 Approve &amp; file</b><br/><font point-size="10">approval with PDF · reference · move</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f3 [label=<<b>LOBBY-3 Morning briefing</b><br/><font point-size="10">07:30 · Flow bot</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  f4 [label=<<b>LOBBY-4 Tables (later)</b><br/><font point-size="10">every 3 h · HTTP = premium</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  res [label=<<b>Reservation system</b><br/><font point-size="10">API / export, to confirm</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  sup -> mbx [label="PDF"]; mbx -> f1; f1 -> lib [label="save"]; f1 -> list [label="create"];
+  f1 -> desk [label="needs review", style=dashed]; f1 -> f2 [label="item ID"];
+  f2 -> cfg [label="look up"]; f2 -> teams [label="approval"]; teams -> appr;
+  f2 -> lib [label="rename + move"]; f2 -> list [label="Approved + PR-yyyy-nnnnn"]; f2 -> desk [label="approved copy"];
+  ev -> f3; f3 -> teams [label="post"]; res -> f4 [style=dotted]; f4 -> teams [style=dotted];
+}

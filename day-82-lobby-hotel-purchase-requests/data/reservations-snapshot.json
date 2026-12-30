@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-05",
+  "taken_at": "2027-01-05T16:00:00",
+  "tables": [
+    {
+      "table": "T01",
+      "seats": 2,
+      "booked": 1
+    },
+    {
+      "table": "T02",
+      "seats": 2,
+      "booked": 0
+    },
+    {
+      "table": "T03",
+      "seats": 2,
+      "booked": 1
+    },
+    {
+      "table": "T04",
+      "seats": 4,
+      "booked": 1
+    },
+    {
+      "table": "T05",
+      "seats": 4,
+      "booked": 1
+    },
+    {
+      "table": "T06",
+      "seats": 4,
+      "booked": 0
+    },
+    {
+      "table": "T07",
+      "seats": 4,
+      "booked": 1
+    },
+    {
+      "table": "T08",
+      "seats": 6,
+      "booked": 1
+    },
+    {
+      "table": "T09",
+      "seats": 6,
+      "booked": 0
+    },
+    {
+      "table": "T10",
+      "seats": 8,
+      "booked": 1
+    },
+    {
+      "table": "T11",
+      "seats": 10,
+      "booked": 0
+    },
+    {
+      "table": "T12",
+      "seats": 12,
+      "booked": 1
+    }
+  ]
+}
