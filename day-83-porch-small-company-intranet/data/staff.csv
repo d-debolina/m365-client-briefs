@@ -1,0 +1,18 @@
+Id,Name,JobTitle,Team,Office,ManagerId,Email
+P01,Avery Stone,Managing Director,Leadership,North office,,avery@fabrikam-props.example
+P02,Jordan Reyes,Head of Property Management,Property Management,North office,P01,jordan@fabrikam-props.example
+P03,Sam Okafor,Head of Restorations,Restorations,River office,P01,sam@fabrikam-props.example
+P04,Riley Chen,Operations & HR Manager,Operations,North office,P01,riley@fabrikam-props.example
+P05,Casey Muller,Property Manager,Property Management,North office,P02,casey@fabrikam-props.example
+P06,Morgan Lee,Property Manager,Property Management,Hill office,P02,morgan@fabrikam-props.example
+P07,Taylor Brooks,Leasing Coordinator,Property Management,Hill office,P02,taylor@fabrikam-props.example
+P08,Quinn Patel,Maintenance Coordinator,Property Management,River office,P02,quinn@fabrikam-props.example
+P09,Drew Novak,Restoration Project Lead,Restorations,River office,P03,drew@fabrikam-props.example
+P10,Jamie Fox,Preservation Specialist,Restorations,River office,P03,jamie@fabrikam-props.example
+P11,Alex Kim,Site Supervisor,Restorations,Hill office,P09,alex@fabrikam-props.example
+P12,Robin Diaz,Permits & Compliance Officer,Restorations,North office,P03,robin@fabrikam-props.example
+P13,Hayden Ward,Bookkeeper,Operations,North office,P04,hayden@fabrikam-props.example
+P14,Parker Shaw,Office Coordinator,Operations,North office,P04,parker@fabrikam-props.example
+P15,Emerson Hale,Tenant Relations,Property Management,North office,P02,emerson@fabrikam-props.example
+P16,Rowan Bell,Restoration Carpenter,Restorations,River office,P09,rowan@fabrikam-props.example
+P17,Skyler Ross,Marketing Assistant,Operations,Hill office,P04,skyler@fabrikam-props.example

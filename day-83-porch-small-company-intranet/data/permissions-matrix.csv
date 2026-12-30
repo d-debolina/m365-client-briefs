@@ -1,0 +1,12 @@
+Area,Group,Level
+"Home, News, Calendar, Directory",PORCH Visitors (everyone),Read
+"Home, News, Calendar, Directory",PORCH Members (office coordinators),Edit
+SOP library,Everyone,Read
+SOP library,SOP Editors (SOP owners),Edit
+Shared Documents / Property Management,Property Management team,Edit
+Shared Documents / Restorations,Restorations team,Edit
+Shared Documents / Operations,Operations team,Edit
+HR & Payroll library,HR & Payroll (Operations manager + MD),Edit
+Time Off requests list,Everyone,Add + read own items
+Time Off requests list,Managers,Read all
+Company Calendar list,PORCH Members,Edit

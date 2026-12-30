@@ -1,0 +1,6 @@
+RequestId,PersonId,Type,Start,End,Status,PrivateReason
+TO-001,P05,Time off,2027-01-11,2027-01-15,Approved,Family holiday
+TO-002,P10,Remote work,2027-01-12,2027-01-12,Approved,Contractor visit at home
+TO-003,P13,Time off,2027-01-18,2027-01-18,Pending,Medical appointment
+TO-004,P07,Time off,2027-01-20,2027-01-22,Rejected,Conference
+TO-005,P09,Remote work,2027-01-14,2027-01-15,Approved,Writing report

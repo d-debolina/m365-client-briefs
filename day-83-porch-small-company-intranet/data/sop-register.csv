@@ -1,0 +1,7 @@
+SopId,Title,Area,OwnerId,LastReviewed,ReviewEveryMonths
+SOP-PM-001,New tenant move-in,Property Management,P02,2026-11-02,12
+SOP-PM-002,Maintenance request triage,Property Management,P08,2026-06-15,6
+SOP-RS-001,Historic material assessment,Restorations,P10,2025-12-01,12
+SOP-RS-002,Permit application for listed buildings,Restorations,P12,2026-09-20,12
+SOP-OP-001,New starter onboarding,Operations,P04,2026-03-10,12
+SOP-OP-002,Invoice approval,Operations,P13,2026-05-05,6

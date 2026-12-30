@@ -1,0 +1,28 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 83 · PORCH — People, Org chart, Rota calendar, Company news, How-we-work SOPs</b><br/><font point-size="13" color="#6B7280">A branded SharePoint communication site for a company under 20 people, with a privacy-safe time-off calendar<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  emp [label=<<b>Employee</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  mgr [label=<<b>Manager</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  coord [label=<<b>Office coordinator</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365 – PORCH communication site</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  home [label=<<b>Home page</b><br/><font point-size="10">Hero · News · Events · Quick links · People</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  cal [label=<<b>Company Calendar list</b><br/><font point-size="10">holidays · away · remote · court / council</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  tor [label=<<b>Time Off requests list</b><br/><font point-size="10">users see only their own items</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  sop [label=<<b>SOP library</b><br/><font point-size="10">content type · content approval · review dates</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  docs [label=<<b>Team document libraries</b><br/><font point-size="10">Property Mgmt · Restorations · Operations</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  hr [label=<<b>HR &amp; Payroll library</b><br/><font point-size="10">unique permissions</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Automate (standard connectors)</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flow [label=<<b>PORCH-1 Time off → calendar</b><br/><font point-size="10">manager approval · no private reason</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  subgraph cluster_az { label=<<b>Entra ID</b>>; fontsize=13; style="rounded,dashed"; color="#0F766E"; fontcolor="#0F766E";
+  entra [label=<<b>Profiles + Manager</b><br/><font point-size="10">People web part · org chart · directory</font>>, fillcolor="#E0F7F4", color="#0F766E"];
+  }
+  repo [label=<<b>Repo: rules model</b><br/><font point-size="10">calendar privacy · SOP reviews · permission check</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  emp -> home [label="reads"]; emp -> tor [label="request"]; tor -> flow; flow -> mgr [label="approval"];
+  flow -> cal [label="'Name – Away'"]; coord -> cal [label="holidays, hearings"]; cal -> home [label="Events web part"];
+  entra -> home [label="People web part"]; flow -> entra [label="Get manager", style=dashed];
+  coord -> sop [label="publish"]; sop -> home [style=dashed]; repo -> cal [style=dotted];
+}
