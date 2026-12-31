@@ -1,0 +1,6 @@
+upn,role,note
+breakglass1@fabrikamllc.onmicrosoft.com,Global Administrator,emergency only · passkey (FIDO2) · no licence
+breakglass2@fabrikamllc.onmicrosoft.com,Global Administrator,emergency only · passkey (FIDO2) · no licence
+pat.admin@fabrikamllc.onmicrosoft.com,Global Administrator,owner's separate admin account · MFA · no mailbox licence
+pat.admin@fabrikamllc.onmicrosoft.com,Billing Administrator,billing moves off the leaver
+chris.ng@fabrikam.example,User Administrator,unchanged: day-to-day user changes
