@@ -1,0 +1,6 @@
+principal,type,action,role,scope
+app-contoso-programs (system-assigned MI),ManagedIdentity,assign,Key Vault Secrets User,vault kv-contoso-programs
+github-deploy-sp,ServicePrincipal,assign,Key Vault Secrets Officer,vault kv-contoso-programs
+alex.former-dev@contoso.example,User,do not migrate (remove),,vault kv-contoso-programs
+sam.owner@contoso.example,User,assign,Key Vault Secrets Officer,vault kv-contoso-programs
+func-contoso-reminders (system-assigned MI),ManagedIdentity,assign,Key Vault Secrets User,vault kv-contoso-programs

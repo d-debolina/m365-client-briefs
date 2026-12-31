@@ -1,0 +1,7 @@
+name,priority,how,test_first
+DbPassword,1,"prefer Entra auth for Azure SQL with the app's managed identity; else rotate login, store as Key Vault reference",yes
+SmtpPassword,1,"retire: replaced by Graph + managed identity, then reset the mailbox password",yes
+GitHubDeploySecret,2,"retire: GitHub Actions OIDC federated credential, then delete the client secret",yes
+JwtSigningKey,2,"new version in Key Vault (versionless reference), then revoke the old value at the source",yes
+ReportsApiKey,2,"new version in Key Vault (versionless reference), then revoke the old value at the source",yes
+StorageConn,2,"new version in Key Vault (versionless reference), then revoke the old value at the source",yes

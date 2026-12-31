@@ -1,0 +1,66 @@
+{
+  "vault": "kv-contoso-programs",
+  "enableRbacAuthorization": null,
+  "accessPolicies": [
+    {
+      "principal": "app-contoso-programs (system-assigned MI)",
+      "type": "ManagedIdentity",
+      "secrets": [
+        "get",
+        "list"
+      ],
+      "keys": [],
+      "certificates": [],
+      "still_needed": true
+    },
+    {
+      "principal": "github-deploy-sp",
+      "type": "ServicePrincipal",
+      "secrets": [
+        "get",
+        "list",
+        "set"
+      ],
+      "keys": [],
+      "certificates": [],
+      "still_needed": true
+    },
+    {
+      "principal": "alex.former-dev@contoso.example",
+      "type": "User",
+      "secrets": [
+        "all"
+      ],
+      "keys": [
+        "all"
+      ],
+      "certificates": [
+        "all"
+      ],
+      "still_needed": false
+    },
+    {
+      "principal": "sam.owner@contoso.example",
+      "type": "User",
+      "secrets": [
+        "get",
+        "list",
+        "set",
+        "delete"
+      ],
+      "keys": [],
+      "certificates": [],
+      "still_needed": true
+    },
+    {
+      "principal": "func-contoso-reminders (system-assigned MI)",
+      "type": "ManagedIdentity",
+      "secrets": [
+        "get"
+      ],
+      "keys": [],
+      "certificates": [],
+      "still_needed": true
+    }
+  ]
+}

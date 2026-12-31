@@ -1,0 +1,11 @@
+{
+  "ConnectionStrings__Db": "Server=tcp:sql-contoso-programs.database.example,1433;User ID=appuser;Password=FAKE-NotARealPassword1",
+  "Smtp__Host": "smtp.office365.com",
+  "Smtp__Port": "587",
+  "Smtp__User": "programs@contoso.example",
+  "Smtp__Password": "FAKE-mailbox-password",
+  "Jwt__SigningKey": "@Microsoft.KeyVault(VaultName=kv-contoso-programs;SecretName=JwtSigningKey;SecretVersion=3f9a1c)",
+  "Storage__ConnectionString": "@Microsoft.KeyVault(VaultName=kv-contoso-programs;SecretName=StorageConn)",
+  "Reports__ApiKey": "@Microsoft.KeyVault(VaultName=kv-contoso-programs;SecretName=ReportsApiKey)",
+  "ASPNETCORE_ENVIRONMENT": "Production"
+}
