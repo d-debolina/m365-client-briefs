@@ -1,0 +1,6 @@
+chr_caseid,chr_step,chr_actor,chr_detail,chr_conversationid,chr_outcome,createdon
+CASE-1002,read,Reader,"{""documents"": 4}",conv-0001,success,2027-03-02T09:14:05Z
+CASE-1002,check,Checker,"{""findings"": 2, ""route"": ""return-to-owner""}",conv-0001,success,2027-03-02T09:14:09Z
+CASE-1002,draft,Drafter,"{""file"": ""CASE-1002-review-memo-DRAFT.docx""}",conv-0001,success,2027-03-02T09:14:16Z
+CASE-1002,approval-sent,CHORUS,"{""approver"": ""sam.patel@contoso.example""}",conv-0001,success,2027-03-02T09:14:18Z
+CASE-1002,approval-decided,sam.patel@contoso.example,"{""comment"": ""PO corrected, resubmit""}",conv-0001,rejected,2027-03-02T11:02:40Z

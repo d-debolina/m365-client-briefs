@@ -1,0 +1,31 @@
+{
+  "compare_fields": [
+    "supplier",
+    "currency",
+    "payment_terms",
+    "start_date"
+  ],
+  "amount_tolerance_percent": 1.0,
+  "invoice_share_of_annual": {
+    "Q1": 0.25,
+    "Q2": 0.25,
+    "Q3": 0.25,
+    "Q4": 0.25
+  },
+  "second_approver_above": 150000,
+  "quarter_end": {
+    "Q1": "2027-03-31",
+    "Q2": "2027-06-30",
+    "Q3": "2027-09-30",
+    "Q4": "2027-12-31"
+  },
+  "severity": {
+    "supplier": "high",
+    "currency": "high",
+    "amount": "high",
+    "payment_terms": "medium",
+    "start_date": "medium",
+    "invoice_amount": "high",
+    "service_not_started": "medium"
+  }
+}

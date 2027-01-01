@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "CASE-1001",
+    "supplier": "Contoso Facilities Ltd",
+    "owner": "Alex Morgan"
+  },
+  {
+    "case_id": "CASE-1002",
+    "supplier": "Fabrikam Cleaning Services",
+    "owner": "Sam Patel"
+  },
+  {
+    "case_id": "CASE-1003",
+    "supplier": "Northwind Logistics",
+    "owner": "Jamie Chen"
+  },
+  {
+    "case_id": "CASE-1004",
+    "supplier": "Adventure Works Catering",
+    "owner": "Riley Brooks"
+  },
+  {
+    "case_id": "CASE-1005",
+    "supplier": "Tailspin IT Support",
+    "owner": "Alex Morgan"
+  },
+  {
+    "case_id": "CASE-1006",
+    "supplier": "Wide World Security",
+    "owner": "Sam Patel"
+  }
+]

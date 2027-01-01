@@ -1,0 +1,35 @@
+{
+  "case_id": "CASE-1001",
+  "owner": "Alex Morgan",
+  "documents": {
+    "quote": {
+      "supplier": "Contoso Facilities Ltd",
+      "amount": 48000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-01"
+    },
+    "purchase-order": {
+      "supplier": "Contoso Facilities Ltd",
+      "amount": 48000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-01"
+    },
+    "contract": {
+      "supplier": "Contoso Facilities Ltd",
+      "amount": 48000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-01"
+    },
+    "invoice": {
+      "supplier": "Contoso Facilities Ltd",
+      "amount": 12000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-01",
+      "invoice_period": "Q1"
+    }
+  }
+}

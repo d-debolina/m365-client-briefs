@@ -1,0 +1,35 @@
+{
+  "case_id": "CASE-1006",
+  "owner": "Sam Patel",
+  "documents": {
+    "quote": {
+      "supplier": "Wide World Security",
+      "amount": 180000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-15"
+    },
+    "purchase-order": {
+      "supplier": "Wide World Security",
+      "amount": 180000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-15"
+    },
+    "contract": {
+      "supplier": "Wide World Security",
+      "amount": 180000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-15"
+    },
+    "invoice": {
+      "supplier": "Wide World Security",
+      "amount": 45000,
+      "currency": "EUR",
+      "payment_terms": "Net 30",
+      "start_date": "2027-02-15",
+      "invoice_period": "Q1"
+    }
+  }
+}
