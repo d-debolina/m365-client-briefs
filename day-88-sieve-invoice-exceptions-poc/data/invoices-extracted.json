@@ -1,0 +1,302 @@
+[
+  {
+    "file": "invoices/INV-01.pdf",
+    "fields": {
+      "VendorName": "Fabrikam Office Supplies",
+      "VendorTaxId": "FB-TAX-1001",
+      "InvoiceId": "F-7781",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24001",
+      "CurrencyCode": "EUR",
+      "SubTotal": 1240.0,
+      "TotalTax": 248.0,
+      "InvoiceTotal": 1488.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-02.pdf",
+    "fields": {
+      "VendorName": "Contoso Cleaning Services",
+      "VendorTaxId": "CT-TAX-2002",
+      "InvoiceId": "CC-0912",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24002",
+      "CurrencyCode": "EUR",
+      "SubTotal": 3600.0,
+      "TotalTax": 720.0,
+      "InvoiceTotal": 4320.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-03.pdf",
+    "fields": {
+      "VendorName": "Northwind Electrical",
+      "VendorTaxId": "NW-TAX-3003",
+      "InvoiceId": "NW-5521",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24003",
+      "CurrencyCode": "EUR",
+      "SubTotal": 9400.0,
+      "TotalTax": 1880.0,
+      "InvoiceTotal": 11280.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-04.pdf",
+    "fields": {
+      "VendorName": "Tailspin Catering",
+      "VendorTaxId": "TS-TAX-4004",
+      "InvoiceId": "TC-118",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24004",
+      "CurrencyCode": "EUR",
+      "SubTotal": 980.0,
+      "TotalTax": 98.0,
+      "InvoiceTotal": 1078.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-05.pdf",
+    "fields": {
+      "VendorName": "Wingtip Print & Sign",
+      "VendorTaxId": "WT-TAX-5005",
+      "InvoiceId": "WP-44",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24005",
+      "CurrencyCode": "EUR",
+      "SubTotal": 2150.0,
+      "TotalTax": 430.0,
+      "InvoiceTotal": 2580.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-06.pdf",
+    "fields": {
+      "VendorName": "Adventure Works Furniture",
+      "VendorTaxId": "AW-TAX-6006",
+      "InvoiceId": "AWF-300",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24006",
+      "CurrencyCode": "EUR",
+      "SubTotal": 5400.0,
+      "TotalTax": 1080.0,
+      "InvoiceTotal": 6480.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-07.pdf",
+    "fields": {
+      "VendorName": "Litware Consulting",
+      "VendorTaxId": "LW-TAX-9999",
+      "InvoiceId": "LC-1",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24099",
+      "CurrencyCode": "EUR",
+      "SubTotal": 1500.0,
+      "TotalTax": 300.0,
+      "InvoiceTotal": 1800.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-08.pdf",
+    "fields": {
+      "VendorName": "Fabrikam Office Supplies",
+      "VendorTaxId": "FB-TAX-1001",
+      "InvoiceId": "F-7781",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24001",
+      "CurrencyCode": "EUR",
+      "SubTotal": 1240.0,
+      "TotalTax": 248.0,
+      "InvoiceTotal": 1488.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-09.pdf",
+    "fields": {
+      "VendorName": "Fabrikam Office Supplies",
+      "VendorTaxId": "FB-TAX-1001",
+      "InvoiceId": "F-7799",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24007",
+      "CurrencyCode": "EUR",
+      "SubTotal": 415.5,
+      "TotalTax": 83.1,
+      "InvoiceTotal": 498.6
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.62
+    }
+  },
+  {
+    "file": "invoices/INV-10.pdf",
+    "fields": {
+      "VendorName": "Contoso Cleaning Services",
+      "VendorTaxId": "CT-TAX-2002",
+      "InvoiceId": "CC-0930",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24003",
+      "CurrencyCode": "EUR",
+      "SubTotal": 800.0,
+      "TotalTax": 160.0,
+      "InvoiceTotal": 960.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-11.pdf",
+    "fields": {
+      "VendorName": "Northwind Electrical",
+      "VendorTaxId": "NW-TAX-3003",
+      "InvoiceId": "NW-5530",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "PO-24003",
+      "CurrencyCode": "EUR",
+      "SubTotal": 8790.0,
+      "TotalTax": 1494.3,
+      "InvoiceTotal": 10284.3
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.95,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  },
+  {
+    "file": "invoices/INV-12.pdf",
+    "fields": {
+      "VendorName": "Northwind Electrical",
+      "VendorTaxId": "NW-TAX-3003",
+      "InvoiceId": "NW-5540",
+      "InvoiceDate": "2026-12-15",
+      "PurchaseOrder": "",
+      "CurrencyCode": "EUR",
+      "SubTotal": 320.0,
+      "TotalTax": 64.0,
+      "InvoiceTotal": 384.0
+    },
+    "confidence": {
+      "VendorName": 0.95,
+      "VendorTaxId": 0.95,
+      "InvoiceId": 0.95,
+      "InvoiceDate": 0.95,
+      "PurchaseOrder": 0.0,
+      "CurrencyCode": 0.95,
+      "SubTotal": 0.95,
+      "TotalTax": 0.95,
+      "InvoiceTotal": 0.95
+    }
+  }
+]

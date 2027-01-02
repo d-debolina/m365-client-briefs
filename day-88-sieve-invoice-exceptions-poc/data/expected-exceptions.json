@@ -1,0 +1,35 @@
+{
+  "INV-01": [],
+  "INV-02": [],
+  "INV-03": [
+    "AMOUNT_OVER_PO"
+  ],
+  "INV-04": [
+    "PO_CLOSED"
+  ],
+  "INV-05": [
+    "CURRENCY_MISMATCH"
+  ],
+  "INV-06": [
+    "SUPPLIER_BLOCKED"
+  ],
+  "INV-07": [
+    "SUPPLIER_UNKNOWN",
+    "PO_NOT_FOUND"
+  ],
+  "INV-08": [
+    "DUPLICATE_INVOICE"
+  ],
+  "INV-09": [
+    "LOW_CONFIDENCE"
+  ],
+  "INV-10": [
+    "PO_SUPPLIER_MISMATCH"
+  ],
+  "INV-11": [
+    "TAX_RATE_INVALID"
+  ],
+  "INV-12": [
+    "PO_MISSING"
+  ]
+}

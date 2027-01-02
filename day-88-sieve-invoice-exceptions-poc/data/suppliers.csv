@@ -1,0 +1,7 @@
+supplier_id,supplier_name,tax_id,currency,status
+SUP-001,Fabrikam Office Supplies,FB-TAX-1001,EUR,Active
+SUP-002,Contoso Cleaning Services,CT-TAX-2002,EUR,Active
+SUP-003,Northwind Electrical,NW-TAX-3003,EUR,Active
+SUP-004,Tailspin Catering,TS-TAX-4004,EUR,Active
+SUP-005,Wingtip Print & Sign,WT-TAX-5005,USD,Active
+SUP-006,Adventure Works Furniture,AW-TAX-6006,EUR,Blocked

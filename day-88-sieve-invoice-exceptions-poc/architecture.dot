@@ -1,0 +1,25 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 88 · SIEVE — Scan, Identify, Evaluate, Verify, Escalate</b><br/><font point-size="13" color="#6B7280">Read supplier invoices with AI, check them against reference lists, send only exceptions to a person<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  sup [label=<<b>Supplier</b><br/><font point-size="10">emails a PDF invoice</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  ap [label=<<b>AP reviewer</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  mail [label=<<b>AP shared mailbox</b><br/><font point-size="10">Outlook</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  teams [label=<<b>Teams channel</b><br/><font point-size="10">exception card</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  subgraph cluster_pp { label=<<b>Power Platform environment</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  flow [label=<<b>SIEVE – Check invoice</b><br/><font point-size="10">automated cloud flow</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  refs [label=<<b>Reference lists</b><br/><font point-size="10">suppliers · POs · tax rates</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  inv [label=<<b>Dataverse</b><br/><font point-size="10">sv_invoice · sv_exception</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  app [label=<<b>SIEVE review</b><br/><font point-size="10">model-driven app</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  ai [label=<<b>AI Builder invoice model</b><br/><font point-size="10">fields + confidence</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  rules [label=<<b>rules.json</b><br/><font point-size="10">2% tolerance · 0.8 confidence</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  sup -> mail [label="PDF"]; mail -> flow [label="new email"];
+  flow -> ai [label="file"]; ai -> flow [label="extracted fields", style=dashed];
+  flow -> refs [label="look up"]; rules -> flow [style=dotted];
+  flow -> inv [label="invoice + exceptions"];
+  flow -> teams [label="only exceptions"]; teams -> ap; ap -> app [label="fix · approve · reject"]; app -> inv;
+}

@@ -1,0 +1,13 @@
+invoice,vendor,total,status,exceptions
+INV-01,Fabrikam Office Supplies,1488.0,Ready to post,
+INV-02,Contoso Cleaning Services,4320.0,Ready to post,
+INV-03,Northwind Electrical,11280.0,Exception,AMOUNT_OVER_PO
+INV-04,Tailspin Catering,1078.0,Exception,PO_CLOSED
+INV-05,Wingtip Print & Sign,2580.0,Exception,CURRENCY_MISMATCH
+INV-06,Adventure Works Furniture,6480.0,Exception,SUPPLIER_BLOCKED
+INV-07,Litware Consulting,1800.0,Exception,SUPPLIER_UNKNOWN;PO_NOT_FOUND
+INV-08,Fabrikam Office Supplies,1488.0,Exception,DUPLICATE_INVOICE
+INV-09,Fabrikam Office Supplies,498.6,Exception,LOW_CONFIDENCE
+INV-10,Contoso Cleaning Services,960.0,Exception,PO_SUPPLIER_MISMATCH
+INV-11,Northwind Electrical,10284.3,Exception,TAX_RATE_INVALID
+INV-12,Northwind Electrical,384.0,Exception,PO_MISSING

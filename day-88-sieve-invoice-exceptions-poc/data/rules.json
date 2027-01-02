@@ -1,0 +1,11 @@
+{
+  "amount_tolerance_pct": 2.0,
+  "min_confidence": 0.8,
+  "check_fields": [
+    "VendorName",
+    "InvoiceId",
+    "PurchaseOrder",
+    "InvoiceTotal",
+    "CurrencyCode"
+  ]
+}
