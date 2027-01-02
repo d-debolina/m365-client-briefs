@@ -1,0 +1,31 @@
+asset_id,label_text,qr_payload
+A-0001,Boiler 01 · S01 · scan to report a problem,WRENCH|S01|A-0001
+A-0002,Distribution board 02 · S01 · scan to report a problem,WRENCH|S01|A-0002
+A-0003,CCTV camera 03 · S01 · scan to report a problem,WRENCH|S01|A-0003
+A-0004,Split AC unit 04 · S01 · scan to report a problem,WRENCH|S01|A-0004
+A-0005,Emergency lighting 05 · S01 · scan to report a problem,WRENCH|S01|A-0005
+A-0006,Access control door 06 · S02 · scan to report a problem,WRENCH|S02|A-0006
+A-0007,CCTV camera 07 · S02 · scan to report a problem,WRENCH|S02|A-0007
+A-0008,Fire alarm panel 08 · S02 · scan to report a problem,WRENCH|S02|A-0008
+A-0009,Split AC unit 09 · S02 · scan to report a problem,WRENCH|S02|A-0009
+A-0010,Distribution board 10 · S02 · scan to report a problem,WRENCH|S02|A-0010
+A-0011,Lift 11 · S03 · scan to report a problem,WRENCH|S03|A-0011
+A-0012,Roof 12 · S03 · scan to report a problem,WRENCH|S03|A-0012
+A-0013,Access control door 13 · S03 · scan to report a problem,WRENCH|S03|A-0013
+A-0014,Distribution board 14 · S03 · scan to report a problem,WRENCH|S03|A-0014
+A-0015,Water heater 15 · S03 · scan to report a problem,WRENCH|S03|A-0015
+A-0016,Lift 16 · S04 · scan to report a problem,WRENCH|S04|A-0016
+A-0017,Fire alarm panel 17 · S04 · scan to report a problem,WRENCH|S04|A-0017
+A-0018,Emergency lighting 18 · S04 · scan to report a problem,WRENCH|S04|A-0018
+A-0019,Access control door 19 · S04 · scan to report a problem,WRENCH|S04|A-0019
+A-0020,Air handling unit 20 · S04 · scan to report a problem,WRENCH|S04|A-0020
+A-0021,Boiler 21 · S05 · scan to report a problem,WRENCH|S05|A-0021
+A-0022,Washroom block 22 · S05 · scan to report a problem,WRENCH|S05|A-0022
+A-0023,Emergency lighting 23 · S05 · scan to report a problem,WRENCH|S05|A-0023
+A-0024,Fire alarm panel 24 · S05 · scan to report a problem,WRENCH|S05|A-0024
+A-0025,Lift 25 · S05 · scan to report a problem,WRENCH|S05|A-0025
+A-0026,Water heater 26 · S06 · scan to report a problem,WRENCH|S06|A-0026
+A-0027,Distribution board 27 · S06 · scan to report a problem,WRENCH|S06|A-0027
+A-0028,Lift 28 · S06 · scan to report a problem,WRENCH|S06|A-0028
+A-0029,CCTV camera 29 · S06 · scan to report a problem,WRENCH|S06|A-0029
+A-0030,Washroom block 30 · S06 · scan to report a problem,WRENCH|S06|A-0030

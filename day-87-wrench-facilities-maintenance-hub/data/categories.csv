@@ -1,0 +1,10 @@
+code,name,group,sla_hours,keywords
+ELE,Electrical,Reactive,24,light lights socket power breaker tripped fuse switch wiring flicker
+PLB,Plumbing,Reactive,24,leak leaking tap toilet drain blocked pipe water flooding sink
+HVA,HVAC,Reactive,48,air conditioning ac aircon heating cold hot thermostat ventilation fan
+SEC,Security & access,Reactive,8,door lock card reader alarm cctv gate key access
+CLN,Cleaning & waste,Reactive,72,clean cleaning bin waste spill rubbish smell pest
+BLD,Building fabric,Reactive,120,roof ceiling tile wall paint crack window floor carpet
+SAF,Health & safety,Urgent,4,fire extinguisher smoke exposed sparks injury trip hazard gas
+PPM,Preventive maintenance,Planned,336,service inspection quarterly annual check planned
+CAP,Capital project,Project,720,replace replacement upgrade new install refurbish project

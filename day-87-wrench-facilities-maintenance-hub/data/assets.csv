@@ -1,0 +1,31 @@
+asset_id,site_id,asset_type,category,asset_name,installed,replacement_value,condition,qr_payload
+A-0001,S01,Boiler,HVA,Boiler 01,2022-06-01,9500,Poor,WRENCH|S01|A-0001
+A-0002,S01,Distribution board,ELE,Distribution board 02,2018-12-01,4200,Fair,WRENCH|S01|A-0002
+A-0003,S01,CCTV camera,SEC,CCTV camera 03,2024-12-01,650,Good,WRENCH|S01|A-0003
+A-0004,S01,Split AC unit,HVA,Split AC unit 04,2024-06-01,2400,Good,WRENCH|S01|A-0004
+A-0005,S01,Emergency lighting,ELE,Emergency lighting 05,2014-07-01,900,Good,WRENCH|S01|A-0005
+A-0006,S02,Access control door,SEC,Access control door 06,2014-03-01,3100,Poor,WRENCH|S02|A-0006
+A-0007,S02,CCTV camera,SEC,CCTV camera 07,2018-02-01,650,Fair,WRENCH|S02|A-0007
+A-0008,S02,Fire alarm panel,SAF,Fire alarm panel 08,2010-12-01,5200,Fair,WRENCH|S02|A-0008
+A-0009,S02,Split AC unit,HVA,Split AC unit 09,2016-10-01,2400,Poor,WRENCH|S02|A-0009
+A-0010,S02,Distribution board,ELE,Distribution board 10,2020-07-01,4200,Fair,WRENCH|S02|A-0010
+A-0011,S03,Lift,BLD,Lift 11,2023-04-01,42000,Poor,WRENCH|S03|A-0011
+A-0012,S03,Roof,BLD,Roof 12,2020-08-01,60000,Poor,WRENCH|S03|A-0012
+A-0013,S03,Access control door,SEC,Access control door 13,2019-05-01,3100,Good,WRENCH|S03|A-0013
+A-0014,S03,Distribution board,ELE,Distribution board 14,2024-05-01,4200,Good,WRENCH|S03|A-0014
+A-0015,S03,Water heater,PLB,Water heater 15,2014-06-01,1600,Good,WRENCH|S03|A-0015
+A-0016,S04,Lift,BLD,Lift 16,2010-09-01,42000,Good,WRENCH|S04|A-0016
+A-0017,S04,Fire alarm panel,SAF,Fire alarm panel 17,2022-12-01,5200,Good,WRENCH|S04|A-0017
+A-0018,S04,Emergency lighting,ELE,Emergency lighting 18,2014-08-01,900,Good,WRENCH|S04|A-0018
+A-0019,S04,Access control door,SEC,Access control door 19,2020-07-01,3100,Fair,WRENCH|S04|A-0019
+A-0020,S04,Air handling unit,HVA,Air handling unit 20,2010-09-01,18000,Fair,WRENCH|S04|A-0020
+A-0021,S05,Boiler,HVA,Boiler 21,2023-04-01,9500,Poor,WRENCH|S05|A-0021
+A-0022,S05,Washroom block,PLB,Washroom block 22,2013-06-01,7000,Good,WRENCH|S05|A-0022
+A-0023,S05,Emergency lighting,ELE,Emergency lighting 23,2020-06-01,900,Good,WRENCH|S05|A-0023
+A-0024,S05,Fire alarm panel,SAF,Fire alarm panel 24,2011-01-01,5200,Fair,WRENCH|S05|A-0024
+A-0025,S05,Lift,BLD,Lift 25,2014-11-01,42000,Poor,WRENCH|S05|A-0025
+A-0026,S06,Water heater,PLB,Water heater 26,2022-05-01,1600,Good,WRENCH|S06|A-0026
+A-0027,S06,Distribution board,ELE,Distribution board 27,2016-09-01,4200,Good,WRENCH|S06|A-0027
+A-0028,S06,Lift,BLD,Lift 28,2024-10-01,42000,Poor,WRENCH|S06|A-0028
+A-0029,S06,CCTV camera,SEC,CCTV camera 29,2015-01-01,650,Poor,WRENCH|S06|A-0029
+A-0030,S06,Washroom block,PLB,Washroom block 30,2022-11-01,7000,Good,WRENCH|S06|A-0030

@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=20, labelloc=t, pad=0.4, nodesep=0.45, ranksep=0.7, bgcolor="white",
+         label=<<b>Day 87 · WRENCH — Work orders, Requests by QR, Estates, Notifications, Cash flow, Hazards</b><br/><font point-size="13" color="#6B7280">QR code requests, AI triage, approvals and work orders in one Dataverse facilities hub<br/><font point-size="11"><font color="#7C3AED">■ Power Platform</font>   <font color="#0369A1">■ Microsoft 365</font>   <font color="#0F766E">■ Azure</font>   <font color="#C2410C">■ Copilot / AI</font>   <font color="#A16207">■ Repo files / outputs</font></font></font>>];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.10", penwidth=1.4];
+  edge  [fontname="Helvetica", fontsize=10, color="#4B5563", fontcolor="#374151", arrowsize=0.7];
+  staff [label=<<b>Staff member</b><br/><font point-size="10">phone · scans QR label</font>>, fillcolor="#F3F4F6", color="#6B7280"];
+  tech [label=<<b>Technician / contractor</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  mgr [label=<<b>Facilities manager · Finance</b>>, fillcolor="#F3F4F6", color="#6B7280"];
+  subgraph cluster_pp { label=<<b>Power Platform environment</b>>; fontsize=13; style="rounded,dashed"; color="#7C3AED"; fontcolor="#7C3AED";
+  canvas [label=<<b>WRENCH mobile app</b><br/><font point-size="10">canvas · barcode reader</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  mda [label=<<b>WRENCH hub</b><br/><font point-size="10">model-driven · Dataverse search</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  dv [label=<<b>Dataverse</b><br/><font point-size="10">sites · assets · requests<br/>work orders · projects · budgets · risks</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  intake [label=<<b>Intake flow</b><br/><font point-size="10">classify · duplicate check · SLA</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  approve [label=<<b>Approval flow</b><br/><font point-size="10">tier by cost &amp; category</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  timer [label=<<b>Overdue &amp; budget flows</b><br/><font point-size="10">scheduled</font>>, fillcolor="#F3E8FF", color="#7C3AED"];
+  }
+  ai [label=<<b>AI prompt</b><br/><font point-size="10">category + confidence</font>>, fillcolor="#FFF1E6", color="#C2410C"];
+  subgraph cluster_m365 { label=<<b>Microsoft 365</b>>; fontsize=13; style="rounded,dashed"; color="#0369A1"; fontcolor="#0369A1";
+  teams [label=<<b>Teams</b><br/><font point-size="10">approvals · alerts</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  pbi [label=<<b>Power BI</b><br/><font point-size="10">work · budget · cash flow · risk</font>>, fillcolor="#E0F2FE", color="#0369A1"];
+  }
+  qr [label=<<b>qr-labels.csv</b><br/><font point-size="10">printed asset labels</font>>, fillcolor="#FEF9C3", color="#A16207"];
+  qr -> staff [style=dotted];
+  staff -> canvas [label="scan + photo"]; canvas -> dv [label="new request"];
+  dv -> intake; intake -> ai [label="description"]; ai -> intake [style=dashed];
+  intake -> dv [label="category · duplicate flag"];
+  dv -> approve [label="pending approval"]; approve -> teams [label="approve?"]; teams -> mgr [style=dashed];
+  approve -> dv [label="work order"]; timer -> teams [label="overdue · budget"];
+  tech -> mda [label="update work"]; mda -> dv; mgr -> pbi; dv -> pbi [style=dotted];
+}

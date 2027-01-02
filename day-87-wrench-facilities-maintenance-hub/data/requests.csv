@@ -1,0 +1,43 @@
+request_id,created,site_id,asset_id,description,true_category,channel,estimated_cost,status,assigned_to
+REQ-0001,2026-11-03T14:00,S03,A-0012,Window will not close in room 3,BLD,mobile-qr,1200,Submitted,
+REQ-0002,2026-12-06T01:00,S02,A-0007,Card reader on the side door not opening,SEC,web-form,1200,On hold,Tech team A
+REQ-0003,2026-11-16T10:00,S05,A-0025,Window will not close in room 3,BLD,web-form,1200,Completed,Tech team B
+REQ-0004,2026-12-03T20:00,S02,A-0008,Fire extinguisher missing from bracket,SAF,web-form,250,Completed,
+REQ-0005,2026-11-14T15:00,S01,A-0004,"Heating not working in reception, very cold",HVA,mobile-qr,2600,On hold,
+REQ-0006,2026-11-29T07:00,S05,A-0024,Spill in the corridor near the kitchen,CLN,mobile-qr,250,On hold,
+REQ-0007,2026-11-20T16:00,S06,A-0026,Tap leaking in the ground floor washroom,PLB,mobile-qr,250,Submitted,
+REQ-0008,2026-12-09T21:00,S02,A-0010,Quarterly service due for the boiler,PPM,mobile-qr,300,Pending approval,Tech team B
+REQ-0009,2026-12-11T15:00,S06,A-0026,Toilet blocked on level 2,PLB,mobile-qr,250,On hold,Tech team A
+REQ-0010,2026-11-26T02:00,S05,A-0024,Fire extinguisher missing from bracket,SAF,mobile-qr,2600,Completed,
+REQ-0011,2026-12-05T13:00,S05,A-0024,Fire extinguisher missing from bracket,SAF,mobile-qr,2600,On hold,Contractor: Fabrikam Services
+REQ-0012,2026-11-03T22:00,S05,A-0021,"Heating not working in reception, very cold",HVA,mobile-qr,80,Submitted,
+REQ-0013,2026-12-06T08:00,S06,A-0026,Tap leaking in the ground floor washroom,PLB,mobile-qr,600,Cancelled,Tech team A
+REQ-0014,2026-11-25T19:00,S03,A-0012,Ceiling tile cracked above desk 14,BLD,web-form,1200,In progress,Tech team A
+REQ-0015,2026-11-12T17:00,S03,A-0013,Card reader on the side door not opening,SEC,email,80,On hold,
+REQ-0016,2026-12-10T22:00,S03,A-0015,Replace the old split AC unit in the server room,CAP,mobile-qr,4500,Completed,
+REQ-0017,2026-11-29T23:00,S03,A-0013,Spill in the corridor near the kitchen,CLN,mobile-qr,1200,Cancelled,
+REQ-0018,2026-11-21T14:00,S01,A-0001,Replace the old split AC unit in the server room,CAP,mobile-qr,16000,Completed,Tech team A
+REQ-0019,2026-11-16T18:00,S01,A-0001,Air conditioning blowing warm air,HVA,email,80,Submitted,Contractor: Fabrikam Services
+REQ-0020,2026-11-11T14:00,S01,A-0004,Air conditioning blowing warm air,HVA,mobile-qr,80,In progress,
+REQ-0021,2026-11-20T07:00,S06,A-0026,Toilet blocked on level 2,PLB,mobile-qr,600,Pending approval,Contractor: Fabrikam Services
+REQ-0022,2026-11-25T17:00,S01,A-0002,Annual inspection of the lift,PPM,mobile-qr,1500,Completed,Tech team A
+REQ-0023,2026-11-15T13:00,S02,A-0007,Card reader on the side door not opening,SEC,web-form,1200,In progress,Contractor: Fabrikam Services
+REQ-0024,2026-11-17T06:00,S03,A-0012,Ceiling tile cracked above desk 14,BLD,web-form,2600,Pending approval,Contractor: Fabrikam Services
+REQ-0025,2026-11-27T06:00,S05,A-0024,Upgrade emergency lighting to LED,CAP,web-form,38000,On hold,Tech team B
+REQ-0026,2026-11-17T12:00,S03,A-0011,Window will not close in room 3,BLD,email,600,Completed,
+REQ-0027,2026-12-07T19:00,S03,A-0014,Lights flickering in the open-plan office,ELE,mobile-qr,600,Pending approval,Contractor: Fabrikam Services
+REQ-0028,2026-11-23T22:00,S06,A-0029,Gate stuck open after hours,SEC,mobile-qr,80,Approved,Contractor: Fabrikam Services
+REQ-0029,2026-11-28T03:00,S01,A-0002,Lights flickering in the open-plan office,ELE,mobile-qr,600,Approved,
+REQ-0030,2026-11-07T00:00,S06,A-0027,Annual inspection of the lift,PPM,web-form,300,Submitted,Tech team A
+REQ-0031,2026-11-23T22:00,S02,A-0008,Bins not emptied and bad smell,CLN,email,1200,Approved,Contractor: Fabrikam Services
+REQ-0032,2026-11-24T08:00,S02,A-0006,Gate stuck open after hours,SEC,mobile-qr,1200,Cancelled,Tech team A
+REQ-0033,2026-11-28T19:00,S06,A-0026,Bins not emptied and bad smell,CLN,mobile-qr,2600,On hold,Tech team B
+REQ-0034,2026-11-13T06:00,S02,A-0006,Card reader on the side door not opening,SEC,email,600,Completed,Tech team B
+REQ-0035,2026-11-10T16:00,S03,A-0012,Spill in the corridor near the kitchen,CLN,mobile-qr,1200,Completed,Tech team B
+REQ-0036,2026-11-18T09:00,S01,A-0004,Upgrade emergency lighting to LED,CAP,web-form,16000,Pending approval,Contractor: Fabrikam Services
+REQ-0037,2026-11-16T09:00,S01,A-0002,Socket in meeting room has no power,ELE,mobile-qr,1200,Submitted,
+REQ-0038,2026-12-10T06:00,S03,A-0013,Quarterly service due for the boiler,PPM,web-form,300,Approved,
+REQ-0039,2026-11-12T13:00,S03,A-0012,Ceiling tile cracked above desk 14,BLD,mobile-qr,150,Approved,Tech team B
+REQ-0040,2026-11-03T01:00,S01,A-0003,Spill in the corridor near the kitchen,CLN,mobile-qr,1200,On hold,Contractor: Fabrikam Services
+REQ-0041,2026-11-14T18:00,S01,A-0004,"heating not working in reception, very cold again",HVA,mobile-qr,2600,Submitted,
+REQ-0042,2026-11-15T21:00,S01,A-0004,"heating not working in reception, very cold again",HVA,mobile-qr,2600,Submitted,

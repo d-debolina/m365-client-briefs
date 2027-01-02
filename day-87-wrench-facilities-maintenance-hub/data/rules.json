@@ -1,0 +1,26 @@
+{
+  "approval_tiers": [
+    {
+      "max_cost": 500,
+      "approver": "Auto-approve (site supervisor informed)"
+    },
+    {
+      "max_cost": 5000,
+      "approver": "Facilities manager"
+    },
+    {
+      "max_cost": 25000,
+      "approver": "Facilities manager + Finance"
+    },
+    {
+      "max_cost": null,
+      "approver": "Capital projects board"
+    }
+  ],
+  "always_urgent_categories": [
+    "SAF"
+  ],
+  "duplicate_window_days": 7,
+  "duplicate_similarity": 0.5,
+  "budget_warning_ratio": 0.6
+}
